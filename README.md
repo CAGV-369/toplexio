@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo/toplexio-icon-512.png" width="128" alt="Toplexio"></p>
+
 # Toplexio SOFIA
 
 **Free, open preparation for the TOEFL ITP® exam inside Claude** (Claude desktop / Cowork plugin).

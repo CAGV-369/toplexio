@@ -5,22 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toplexio · Listening</title>
 <style>
+/*__TOPLEXIO_FONTS__*/
 :root{--bg:#f4f2fb;--card:#fff;--ink:#1b1736;--mute:#6e6a86;--line:#e9e6f5;--soft:#f6f4fd;--bad:#ef4444;
- --hero:linear-gradient(125deg,#0e7490 0%,#0ea5b7 35%,#7c3aed 75%,#db2777 100%);--shadow:0 1px 2px rgba(27,23,54,.04),0 8px 24px -8px rgba(76,52,170,.18)}
+ --hero:linear-gradient(160deg,#2A2660 0%,#393475 40%,#155470 100%);--shadow:0 1px 2px rgba(27,23,54,.04),0 8px 24px -8px rgba(57,52,117,.18)}
 @media (prefers-color-scheme:dark){:root{--bg:#110f1f;--card:#1b1830;--ink:#efedfa;--mute:#a7a2c2;--line:#2c2846;--soft:#221e3a;--shadow:0 8px 24px -8px rgba(0,0,0,.6)}}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+body{margin:0;font:16px/1.5 "Atkinson Hyperlegible","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 main{max-width:780px;margin:0 auto;padding:20px 16px 120px}
-.hero{position:relative;overflow:hidden;border-radius:26px;padding:26px;color:#fff;background:var(--hero);box-shadow:0 20px 50px -20px rgba(14,165,183,.6)}
-.hero:before{content:"";position:absolute;width:380px;height:380px;right:-120px;top:-170px;border-radius:50%;background:radial-gradient(circle,#a5f3fc,transparent 65%);opacity:.4;animation:float 12s ease-in-out infinite}
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:26px;color:#fff;background:var(--hero);box-shadow:0 20px 50px -20px rgba(21,84,112,.6)}
+.hero:before{content:"";position:absolute;width:380px;height:380px;right:-120px;top:-170px;border-radius:50%;background:radial-gradient(circle,#FBBF24,transparent 65%);opacity:.4;animation:float 12s ease-in-out infinite}
 @keyframes float{50%{transform:translate(-30px,20px) scale(1.1)}}
 .hero h1{position:relative;margin:0 0 6px;font-size:26px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.hero .lg svg{width:36px;height:36px;display:block}
 .hero p{position:relative;margin:0;opacity:.92}
 .card{background:var(--card);border-radius:22px;padding:20px;margin:16px 0;box-shadow:var(--shadow);animation:in .45s ease both}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
 .top{display:flex;align-items:center;gap:16px}
 .n{font-size:13px;font-weight:700;color:var(--mute)}.n b{color:var(--ink);font-size:17px}
-.play{width:64px;height:64px;flex:none;border:0;border-radius:50%;cursor:pointer;color:#fff;background:linear-gradient(135deg,#0ea5b7,#7c3aed);box-shadow:0 10px 22px -8px rgba(124,58,237,.7);display:grid;place-items:center;transition:transform .15s}
+.play{width:64px;height:64px;flex:none;border:0;border-radius:50%;cursor:pointer;color:#fff;background:linear-gradient(135deg,#155470,#393475);box-shadow:0 10px 22px -8px rgba(57,52,117,.7);display:grid;place-items:center;transition:transform .15s}
 .play:hover:not(:disabled){transform:scale(1.07)}.play:active:not(:disabled){transform:scale(.96)}
 .play:disabled{opacity:.35;cursor:default;box-shadow:none}.play.playing:disabled{opacity:1}
 .play svg{width:26px;height:26px}
@@ -29,24 +31,24 @@ main{max-width:780px;margin:0 auto;padding:20px 16px 120px}
 @keyframes eq{0%,100%{height:5px}50%{height:22px}}
 .playing .eq{display:flex}.playing .tri{display:none}
 .grow{flex:1;min-width:0}
-.prog{height:8px;border-radius:8px;background:var(--soft);overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#0ea5b7,#7c3aed,#db2777);transition:width .2s linear}
+.prog{height:8px;border-radius:8px;background:var(--soft);overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#155470,#393475,#155470);transition:width .2s linear}
 .left{display:flex;gap:5px;align-items:center;margin-top:8px;font-size:12px;color:var(--mute)}
-.left .d{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#0ea5b7,#7c3aed)}.left .d.used{background:var(--line)}
+.left .d{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#155470,#393475)}.left .d.used{background:var(--line)}
 .q{margin-top:18px}.q .qid{font-size:12px;color:var(--mute);margin-bottom:8px}
 .opts{display:grid;gap:8px}
 .opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--soft);border:2px solid transparent;border-radius:14px;padding:10px 12px;cursor:pointer;transition:all .15s}
-.opt:hover{border-color:#c4b5fd;transform:translateX(3px)}
-.opt .l{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;font-weight:800;background:var(--card);color:#7c3aed}
-.opt[aria-pressed=true]{border-color:#7c3aed;background:linear-gradient(135deg,rgba(124,58,237,.12),rgba(219,39,119,.1))}
-.opt[aria-pressed=true] .l{background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff}
-.livebtn{font:inherit;font-weight:700;border:0;border-radius:14px;padding:12px 18px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#7c3aed,#db2777)}
+.opt:hover{border-color:#A99BC0;transform:translateX(3px)}
+.opt .l{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;font-weight:800;background:var(--card);color:#393475}
+.opt[aria-pressed=true]{border-color:#393475;background:linear-gradient(135deg,rgba(57,52,117,.12),rgba(21,84,112,.1))}
+.opt[aria-pressed=true] .l{background:linear-gradient(135deg,#393475,#155470);color:#fff}
+.livebtn{font:inherit;font-weight:700;border:0;border-radius:14px;padding:12px 18px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#393475,#155470)}
 .livebtn:disabled{opacity:.5;cursor:default}
-.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin-top:12px}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#db2777);transition:width .2s}
+.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin-top:12px}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#393475,#155470);transition:width .2s}
 .muted{color:var(--mute);font-size:13px}.err{color:var(--bad)}
 .dock{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;display:flex;justify-content:center;pointer-events:none}
 .dock div{pointer-events:auto;max-width:748px;width:100%;display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--ink);color:var(--card);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .dock.on div{transform:none}
-.dock button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:8px 14px;cursor:pointer;color:#fff;background:linear-gradient(135deg,#7c3aed,#db2777);flex:none}
+.dock button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:8px 14px;cursor:pointer;color:#fff;background:linear-gradient(135deg,#393475,#155470);flex:none}
 @media (prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -61,7 +63,7 @@ const plays = JSON.parse(localStorage.getItem(KEY) || "{}");
 const live = D.entries.filter(e => !e.audio);
 const PLAY = '<svg class="tri" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span class="eq"><i></i><i></i><i></i><i></i></span>';
 
-let html = `<section class="hero"><h1>🎧 ${esc(T.player_title)}</h1><p>${esc(T.player_intro)}</p></section>`;
+let html = `<section class="hero"><h1><span class="lg"><!--__TOPLEXIO_LOGO__--></span>${esc(T.player_title)}</h1><p>${esc(T.player_intro)}</p></section>`;
 if (live.length) {
   html += `<section class="card" id="livebox"><b>${esc(T.live_title)}</b>
     <p class="muted">${esc(T.live_intro)}</p>

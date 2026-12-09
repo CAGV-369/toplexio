@@ -1742,6 +1742,26 @@ def cmd_story(st, a):
     else:
         out({"ok": True, "story": story_state(st)})
 
+def brand_inject(html):
+    """Embed the brand font (Atkinson Hyperlegible, OFL) and logo so generated pages work offline on any device."""
+    import base64
+    css = []
+    for w in (400, 700):
+        fp = os.path.join(PLUGIN_ROOT, "assets", "fonts", f"atkinson-hyperlegible-{w}.woff2")
+        if os.path.exists(fp):
+            with open(fp, "rb") as f:
+                b64 = base64.b64encode(f.read()).decode()
+            css.append("@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:%d;"
+                       "font-display:swap;src:url(data:font/woff2;base64,%s) format('woff2')}" % (w, b64))
+    html = html.replace("/*__TOPLEXIO_FONTS__*/", "\n".join(css))
+    lp = os.path.join(PLUGIN_ROOT, "assets", "logo", "toplexio-icon-small.svg")
+    logo = ""
+    if os.path.exists(lp):
+        with open(lp, encoding="utf-8") as f:
+            logo = f.read().replace('role="img"', 'role="img" class="logo"')
+    return html.replace("<!--__TOPLEXIO_LOGO__-->", logo)
+
+
 def cmd_dashboard(st, a):
     cfg = require_config(st)
     tpl_path = os.path.join(PLUGIN_ROOT, "templates", "dashboard.html")
@@ -1770,7 +1790,7 @@ def cmd_dashboard(st, a):
     }
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = tpl.replace("/*__TOPLEXIO_DATA__*/null", payload)
-    html = html.replace("__LANG__", str(cfg.get("ui_language", "en")))
+    html = brand_inject(html.replace("__LANG__", str(cfg.get("ui_language", "en"))))
     path = st.p("dashboard.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(html)
@@ -1881,7 +1901,7 @@ def cmd_player(st, a):
     data = {"entries": entries, "t": i18n(st, cfg.get("ui_language", "en")), "max_plays": a.max_plays,
             "speed": a.speed, "kokoro": {"module": KOKORO_JS, "model": KOKORO_MODEL}}
     html = tpl.replace("/*__TOPLEXIO_DATA__*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
-    html = html.replace("__LANG__", str(cfg.get("ui_language", "en")))
+    html = brand_inject(html.replace("__LANG__", str(cfg.get("ui_language", "en"))))
     path = st.p("listening.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(html)

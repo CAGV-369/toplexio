@@ -6,6 +6,8 @@ endorsed or approved by ETS. All questions, passages and listening scripts in
 data/bank are original works written for Toplexio; they are not ETS material.
 
 Third-party components (none of their code is copied into Toplexio):
+- Atkinson Hyperlegible font (Braille Institute of America), bundled in
+  assets/fonts as a Latin subset - SIL Open Font License 1.1 (assets/fonts/OFL.txt).
 - Kokoro TTS (hexgrad/kokoro, Kokoro-82M) - Apache License 2.0.
 - kokoro-js (npm package, loaded from the jsDelivr CDN by the listening player
   to speak personalized scripts in the browser) - Apache License 2.0.
