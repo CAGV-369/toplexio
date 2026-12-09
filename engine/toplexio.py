@@ -18,7 +18,7 @@ import sys
 
 ENGINE_DIR = os.path.dirname(os.path.abspath(__file__))
 PLUGIN_ROOT = os.path.dirname(ENGINE_DIR)
-VERSION = "0.5.0"
+VERSION = "0.6.0"
 
 # --------------------------------------------------------------------------- scale
 # TOEFL ITP Level 1 section scales and the CEFR cut scores ETS publishes

@@ -1,7 +1,7 @@
 {
   "name": "toplexio",
   "displayName": "Toplexio SOFIA",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Toplexio SOFIA: preparation for the TOEFL ITP® exam inside Claude. Diagnostic, adaptive study plan, practice, full mock tests, listening audio, speaking with Claude's voice mode, spaced-repetition vocabulary, a progress dashboard and an optional short video script after each lesson. TOEFL ITP is a registered trademark of ETS. This product is not endorsed or approved by ETS.",
   "author": {
     "name": "Toplexio"
