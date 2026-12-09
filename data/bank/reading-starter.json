@@ -1,0 +1,440 @@
+[
+ {
+  "id": "rd-001",
+  "kind": "passage",
+  "section": "reading",
+  "title": "Sea Otters and Kelp Forests",
+  "topic": "biology",
+  "paragraphs": [
+   "Along the Pacific coast of North America, underwater forests of giant kelp grow in cold, nutrient-rich water. These large brown algae can grow more than half a meter in a single day, and their long stalks rise from the rocky sea floor toward the surface, where gas-filled bladders keep their blades close to the sunlight. The forests shelter hundreds of species of fish, invertebrates, and marine mammals.",
+   "The health of these forests depends to a surprising degree on a single animal: the sea otter. Sea otters eat large quantities of sea urchins, spiny creatures that feed on the base of kelp stalks. When otters are present, urchin populations stay small, and the urchins that remain tend to hide in crevices and feed on drifting pieces of kelp. When otters disappear, however, urchins multiply and move into the open, where they chew through the stalks and cause entire forests to collapse. The result is a so-called urchin barren, a stretch of bare rock that may remain unproductive for decades.",
+   "Ecologists call species like the sea otter keystone species, borrowing a term from architecture. In an arch, the keystone is the wedge-shaped stone at the top that holds the other stones in place; if it is removed, the arch falls. Similarly, a keystone species has an effect on its ecosystem that is far larger than its numbers would suggest.",
+   "The importance of sea otters became clear only after they had nearly vanished. During the eighteenth and nineteenth centuries, hunters killed hundreds of thousands of otters for their dense fur, which is the thickest of any mammal. By the early 1900s, only a few small groups survived. After an international treaty protected them in 1911, otters slowly returned to parts of their former range, and researchers were able to compare coastlines with and without them. Where otters had come back, kelp forests flourished; where they were still absent, barrens dominated.",
+   "Today, scientists point out that healthy kelp forests do more than support wildlife. They protect coastlines by reducing the force of waves, and they absorb carbon dioxide as they grow. For these reasons, the recovery of the sea otter is often cited as an example of how protecting one species can benefit an entire ecosystem."
+  ],
+  "questions": [
+   {
+    "id": "rd-001-q01",
+    "skill": "main idea",
+    "question": "What is the passage mainly about?",
+    "options": [
+     "The biology of giant kelp",
+     "The commercial value of sea otter fur",
+     "Different types of marine ecosystems",
+     "The role of sea otters in maintaining kelp forests"
+    ],
+    "answer": 3,
+    "explanation": "Every paragraph connects otters to the condition of kelp forests."
+   },
+   {
+    "id": "rd-001-q02",
+    "skill": "detail",
+    "question": "According to paragraph 1, what keeps kelp blades near the surface?",
+    "options": [
+     "Their attachment to floating rocks",
+     "Gas-filled bladders",
+     "Their rapid growth",
+     "Strong ocean currents"
+    ],
+    "answer": 1,
+    "explanation": "Paragraph 1: 'gas-filled bladders keep their blades close to the sunlight'."
+   },
+   {
+    "id": "rd-001-q03",
+    "skill": "vocabulary in context",
+    "question": "The word \"multiply\" in paragraph 2 is closest in meaning to",
+    "options": [
+     "fight one another",
+     "move quickly",
+     "become larger",
+     "increase in number"
+    ],
+    "answer": 3,
+    "explanation": "Urchin populations grow when otters are absent: 'multiply' means increase in number."
+   },
+   {
+    "id": "rd-001-q04",
+    "skill": "detail",
+    "question": "According to paragraph 2, how do urchins behave when sea otters are present?",
+    "options": [
+     "They hide and eat drifting kelp",
+     "They leave the area completely",
+     "They attack the otters",
+     "They feed mainly on fish"
+    ],
+    "answer": 0,
+    "explanation": "'the urchins that remain tend to hide in crevices and feed on drifting pieces of kelp'."
+   },
+   {
+    "id": "rd-001-q05",
+    "skill": "reference",
+    "question": "The word \"they\" in paragraph 2 (\"where they chew through the stalks\") refers to",
+    "options": [
+     "otters",
+     "urchins",
+     "crevices",
+     "forests"
+    ],
+    "answer": 1,
+    "explanation": "It is the urchins that move into the open and chew through stalks."
+   },
+   {
+    "id": "rd-001-q06",
+    "skill": "purpose",
+    "question": "Why does the author mention an arch in paragraph 3?",
+    "options": [
+     "To explain the origin of a scientific term",
+     "To show how urchin barrens are formed",
+     "To compare otters to architects",
+     "To describe the shape of kelp stalks"
+    ],
+    "answer": 0,
+    "explanation": "The arch explains where the term 'keystone species' comes from and what it means."
+   },
+   {
+    "id": "rd-001-q07",
+    "skill": "inference",
+    "question": "It can be inferred from paragraph 4 that before 1911",
+    "options": [
+     "sea otters were already protected in some countries",
+     "hunting had greatly reduced otter populations",
+     "researchers had studied kelp forests extensively",
+     "kelp forests were larger than they are today"
+    ],
+    "answer": 1,
+    "explanation": "By the early 1900s 'only a few small groups survived' because of hunting, before the 1911 treaty."
+   },
+   {
+    "id": "rd-001-q08",
+    "skill": "detail",
+    "question": "According to paragraph 4, how were researchers able to learn about the effect of otters?",
+    "options": [
+     "By comparing coasts with and without otters",
+     "By removing urchins from certain areas",
+     "By raising otters in captivity",
+     "By studying records kept by hunters"
+    ],
+    "answer": 0,
+    "explanation": "'researchers were able to compare coastlines with and without them'."
+   },
+   {
+    "id": "rd-001-q09",
+    "skill": "negative fact",
+    "question": "Which of the following is NOT mentioned as a benefit of kelp forests?",
+    "options": [
+     "Protection of coastlines from waves",
+     "Absorption of carbon dioxide",
+     "Shelter for marine species",
+     "A source of food for coastal communities"
+    ],
+    "answer": 3,
+    "explanation": "Food for people is never mentioned; the other three are in paragraphs 1 and 5."
+   },
+   {
+    "id": "rd-001-q10",
+    "skill": "vocabulary in context",
+    "question": "The word \"flourished\" in paragraph 4 is closest in meaning to",
+    "options": [
+     "grew well",
+     "spread slowly",
+     "disappeared",
+     "changed color"
+    ],
+    "answer": 0,
+    "explanation": "It contrasts with 'barrens dominated': the forests grew well."
+   }
+  ]
+ },
+ {
+  "id": "rd-002",
+  "kind": "passage",
+  "section": "reading",
+  "title": "The Electric Telegraph",
+  "topic": "history of technology",
+  "paragraphs": [
+   "Before the nineteenth century, a message could travel no faster than the person or animal carrying it. A letter sent from New York to New Orleans took weeks, and news from Europe arrived in America only when a ship reached port. The electric telegraph, developed in the 1830s and 1840s, changed this situation almost overnight by separating communication from transportation for the first time.",
+   "Several inventors in Britain and the United States worked on electrical signaling at about the same time, but the system that spread most widely was the one promoted by Samuel Morse, a painter who had become fascinated by electricity. Morse's design was simple: an operator pressed a key to open and close an electric circuit, and at the other end of a wire an electromagnet produced a series of clicks or marks. Short and long signals, later known as dots and dashes, stood for letters and numbers.",
+   "Building the first lines was expensive, and many people doubted that the invention had practical value. In 1843, after years of requests, Morse persuaded the United States Congress to fund an experimental line between Washington and Baltimore, a distance of about 60 kilometers. The following year, the line carried news of a political convention to Washington faster than any train could, and public attitudes began to shift. Within a decade, private companies had strung tens of thousands of kilometers of wire across the eastern United States.",
+   "The telegraph soon affected nearly every area of economic life. Railroads used it to coordinate train schedules and prevent collisions on single-track lines. Merchants and investors could learn prices in distant markets on the same day, which reduced the differences in prices between cities. Newspapers formed cooperative organizations to share the cost of sending stories by wire, a practice that encouraged a shorter and more factual style of writing, since every word had to be paid for.",
+   "The most ambitious project was a cable across the Atlantic Ocean. The first attempt, completed in 1858, worked for only a few weeks before its insulation failed. A durable cable was finally laid in 1866 by the steamship Great Eastern, then the largest ship in the world. From that point on, news could cross the ocean in minutes rather than in ten days, and the world's financial and political centers became connected in a way that earlier generations could hardly have imagined."
+  ],
+  "questions": [
+   {
+    "id": "rd-002-q01",
+    "skill": "main idea",
+    "question": "What does the passage mainly discuss?",
+    "options": [
+     "The history of American newspapers",
+     "How the telegraph was developed and how it changed society",
+     "The life of Samuel Morse",
+     "Problems in building transatlantic cables"
+    ],
+    "answer": 1,
+    "explanation": "The passage covers the invention, its spread, and its effects."
+   },
+   {
+    "id": "rd-002-q02",
+    "skill": "detail",
+    "question": "According to paragraph 1, what was new about the telegraph?",
+    "options": [
+     "It was first used by ships",
+     "It was cheaper than sending letters",
+     "It allowed messages to travel independently of transportation",
+     "It was invented by a single person"
+    ],
+    "answer": 2,
+    "explanation": "'separating communication from transportation for the first time'."
+   },
+   {
+    "id": "rd-002-q03",
+    "skill": "detail",
+    "question": "According to paragraph 2, Samuel Morse was originally",
+    "options": [
+     "a railroad owner",
+     "a painter",
+     "a politician",
+     "an engineer"
+    ],
+    "answer": 1,
+    "explanation": "'Samuel Morse, a painter who had become fascinated by electricity'."
+   },
+   {
+    "id": "rd-002-q04",
+    "skill": "vocabulary in context",
+    "question": "The word \"persuaded\" in paragraph 3 is closest in meaning to",
+    "options": [
+     "paid",
+     "forced",
+     "convinced",
+     "warned"
+    ],
+    "answer": 2,
+    "explanation": "Morse got Congress to agree to fund the line: he convinced it."
+   },
+   {
+    "id": "rd-002-q05",
+    "skill": "inference",
+    "question": "What can be inferred from paragraph 3 about the 1844 news of the political convention?",
+    "options": [
+     "It was delivered by train at the same time",
+     "It was sent by a private company",
+     "It helped convince the public of the telegraph's usefulness",
+     "It was the first message ever sent by electricity"
+    ],
+    "answer": 2,
+    "explanation": "After it, 'public attitudes began to shift', so it demonstrated the value of the invention."
+   },
+   {
+    "id": "rd-002-q06",
+    "skill": "reference",
+    "question": "The word \"it\" in paragraph 4 (\"Railroads used it\") refers to",
+    "options": [
+     "a single-track line",
+     "the telegraph",
+     "economic life",
+     "a train schedule"
+    ],
+    "answer": 1,
+    "explanation": "Railroads used the telegraph to coordinate schedules."
+   },
+   {
+    "id": "rd-002-q07",
+    "skill": "detail",
+    "question": "According to paragraph 4, why did newspaper writing become shorter?",
+    "options": [
+     "Each word sent by telegraph cost money",
+     "Readers preferred short stories",
+     "Government rules limited article length",
+     "Paper was expensive"
+    ],
+    "answer": 0,
+    "explanation": "'since every word had to be paid for'."
+   },
+   {
+    "id": "rd-002-q08",
+    "skill": "negative fact",
+    "question": "Which of the following is NOT mentioned in paragraph 4 as an effect of the telegraph?",
+    "options": [
+     "Faster delivery of personal letters",
+     "Cooperation among newspapers",
+     "Smaller price differences between cities",
+     "Safer railroad operation"
+    ],
+    "answer": 0,
+    "explanation": "Personal letters are not mentioned as an effect."
+   },
+   {
+    "id": "rd-002-q09",
+    "skill": "vocabulary in context",
+    "question": "The word \"durable\" in paragraph 5 is closest in meaning to",
+    "options": [
+     "long-lasting",
+     "lightweight",
+     "inexpensive",
+     "underwater"
+    ],
+    "answer": 0,
+    "explanation": "It contrasts with the 1858 cable that failed after a few weeks."
+   },
+   {
+    "id": "rd-002-q10",
+    "skill": "organization",
+    "question": "How is the information in the passage mainly organized?",
+    "options": [
+     "By comparing two inventions",
+     "From general to specific definitions",
+     "By listing problems and solutions",
+     "In chronological order"
+    ],
+    "answer": 3,
+    "explanation": "It moves from before the 1830s through 1843, 1844, 1858 and 1866."
+   }
+  ]
+ },
+ {
+  "id": "rd-003",
+  "kind": "passage",
+  "section": "reading",
+  "title": "Urban Heat Islands",
+  "topic": "environmental science",
+  "paragraphs": [
+   "On a summer evening, the center of a large city can be several degrees warmer than the countryside around it. This difference, known as the urban heat island effect, was first described in the early nineteenth century by Luke Howard, an amateur meteorologist who recorded temperatures in and around London. Since then, the effect has been measured in cities on every inhabited continent.",
+   "Several factors combine to produce urban heat islands. Materials such as asphalt, concrete, and brick absorb a large share of the sunlight that strikes them during the day and release that energy slowly as heat after sunset. Tall buildings trap warm air and block winds that might otherwise carry it away. In addition, cities have relatively few trees and green spaces. Plants cool their surroundings through evapotranspiration, the process by which water evaporates from leaves, so replacing vegetation with pavement removes a natural source of cooling. Finally, cars, air conditioners, and factories release heat directly into the air.",
+   "The effect is usually strongest at night and on calm, clear days. Under these conditions, the countryside cools rapidly after sunset, while the city continues to give off the heat it stored during the day. In some cities, nighttime differences of more than 10 degrees Celsius have been recorded.",
+   "Higher urban temperatures have significant consequences. During heat waves, they increase the risk of heat-related illness, particularly among elderly people and those without air conditioning. They also raise the demand for electricity, which can strain power systems and, if the electricity comes from fossil fuels, increase air pollution. Warm air speeds up the chemical reactions that form ground-level ozone, a pollutant that irritates the lungs.",
+   "Cities are experimenting with a number of responses. Some have painted roofs white or light gray so that they reflect sunlight instead of absorbing it. Others are planting trees along streets and creating green roofs covered with plants. A few have replaced conventional pavement with porous materials that allow water to soak in and evaporate later. Although no single measure can eliminate the effect, studies suggest that a combination of strategies can lower peak temperatures noticeably."
+  ],
+  "questions": [
+   {
+    "id": "rd-003-q01",
+    "skill": "main idea",
+    "question": "What is the main topic of the passage?",
+    "options": [
+     "How weather is measured in large cities",
+     "Causes, effects, and responses to higher temperatures in cities",
+     "The career of Luke Howard",
+     "Why cities use more electricity than rural areas"
+    ],
+    "answer": 1,
+    "explanation": "The passage defines the effect, explains causes, consequences and responses."
+   },
+   {
+    "id": "rd-003-q02",
+    "skill": "detail",
+    "question": "According to paragraph 1, Luke Howard",
+    "options": [
+     "studied cities on several continents",
+     "invented the thermometer",
+     "recorded temperatures near London",
+     "was a professional engineer"
+    ],
+    "answer": 2,
+    "explanation": "'who recorded temperatures in and around London'."
+   },
+   {
+    "id": "rd-003-q03",
+    "skill": "vocabulary in context",
+    "question": "The word \"release\" in paragraph 2 is closest in meaning to",
+    "options": [
+     "reflect",
+     "give off",
+     "measure",
+     "keep"
+    ],
+    "answer": 1,
+    "explanation": "Materials let the stored energy out as heat: 'give off'."
+   },
+   {
+    "id": "rd-003-q04",
+    "skill": "detail",
+    "question": "According to paragraph 2, how do plants cool their surroundings?",
+    "options": [
+     "By absorbing heat from buildings",
+     "By producing shade at night",
+     "Through water evaporating from their leaves",
+     "By blocking the wind"
+    ],
+    "answer": 2,
+    "explanation": "Evapotranspiration is 'the process by which water evaporates from leaves'."
+   },
+   {
+    "id": "rd-003-q05",
+    "skill": "negative fact",
+    "question": "All of the following are mentioned as causes of urban heat islands EXCEPT",
+    "options": [
+     "high levels of rainfall",
+     "a lack of vegetation",
+     "heat from vehicles and machines",
+     "heat-absorbing building materials"
+    ],
+    "answer": 0,
+    "explanation": "Rainfall is not given as a cause."
+   },
+   {
+    "id": "rd-003-q06",
+    "skill": "inference",
+    "question": "It can be inferred from paragraph 3 that on a cloudy, windy night the heat island effect is",
+    "options": [
+     "impossible to measure",
+     "stronger than usual",
+     "weaker than usual",
+     "the same as on a clear night"
+    ],
+    "answer": 2,
+    "explanation": "The effect is strongest on calm, clear days and nights, so cloudy and windy conditions weaken it."
+   },
+   {
+    "id": "rd-003-q07",
+    "skill": "reference",
+    "question": "The word \"they\" in paragraph 4 (\"they increase the risk\") refers to",
+    "options": [
+     "elderly people",
+     "higher urban temperatures",
+     "consequences",
+     "heat waves"
+    ],
+    "answer": 1,
+    "explanation": "Higher urban temperatures increase the risk of illness during heat waves."
+   },
+   {
+    "id": "rd-003-q08",
+    "skill": "vocabulary in context",
+    "question": "The word \"strain\" in paragraph 4 is closest in meaning to",
+    "options": [
+     "turn off",
+     "improve",
+     "put pressure on",
+     "connect"
+    ],
+    "answer": 2,
+    "explanation": "High demand puts pressure on power systems."
+   },
+   {
+    "id": "rd-003-q09",
+    "skill": "detail",
+    "question": "According to paragraph 5, why are some roofs painted white or light gray?",
+    "options": [
+     "To protect them from rain",
+     "To reflect sunlight",
+     "To help plants grow on them",
+     "To make buildings easier to see"
+    ],
+    "answer": 1,
+    "explanation": "'so that they reflect sunlight instead of absorbing it'."
+   },
+   {
+    "id": "rd-003-q10",
+    "skill": "author's attitude",
+    "question": "Which statement best reflects the author's view in paragraph 5?",
+    "options": [
+     "One strategy is enough to solve the problem",
+     "Green roofs are more effective than white roofs",
+     "Combining several measures can reduce peak temperatures",
+     "The heat island effect cannot be reduced"
+    ],
+    "answer": 2,
+    "explanation": "'a combination of strategies can lower peak temperatures noticeably'."
+   }
+  ]
+ }
+]

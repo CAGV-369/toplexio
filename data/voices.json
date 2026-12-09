@@ -1,0 +1,5 @@
+{
+  "_note": "Kokoro voice ids per accent. W = woman, M = man, N = narrator, P = professor (Part C talks).",
+  "american": { "W": "af_heart", "M": "am_michael", "N": "af_bella", "P": "am_adam" },
+  "british": { "W": "bf_emma", "M": "bm_george", "N": "bf_isabella", "P": "bm_lewis" }
+}

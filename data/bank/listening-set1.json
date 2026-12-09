@@ -1,0 +1,1481 @@
+[
+ {
+  "id": "ls1-a001",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "housing",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How's your new apartment working out?"
+   },
+   {
+    "speaker": "M",
+    "text": "To be honest, I'm still getting my feet wet with paying rent and bills on my own."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a001-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He is still getting used to living on his own.",
+     "His apartment floor gets wet when it rains.",
+     "He paid all of his bills early this month.",
+     "He wants to rent a different apartment."
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "\"Getting my feet wet\" means just starting to get experience; the wet-floor option is a literal reading of the idiom."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a002",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "dining",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you like the new pasta dish at the dining hall?"
+   },
+   {
+    "speaker": "W",
+    "text": "It wasn't exactly my cup of tea."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a002-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She drank tea instead of eating pasta.",
+     "She thought the pasta was too hot.",
+     "She did not really enjoy the dish.",
+     "She has not tried the new dish yet."
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "\"Not my cup of tea\" means she didn't like it; the option about drinking tea is a literal trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a003",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "library",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Are you going to study at the library tonight?"
+   },
+   {
+    "speaker": "M",
+    "text": "With the renovation noise on every floor? I'll take my chances at the coffee shop."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a003-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "He has already finished studying for the night.",
+     "The library will be too noisy for him to study.",
+     "The coffee shop is also being renovated.",
+     "He wants to get a job at the library."
+    ],
+    "answer": 1,
+    "skill": "implied meaning",
+    "explanation": "His question about the noise implies the library is not a good place to study; the coffee shop is not being renovated."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a004",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "roommates",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "My roommate keeps borrowing my things without asking."
+   },
+   {
+    "speaker": "W",
+    "text": "Why don't you just sit down and talk to him about it?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a004-q1",
+    "prompt": "What does the woman suggest the man do?",
+    "options": [
+     "Find a new roommate",
+     "Hide his belongings",
+     "Lend his roommate more things",
+     "Discuss the problem with his roommate"
+    ],
+    "answer": 3,
+    "skill": "suggestion",
+    "explanation": "\"Why don't you...\" introduces a suggestion to talk to the roommate; \"sit down\" is not literally the point."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a005",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "campus",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Was the biology lab as hard as everyone said?"
+   },
+   {
+    "speaker": "M",
+    "text": "It wasn't nearly as difficult as I'd expected."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a005-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He did not attend the lab.",
+     "The lab was harder than he expected.",
+     "The lab was easier than he had expected.",
+     "Everyone said the lab was easy."
+    ],
+    "answer": 2,
+    "skill": "negative",
+    "explanation": "\"Wasn't nearly as difficult\" means it was much easier; the trap reverses the negative."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a006",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "dining",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "The dining hall should really stay open later during exam week."
+   },
+   {
+    "speaker": "W",
+    "text": "You can say that again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a006-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She did not hear what the man said.",
+     "She agrees with the man.",
+     "She thinks the hall is open late enough.",
+     "She wants the man to repeat himself."
+    ],
+    "answer": 1,
+    "skill": "agreement",
+    "explanation": "\"You can say that again\" expresses strong agreement, not a request to repeat."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a007",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "library",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The book I need for my history paper isn't on the shelf."
+   },
+   {
+    "speaker": "M",
+    "text": "The circulation desk can order it from another library for you."
+   },
+   {
+    "speaker": "W",
+    "text": "Really? I'll head over there right now."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a007-q1",
+    "prompt": "What will the woman probably do?",
+    "options": [
+     "Write her paper without the book",
+     "Buy the book at the bookstore",
+     "Look for the book on another shelf",
+     "Go to the circulation desk"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "\"Head over there\" refers to the circulation desk the man mentioned."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a008",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "campus",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I heard you're taking five classes and working twenty hours a week."
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, and I've really bitten off more than I can chew this semester."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a008-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She has taken on too much work.",
+     "She eats too quickly between classes.",
+     "She wants to work more hours.",
+     "She has dropped one of her classes."
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "\"Bitten off more than I can chew\" means taking on too much; the eating option is a literal trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a009",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "housing",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I just signed the lease for an off-campus apartment."
+   },
+   {
+    "speaker": "M",
+    "text": "You did? I thought you were staying in the dorms another year."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a009-q1",
+    "prompt": "What had the man assumed about the woman?",
+    "options": [
+     "She had already moved off campus.",
+     "She would live in the dorms again.",
+     "She could not afford an apartment.",
+     "She was looking for a roommate."
+    ],
+    "answer": 1,
+    "skill": "assumption",
+    "explanation": "\"I thought you were staying in the dorms\" shows his earlier assumption, which turned out wrong."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a010",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "biology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "When is our biology field trip to the wetlands?"
+   },
+   {
+    "speaker": "W",
+    "text": "It was moved from Friday to the following Tuesday because of the rain forecast."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a010-q1",
+    "prompt": "When will the field trip take place?",
+    "options": [
+     "This Friday",
+     "Next Tuesday",
+     "Next Friday",
+     "This Thursday"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "The trip was moved from Friday to the following Tuesday; Friday is the original date, a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a011",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "roommates",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Do you and your new roommate get along?"
+   },
+   {
+    "speaker": "M",
+    "text": "We hit it off the moment we met."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a011-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "They argued on the day they met.",
+     "They have not met in person yet.",
+     "They liked each other immediately.",
+     "He accidentally bumped into his roommate."
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "\"Hit it off\" means to get along well right away; \"hit\" does not mean a physical blow."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a012",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "dining",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Do you want to grab lunch at the student center?"
+   },
+   {
+    "speaker": "W",
+    "text": "I've got a meal plan at the dining hall that I've barely used."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a012-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She has already eaten lunch.",
+     "She lost her meal plan card.",
+     "She wants the man to pay for lunch.",
+     "She would prefer to eat at the dining hall."
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "Mentioning her unused meal plan implies she'd rather eat at the dining hall; \"grab\" does not mean she ate already."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a013",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "history",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you finish the reading on the Lewis and Clark expedition?"
+   },
+   {
+    "speaker": "M",
+    "text": "I didn't skip a single chapter, but I can't say it all made sense to me."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a013-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He read everything but did not understand all of it.",
+     "He skipped some of the chapters.",
+     "He understood the reading completely.",
+     "He has not started the reading yet."
+    ],
+    "answer": 0,
+    "skill": "negative",
+    "explanation": "\"Didn't skip a single chapter\" means he read it all; \"can't say it all made sense\" means he didn't fully understand."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a014",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "library",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Can you help me find sources for my paper tonight?"
+   },
+   {
+    "speaker": "W",
+    "text": "Sorry, I'm swamped. Can I take a rain check?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a014-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She needs to check the weather first.",
+     "She is too busy now but can help another time.",
+     "She has already found the sources.",
+     "She wants to walk to the library in the rain."
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "\"Take a rain check\" means postponing to a later time; the weather options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a015",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "housing",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "My dorm room is freezing at night, and the heater barely works."
+   },
+   {
+    "speaker": "M",
+    "text": "Have you thought about filing a maintenance request online?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a015-q1",
+    "prompt": "What does the man suggest the woman do?",
+    "options": [
+     "Buy a new heater",
+     "Move to another dorm",
+     "Report the problem to maintenance",
+     "Wear warmer clothes at night"
+    ],
+    "answer": 2,
+    "skill": "suggestion",
+    "explanation": "\"Have you thought about...\" introduces the suggestion to file a maintenance request."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a016",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "campus",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Are you going to the career fair tomorrow?"
+   },
+   {
+    "speaker": "W",
+    "text": "Do you think I'd pass up the chance to meet recruiters from the biotech companies?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a016-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She did not know about the career fair.",
+     "She is not interested in biotech companies.",
+     "She certainly plans to attend the fair.",
+     "She has already found a job."
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Her rhetorical question means she would never miss it; \"pass up\" is not a literal pass."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a017",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "history",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The professor's lecture on the Erie Canal was the most interesting one so far."
+   },
+   {
+    "speaker": "M",
+    "text": "Really? I found the one on the transcontinental railroad far more engaging."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a017-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He agrees that the canal lecture was the best.",
+     "He missed the lecture on the Erie Canal.",
+     "He thought the railroad lecture was boring.",
+     "He preferred a different lecture."
+    ],
+    "answer": 3,
+    "skill": "agreement",
+    "explanation": "\"Really?\" plus \"far more engaging\" shows he disagrees and liked the railroad lecture better."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a018",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "roommates",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "My roommate and I keep arguing about how loud his music is."
+   },
+   {
+    "speaker": "W",
+    "text": "The resident advisor holds mediation sessions on Thursday evenings."
+   },
+   {
+    "speaker": "M",
+    "text": "Maybe that's what we need. I'll sign us up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a018-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Ask his roommate to move out",
+     "Arrange a session with the resident advisor",
+     "Buy his roommate some headphones",
+     "Move to another room on Thursday"
+    ],
+    "answer": 1,
+    "skill": "future action",
+    "explanation": "\"I'll sign us up\" refers to the mediation session with the resident advisor."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a019",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "biology",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you understand the professor's explanation of photosynthesis?"
+   },
+   {
+    "speaker": "M",
+    "text": "Most of it went right over my head."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a019-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "The professor wrote it too high on the board.",
+     "He understood it easily.",
+     "He did not understand most of it.",
+     "The professor spoke too loudly."
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "\"Went over my head\" means it was too hard to understand; the board option is a literal reading."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a020",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "dining",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Is the dining hall serving anything vegetarian this week?"
+   },
+   {
+    "speaker": "W",
+    "text": "There's hardly a day when they don't."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a020-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "Vegetarian meals are rarely available.",
+     "The dining hall is closed this week.",
+     "She never eats at the dining hall.",
+     "Vegetarian meals are served nearly every day."
+    ],
+    "answer": 3,
+    "skill": "negative",
+    "explanation": "\"Hardly a day when they don't\" combines two negatives to mean almost every day; \"rarely\" is the trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a021",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "housing",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The landlord finally agreed to lower our rent."
+   },
+   {
+    "speaker": "M",
+    "text": "Good. But let's not count our chickens until it's in writing."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a021-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "They should not assume it is final until it is official.",
+     "They should count their money more carefully.",
+     "The landlord raises chickens on the property.",
+     "The landlord refused to lower the rent."
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "\"Don't count your chickens\" means don't assume success too early; the chickens and counting options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a022",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "library",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Excuse me, is this seat taken?"
+   },
+   {
+    "speaker": "W",
+    "text": "My friend just went to get a book from the stacks."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a022-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The man may take the seat.",
+     "The seat is broken.",
+     "Her friend will come back to the seat.",
+     "She is looking for a book."
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Explaining where her friend went implies the friend will return, so the seat is taken."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a023",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "campus",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I think the new bike paths on campus are a great improvement."
+   },
+   {
+    "speaker": "M",
+    "text": "I couldn't agree more."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a023-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He completely disagrees with the woman.",
+     "He completely agrees with the woman.",
+     "He has not seen the new bike paths.",
+     "He prefers walking to biking."
+    ],
+    "answer": 1,
+    "skill": "agreement",
+    "explanation": "\"I couldn't agree more\" is strong agreement; the negative \"couldn't\" is a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a024",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "biology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you know that octopuses have three hearts?"
+   },
+   {
+    "speaker": "W",
+    "text": "Three? I would have guessed they had just one, like us."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a024-q1",
+    "prompt": "What had the woman assumed?",
+    "options": [
+     "Octopuses have three hearts.",
+     "Humans have two hearts.",
+     "Octopuses have no heart at all.",
+     "Octopuses have only one heart."
+    ],
+    "answer": 3,
+    "skill": "assumption",
+    "explanation": "\"I would have guessed they had just one\" shows her earlier belief; three hearts is the new fact, not her assumption."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a025",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "roommates",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Have you finished cleaning the kitchen yet?"
+   },
+   {
+    "speaker": "W",
+    "text": "Have you seen the dishes still piled up in the sink?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a025-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She washed every dish.",
+     "The sink is broken.",
+     "She has not finished cleaning.",
+     "She cannot find the dishes."
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Her question points to dirty dishes, implying the cleaning isn't finished."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a026",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "history",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Are you taking American History 201 next semester?"
+   },
+   {
+    "speaker": "M",
+    "text": "Professor Grant is teaching it, isn't she? Then sign me up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a026-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "He has never heard of Professor Grant.",
+     "He likes Professor Grant's classes.",
+     "He has already taken the course.",
+     "He wants the woman to register for him."
+    ],
+    "answer": 1,
+    "skill": "implied meaning",
+    "explanation": "He wants to take the class because Grant teaches it; \"sign me up\" is not a literal request to the woman."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a027",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "dining",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The line at the dining hall goes all the way out the door."
+   },
+   {
+    "speaker": "M",
+    "text": "In that case, I'll just pick up a sandwich at the cafe on the way to class."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a027-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Wait in line at the dining hall",
+     "Skip class to eat lunch",
+     "Cook lunch in his room",
+     "Buy food at the cafe"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "He says he'll pick up a sandwich at the cafe because the dining hall line is too long."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a028",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "history",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I need primary sources on the Civil War for my paper, but the online database isn't very helpful."
+   },
+   {
+    "speaker": "W",
+    "text": "Have you looked in the special collections room? They have soldiers' letters from the 1860s."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a028-q1",
+    "prompt": "What does the woman suggest the man do?",
+    "options": [
+     "Use the library's special collections",
+     "Write letters to some soldiers",
+     "Search another online database",
+     "Change the topic of his paper"
+    ],
+    "answer": 0,
+    "skill": "suggestion",
+    "explanation": "She suggests the special collections room; writing letters is a trap built on the word \"letters.\""
+   }
+  ]
+ },
+ {
+  "id": "ls1-a029",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "housing",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How much is the deposit for the apartment on Elm Street?"
+   },
+   {
+    "speaker": "M",
+    "text": "The rent is eight hundred a month, and the deposit is half that."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a029-q1",
+    "prompt": "How much is the deposit?",
+    "options": [
+     "Eight hundred dollars",
+     "Four hundred dollars",
+     "Eighteen hundred dollars",
+     "Two hundred dollars"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Half of eight hundred is four hundred; eight hundred is the rent, a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls1-a030",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "biology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "How did your presentation on honeybees go?"
+   },
+   {
+    "speaker": "W",
+    "text": "It was a piece of cake."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-a030-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She brought cake to the class.",
+     "The bees were attracted to cake.",
+     "The presentation was very easy.",
+     "The presentation was very difficult."
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "\"A piece of cake\" means very easy; the cake options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls1-b001",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 2,
+  "topic": "housing",
+  "title": "Choosing Housing for Next Year",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "speaker": "W",
+    "text": "Hi, Mark. Have you decided where you're living next year? Housing applications are due on Friday."
+   },
+   {
+    "speaker": "M",
+    "text": "Friday? I thought we had until the end of the month. I haven't even looked at the options yet."
+   },
+   {
+    "speaker": "W",
+    "text": "They moved the deadline up this year. I'm applying for the new apartments on North Campus. Each one has its own kitchen."
+   },
+   {
+    "speaker": "M",
+    "text": "A kitchen would be nice. I'm tired of eating at the dining hall every night. But aren't those apartments a lot more expensive?"
+   },
+   {
+    "speaker": "W",
+    "text": "They cost about two hundred dollars more per semester than the regular dorms. But if you cook for yourself, you only need the smaller meal plan, so you actually end up saving money."
+   },
+   {
+    "speaker": "M",
+    "text": "That makes sense. The problem is I don't have a roommate, and I'd rather live with someone I already know."
+   },
+   {
+    "speaker": "W",
+    "text": "My brother Tom is looking for a roommate in those apartments. I think you two would get along."
+   },
+   {
+    "speaker": "M",
+    "text": "Tom from our chemistry class? That would be great. Could you give me his number?"
+   },
+   {
+    "speaker": "W",
+    "text": "Sure. Just make sure you both list each other on the application, or the housing office won't place you together."
+   },
+   {
+    "speaker": "M",
+    "text": "Thanks for the tip. I'll talk to him and fill out the form online tonight."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-b001-q1",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+     "Plans for where to live next year",
+     "A problem with the dining hall food",
+     "An assignment for their chemistry class",
+     "How to cook inexpensive meals"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The whole conversation is about housing applications and apartments for next year."
+   },
+   {
+    "id": "ls1-b001-q2",
+    "prompt": "Why did the man think he had more time?",
+    "options": [
+     "He had already submitted an application.",
+     "He had heard the dorms were full.",
+     "He believed the deadline was at the end of the month.",
+     "He thought the apartments were not ready yet."
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "He says he thought they had until the end of the month; Friday is the real deadline."
+   },
+   {
+    "id": "ls1-b001-q3",
+    "prompt": "According to the woman, how can students in the new apartments save money?",
+    "options": [
+     "By sharing textbooks with roommates",
+     "By buying a smaller meal plan",
+     "By working at the housing office",
+     "By living with three roommates"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Cooking for yourself means you only need the smaller meal plan."
+   },
+   {
+    "id": "ls1-b001-q4",
+    "prompt": "What will the man probably do tonight?",
+    "options": [
+     "Visit the North Campus apartments",
+     "Go to the housing office in person",
+     "Eat dinner at the dining hall",
+     "Submit his housing application"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "He says he will fill out the form online tonight."
+   }
+  ]
+ },
+ {
+  "id": "ls1-b002",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 1,
+  "topic": "library",
+  "title": "Reserving a Group Study Room",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between a student and a librarian."
+   },
+   {
+    "speaker": "M",
+    "text": "Hi, I'd like to reserve a group study room for this Thursday afternoon. My biology project group needs a place to practice our presentation."
+   },
+   {
+    "speaker": "W",
+    "text": "Sure. How many people are in your group?"
+   },
+   {
+    "speaker": "M",
+    "text": "Five, including me. And we'll need a screen to show our slides."
+   },
+   {
+    "speaker": "W",
+    "text": "Okay. The rooms with screens are on the second floor, but they fill up fast. Let me check. Room 214 is free from two to four on Thursday."
+   },
+   {
+    "speaker": "M",
+    "text": "Perfect. Our presentation is on Friday morning, so that timing works well."
+   },
+   {
+    "speaker": "W",
+    "text": "Great. I just need your student ID number. Also, keep in mind that we hold reservations for only fifteen minutes. If your group isn't there by two fifteen, the room goes to someone on the waiting list."
+   },
+   {
+    "speaker": "M",
+    "text": "Good to know. Can we bring food into the room?"
+   },
+   {
+    "speaker": "W",
+    "text": "Drinks with lids are fine, but no food in the study rooms. There's a cafe on the first floor if you get hungry."
+   },
+   {
+    "speaker": "M",
+    "text": "Okay, thanks. I'll send my group a message right away so everyone knows to arrive early."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-b002-q1",
+    "prompt": "What is the purpose of the man's visit?",
+    "options": [
+     "To return a biology book",
+     "To ask about a job at the library",
+     "To print his presentation slides",
+     "To book a room for his group"
+    ],
+    "answer": 3,
+    "skill": "main idea",
+    "explanation": "He asks to reserve a group study room; the slides and biology are only background details."
+   },
+   {
+    "id": "ls1-b002-q2",
+    "prompt": "Why does the man need a room with a screen?",
+    "options": [
+     "To display his group's slides",
+     "To watch a biology film",
+     "To take an online exam",
+     "To hold a video call with the professor"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "He says they need a screen to show their slides."
+   },
+   {
+    "id": "ls1-b002-q3",
+    "prompt": "What happens if the group arrives after two fifteen?",
+    "options": [
+     "They must pay a late fee.",
+     "They will be moved to the first floor.",
+     "The room may be given to other students.",
+     "Their time will be cut in half."
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "The librarian says the room goes to someone on the waiting list."
+   },
+   {
+    "id": "ls1-b002-q4",
+    "prompt": "What will the man probably do next?",
+    "options": [
+     "Buy food at the cafe",
+     "Go up to the second floor",
+     "Cancel his reservation",
+     "Send a message to his group"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "He says he will message his group so they arrive early."
+   }
+  ]
+ },
+ {
+  "id": "ls1-c001",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 2,
+  "topic": "biology",
+  "title": "Monarch Butterfly Migration",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a biology class."
+   },
+   {
+    "speaker": "P",
+    "text": "Today I want to talk about one of the most remarkable journeys in the animal world, the migration of the monarch butterfly. Every fall, millions of monarchs from the eastern United States and Canada fly south, some traveling nearly three thousand miles, to spend the winter in the mountain forests of central Mexico."
+   },
+   {
+    "speaker": "P",
+    "text": "Now, what makes this migration so unusual is that no single butterfly makes the whole round trip. Most monarchs live only two to six weeks. But the generation that's born in late summer is different. These butterflies can live up to eight months. They delay reproduction, store fat, and use that energy for the long flight south."
+   },
+   {
+    "speaker": "P",
+    "text": "So how do they find their way to a place they've never been? Researchers believe monarchs use the position of the sun as a compass. They seem to have a kind of internal clock, partly located in their antennae, that helps them adjust for the sun's movement across the sky during the day. There's also evidence that they can sense the Earth's magnetic field, which may help on cloudy days."
+   },
+   {
+    "speaker": "P",
+    "text": "In the spring, the butterflies leave Mexico and begin flying north. They lay their eggs on milkweed plants, which are the only plants monarch caterpillars can eat. It then takes three or four generations, each one moving a little farther north, to complete the return trip."
+   },
+   {
+    "speaker": "P",
+    "text": "Unfortunately, monarch populations have declined sharply in recent decades, partly because milkweed has disappeared from many farms and roadsides. Next time, we'll look at some conservation programs that are trying to reverse that trend."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-c001-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "How monarch butterflies complete their migration",
+     "Why caterpillars eat only one kind of plant",
+     "The mountain forests of central Mexico",
+     "How scientists tag butterflies for research"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The professor explains the route, the long-lived generation, navigation, and the return trip of the migration."
+   },
+   {
+    "id": "ls1-c001-q2",
+    "prompt": "What is special about monarchs born in late summer?",
+    "options": [
+     "They live much longer than other monarchs.",
+     "They cannot fly long distances.",
+     "They lay their eggs in Mexico in the fall.",
+     "They feed only on milkweed leaves."
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "The late-summer generation can live up to eight months instead of a few weeks."
+   },
+   {
+    "id": "ls1-c001-q3",
+    "prompt": "According to the professor, what helps monarchs find their way?",
+    "options": [
+     "The smell of milkweed plants",
+     "The sun and an internal clock",
+     "Following older butterflies",
+     "Ocean winds along the coast"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Monarchs use the sun as a compass, adjusted by an internal clock."
+   },
+   {
+    "id": "ls1-c001-q4",
+    "prompt": "What will the professor probably discuss next?",
+    "options": [
+     "The life cycle of moths",
+     "Bird migration routes",
+     "How milkweed is grown on farms",
+     "Efforts to protect monarch populations"
+    ],
+    "answer": 3,
+    "skill": "inference",
+    "explanation": "He says next time they will look at conservation programs."
+   }
+  ]
+ },
+ {
+  "id": "ls1-c002",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 3,
+  "topic": "biology",
+  "title": "How Desert Plants Save Water",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a botany class."
+   },
+   {
+    "speaker": "P",
+    "text": "Last week we talked about how plants lose water through tiny openings on their leaves called stomata. Today, let's look at how desert plants deal with that problem, since in a place like the Sonoran Desert, every drop of water counts."
+   },
+   {
+    "speaker": "P",
+    "text": "The first strategy is structural. Many desert plants, cacti being the most familiar example, have reduced their leaves to spines or eliminated leaves altogether. Photosynthesis takes place in the thick green stem instead. Less surface area means less water escapes. The spines also provide a little shade and protect the plant from thirsty animals."
+   },
+   {
+    "speaker": "P",
+    "text": "The second strategy involves storage. A saguaro cactus has a pleated stem that works a bit like an accordion. After a heavy rain, the pleats expand as the plant absorbs water, and a large saguaro can hold more than a thousand liters. During the dry season, the stem slowly shrinks again."
+   },
+   {
+    "speaker": "P",
+    "text": "The third strategy is chemical, and it's the most surprising. Most plants open their stomata during the day to take in carbon dioxide. But daytime is exactly when the desert is hottest, so a lot of water would be lost. Many cacti use a process called CAM photosynthesis. They open their stomata only at night, when it's cooler, and store the carbon dioxide as an acid. Then, during the day, with the stomata closed, they use that stored carbon dioxide to make sugar."
+   },
+   {
+    "speaker": "P",
+    "text": "The trade-off is that CAM plants grow very slowly. A young saguaro may be only a few centimeters tall after its first ten years. In other words, these plants have chosen survival over speed."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-c002-q1",
+    "prompt": "What is the main topic of the lecture?",
+    "options": [
+     "Ways desert plants conserve water",
+     "The animals of the Sonoran Desert",
+     "Why cacti grow so quickly",
+     "How rain forms over the desert"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The lecture covers structural, storage, and chemical ways desert plants save water."
+   },
+   {
+    "id": "ls1-c002-q2",
+    "prompt": "What does the professor say about the saguaro's pleated stem?",
+    "options": [
+     "It protects the plant from animals.",
+     "It closes tightly at night.",
+     "It expands to store water.",
+     "It produces the plant's seeds."
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "The pleats expand like an accordion as the plant absorbs water; protection is what the spines do."
+   },
+   {
+    "id": "ls1-c002-q3",
+    "prompt": "When do CAM plants open their stomata?",
+    "options": [
+     "Only after heavy rain",
+     "During the hottest part of the day",
+     "In early spring",
+     "At night"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "CAM plants open their stomata only at night, when it is cooler; daytime is the trap."
+   },
+   {
+    "id": "ls1-c002-q4",
+    "prompt": "How does the professor organize the lecture?",
+    "options": [
+     "By comparing two desert regions",
+     "By describing three survival strategies",
+     "By telling the history of a discovery",
+     "By listing desert plants in order of size"
+    ],
+    "answer": 1,
+    "skill": "inference",
+    "explanation": "He presents a first, second, and third strategy."
+   }
+  ]
+ },
+ {
+  "id": "ls1-c003",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 1,
+  "topic": "history",
+  "title": "The Pony Express",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a talk in a United States history class."
+   },
+   {
+    "speaker": "W",
+    "text": "Today we're going to look at a short but famous chapter in American history, the Pony Express. It began in April 1860, and its goal was simple: to carry mail between Saint Joseph, Missouri, and Sacramento, California, as quickly as possible."
+   },
+   {
+    "speaker": "W",
+    "text": "Before the Pony Express, a letter sent from the East to California could take three weeks or more by stagecoach, and even longer by ship. The Pony Express promised to do it in about ten days."
+   },
+   {
+    "speaker": "W",
+    "text": "How did it work? The company built a chain of almost two hundred stations along the route, about ten to fifteen miles apart. A rider would gallop to the next station, jump onto a fresh horse, and keep going. After about seventy-five miles, a new rider would take over the mail bag. Riders had to be light, so the company preferred young men who weighed less than about one hundred twenty-five pounds."
+   },
+   {
+    "speaker": "W",
+    "text": "The job was hard and dangerous. Riders crossed deserts and mountains in all kinds of weather, often at night."
+   },
+   {
+    "speaker": "W",
+    "text": "But here's the surprising part. The Pony Express lasted only about eighteen months. In October 1861, the transcontinental telegraph line was completed. Messages that once took ten days could now be sent in minutes, and the Pony Express went out of business just two days later. Even so, it became a lasting symbol of speed and courage in the American West."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls1-c003-q1",
+    "prompt": "What is the talk mainly about?",
+    "options": [
+     "The history of the Pony Express",
+     "The building of the first railroad",
+     "Daily life in early California",
+     "How horses were trained in the West"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The speaker describes how the Pony Express began, worked, and ended."
+   },
+   {
+    "id": "ls1-c003-q2",
+    "prompt": "How long did the Pony Express take to deliver a letter across the route?",
+    "options": [
+     "About three weeks",
+     "About two days",
+     "A few minutes",
+     "About ten days"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "It promised delivery in about ten days; three weeks was the stagecoach time."
+   },
+   {
+    "id": "ls1-c003-q3",
+    "prompt": "What does the speaker say about the riders?",
+    "options": [
+     "They were usually older men.",
+     "They rode the entire route alone.",
+     "They had to be fairly light.",
+     "They traveled only during the day."
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "The company preferred riders under about one hundred twenty-five pounds; they changed every seventy-five miles."
+   },
+   {
+    "id": "ls1-c003-q4",
+    "prompt": "Why did the Pony Express go out of business?",
+    "options": [
+     "The telegraph made it unnecessary.",
+     "Too many riders were injured.",
+     "The stations were too far apart.",
+     "The government stopped paying for it."
+    ],
+    "answer": 0,
+    "skill": "inference",
+    "explanation": "It closed two days after the telegraph line was finished, so the telegraph replaced it."
+   }
+  ]
+ }
+]

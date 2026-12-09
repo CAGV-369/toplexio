@@ -1,0 +1,6 @@
+.venv-tts/
+__pycache__/
+*.pyc
+.DS_Store
+.remember/
+*.wav

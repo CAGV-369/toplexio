@@ -1,0 +1,294 @@
+[
+ {
+  "id": "rd-004",
+  "kind": "passage",
+  "section": "reading",
+  "title": "Surviving in the Desert",
+  "topic": "botany",
+  "paragraphs": [
+   "Deserts receive less than 250 millimeters of rain a year, and in many of them daytime temperatures rise above 40 degrees Celsius. Under these conditions, the main challenge for a plant is not finding sunlight, which is abundant, but obtaining and keeping water. Desert plants have developed three broad strategies to meet this challenge.",
+   "The first strategy is to store water. Cacti and other succulents have thick, fleshy stems or leaves that hold water collected during rare rainstorms. The saguaro cactus of the Sonoran Desert, for instance, can absorb hundreds of liters after a single heavy rain, and its pleated stem expands like an accordion to make room. A waxy coating on the surface slows evaporation, and in most cacti the leaves have been reduced to spines, which lose almost no water and also discourage thirsty animals.",
+   "A second strategy is to reach water that other plants cannot. The mesquite tree sends its roots down as far as 50 meters to tap groundwater. Other species do the opposite: they spread a wide network of shallow roots just below the surface, so that they can quickly absorb even a light rain before it evaporates.",
+   "The third strategy is avoidance. Many desert wildflowers spend most of their lives as seeds lying in the soil. Only after a heavy rain do they sprout, grow, flower, and produce new seeds, sometimes within a few weeks. Their seeds can remain alive for years, waiting for the right conditions. When enough rain falls, these plants can turn a brown landscape bright with color almost overnight.",
+   "Desert plants also save water through the way they handle gas exchange. Plants normally open small pores in their leaves during the day to take in carbon dioxide, but open pores also let water escape. Many cacti open their pores only at night, when the air is cooler and more humid, and store the carbon dioxide until the sun rises and photosynthesis can begin."
+  ],
+  "questions": [
+   {
+    "id": "rd-004-q01",
+    "skill": "main idea",
+    "question": "What does the passage mainly discuss?",
+    "options": [
+     "The history of the Sonoran Desert",
+     "Why deserts receive so little rain",
+     "How animals depend on desert plants",
+     "Ways in which desert plants obtain and conserve water"
+    ],
+    "answer": 3,
+    "explanation": "Each paragraph describes a strategy for getting or keeping water."
+   },
+   {
+    "id": "rd-004-q02",
+    "skill": "detail",
+    "question": "According to paragraph 1, what is the main challenge for desert plants?",
+    "options": [
+     "Surviving cold nights",
+     "Protecting themselves from animals",
+     "Getting enough sunlight",
+     "Getting and keeping water"
+    ],
+    "answer": 3,
+    "explanation": "'the main challenge ... is ... obtaining and keeping water'."
+   },
+   {
+    "id": "rd-004-q03",
+    "skill": "purpose",
+    "question": "Why does the author mention an accordion in paragraph 2?",
+    "options": [
+     "To show how spines are formed",
+     "To describe the sound of the desert wind",
+     "To explain how the saguaro's stem expands",
+     "To compare cacti to musical instruments"
+    ],
+    "answer": 2,
+    "explanation": "The pleated stem 'expands like an accordion to make room' for water."
+   },
+   {
+    "id": "rd-004-q04",
+    "skill": "negative fact",
+    "question": "According to paragraph 2, all of the following help cacti conserve water EXCEPT",
+    "options": [
+     "large, flat leaves",
+     "thick, fleshy stems",
+     "spines instead of leaves",
+     "a waxy surface"
+    ],
+    "answer": 0,
+    "explanation": "Large, flat leaves are not mentioned; cacti have reduced leaves to spines."
+   },
+   {
+    "id": "rd-004-q05",
+    "skill": "vocabulary in context",
+    "question": "The word \"tap\" in paragraph 3 is closest in meaning to",
+    "options": [
+     "measure",
+     "block",
+     "reach and use",
+     "cover"
+    ],
+    "answer": 2,
+    "explanation": "The roots go deep to reach and use groundwater."
+   },
+   {
+    "id": "rd-004-q06",
+    "skill": "contrast",
+    "question": "How do the shallow-rooted plants in paragraph 3 differ from the mesquite?",
+    "options": [
+     "They store water in their stems",
+     "They absorb rain quickly near the surface",
+     "They need more sunlight",
+     "They grow only after heavy rain"
+    ],
+    "answer": 1,
+    "explanation": "They 'do the opposite': shallow roots catch light rain before it evaporates."
+   },
+   {
+    "id": "rd-004-q07",
+    "skill": "reference",
+    "question": "The word \"Their\" in paragraph 4 (\"Their seeds\") refers to",
+    "options": [
+     "desert wildflowers",
+     "brown landscapes",
+     "new seeds",
+     "heavy rains"
+    ],
+    "answer": 0,
+    "explanation": "It refers to the desert wildflowers described in the paragraph."
+   },
+   {
+    "id": "rd-004-q08",
+    "skill": "inference",
+    "question": "What can be inferred from paragraph 4 about desert wildflowers?",
+    "options": [
+     "They need deep roots to survive",
+     "They grow only in the Sonoran Desert",
+     "They bloom every month of the year",
+     "They may not appear at all in a very dry year"
+    ],
+    "answer": 3,
+    "explanation": "They sprout only after heavy rain, so in a dry year they stay as seeds."
+   },
+   {
+    "id": "rd-004-q09",
+    "skill": "detail",
+    "question": "According to paragraph 5, why do many cacti open their pores at night?",
+    "options": [
+     "To lose less water",
+     "To absorb moonlight",
+     "To release extra heat",
+     "To attract insects"
+    ],
+    "answer": 0,
+    "explanation": "Open pores let water escape; at night the air is cooler and more humid, so less is lost."
+   },
+   {
+    "id": "rd-004-q10",
+    "skill": "vocabulary in context",
+    "question": "The word \"abundant\" in paragraph 1 is closest in meaning to",
+    "options": [
+     "weak",
+     "plentiful",
+     "rare",
+     "dangerous"
+    ],
+    "answer": 1,
+    "explanation": "Sunlight is plentiful in the desert."
+   }
+  ]
+ },
+ {
+  "id": "rd-005",
+  "kind": "passage",
+  "section": "reading",
+  "title": "The Erie Canal",
+  "topic": "history",
+  "paragraphs": [
+   "In the early nineteenth century, the Appalachian Mountains formed a barrier between the farms of the American interior and the cities of the Atlantic coast. Moving a ton of grain from the Great Lakes region to New York City by wagon could cost more than the grain itself was worth. Many people believed that a water route was the solution, but few thought one could be built.",
+   "DeWitt Clinton, who later became governor of New York, was among those who did. He argued for a canal that would connect the Hudson River at Albany with Lake Erie at Buffalo, a distance of about 580 kilometers. Critics called the project \"Clinton's Ditch\" and predicted that it would fail. The federal government refused to help pay for it, so the state of New York financed the work itself.",
+   "Construction began in 1817 and was completed in 1825. Because there were few trained engineers in the country at the time, many of the builders learned their skills on the job. Workers, many of them recent immigrants, dug the channel largely by hand and with the help of horses. The greatest engineering challenge was the difference in height between the two ends of the route. The canal had to rise about 170 meters, which required a series of 83 locks, chambers that raise or lower boats from one water level to another.",
+   "The canal was an immediate success. The cost of shipping goods between Buffalo and New York City fell by roughly 90 percent, and the time required dropped from several weeks to about eight days. Farmers in the interior could now sell their crops in eastern markets, and manufactured goods flowed west in return. Tolls collected from boats paid back the cost of construction within about ten years.",
+   "The canal's effects went beyond trade. Towns such as Rochester, Syracuse, and Buffalo grew rapidly along its route, and New York City became the country's leading port. The project also inspired other states to build canals of their own, although the arrival of the railroads a few decades later soon reduced their importance."
+  ],
+  "questions": [
+   {
+    "id": "rd-005-q01",
+    "skill": "main idea",
+    "question": "What is the passage mainly about?",
+    "options": [
+     "The life of DeWitt Clinton",
+     "Farming in the Great Lakes region",
+     "The building of the Erie Canal and its effects",
+     "The growth of American railroads"
+    ],
+    "answer": 2,
+    "explanation": "It explains why the canal was needed, how it was built and what it changed."
+   },
+   {
+    "id": "rd-005-q02",
+    "skill": "detail",
+    "question": "According to paragraph 1, what problem did the canal help solve?",
+    "options": [
+     "A shortage of farms in the interior",
+     "Floods along the Hudson River",
+     "A lack of workers in New York City",
+     "The high cost of moving goods over the mountains"
+    ],
+    "answer": 3,
+    "explanation": "Shipping grain by wagon could cost more than the grain was worth."
+   },
+   {
+    "id": "rd-005-q03",
+    "skill": "inference",
+    "question": "Why did critics call the project \"Clinton's Ditch\"?",
+    "options": [
+     "It was very deep",
+     "It was named after a river",
+     "They doubted it would succeed",
+     "Clinton dug it himself"
+    ],
+    "answer": 2,
+    "explanation": "The nickname came from critics who 'predicted that it would fail'."
+   },
+   {
+    "id": "rd-005-q04",
+    "skill": "detail",
+    "question": "According to paragraph 2, who paid for the canal?",
+    "options": [
+     "Private companies",
+     "The federal government",
+     "The state of New York",
+     "Farmers in the interior"
+    ],
+    "answer": 2,
+    "explanation": "'the state of New York financed the work itself'."
+   },
+   {
+    "id": "rd-005-q05",
+    "skill": "vocabulary in context",
+    "question": "The word \"chambers\" in paragraph 3 is closest in meaning to",
+    "options": [
+     "bridges",
+     "machines",
+     "tunnels",
+     "enclosed spaces"
+    ],
+    "answer": 3,
+    "explanation": "Locks are enclosed spaces that raise or lower boats."
+   },
+   {
+    "id": "rd-005-q06",
+    "skill": "detail",
+    "question": "According to paragraph 3, why were 83 locks needed?",
+    "options": [
+     "To collect tolls from boats",
+     "To control floods",
+     "To separate fresh and salt water",
+     "To deal with the difference in height along the route"
+    ],
+    "answer": 3,
+    "explanation": "The canal had to rise about 170 meters, which required a series of locks."
+   },
+   {
+    "id": "rd-005-q07",
+    "skill": "detail",
+    "question": "According to paragraph 4, how did the canal change shipping between Buffalo and New York City?",
+    "options": [
+     "It became cheaper and faster",
+     "It was limited to manufactured goods",
+     "It became more dangerous",
+     "It required more horses"
+    ],
+    "answer": 0,
+    "explanation": "Costs fell about 90 percent and time dropped to about eight days."
+   },
+   {
+    "id": "rd-005-q08",
+    "skill": "reference",
+    "question": "The word \"their\" in paragraph 4 (\"sell their crops\") refers to",
+    "options": [
+     "manufactured goods",
+     "boats",
+     "eastern markets",
+     "farmers"
+    ],
+    "answer": 3,
+    "explanation": "Farmers sold their own crops."
+   },
+   {
+    "id": "rd-005-q09",
+    "skill": "negative fact",
+    "question": "Which of the following is NOT mentioned as a result of the canal?",
+    "options": [
+     "Growth of towns along the route",
+     "New York City becoming the leading port",
+     "A decrease in immigration",
+     "Other states building canals"
+    ],
+    "answer": 2,
+    "explanation": "Immigration decreasing is not mentioned."
+   },
+   {
+    "id": "rd-005-q10",
+    "skill": "inference",
+    "question": "What can be inferred from paragraph 5 about canals after the railroads arrived?",
+    "options": [
+     "They were converted into railroads",
+     "They carried more goods than before",
+     "They became less important for transportation",
+     "They were all closed immediately"
+    ],
+    "answer": 2,
+    "explanation": "Railroads 'soon reduced their importance'."
+   }
+  ]
+ }
+]

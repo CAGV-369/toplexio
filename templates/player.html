@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toplexio · Listening</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e4df;--acc:#2f6fdb;--bad:#c0392b}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201f;--ink:#ecece8;--mute:#a3a39c;--line:#34342f;--acc:#6b9cf0;--bad:#e2685b}}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:24px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+button{font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+.muted{color:var(--mute);font-size:13px}ol{padding-left:22px}li{margin:8px 0}
+.opt{display:block;margin-left:4px}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px}.bar>i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+.err{color:var(--bad)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script type="module">
+const D = /*__TOPLEXIO_DATA__*/null;
+const T = D.t, esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const KEY = "toplexio-plays";
+const plays = JSON.parse(localStorage.getItem(KEY) || "{}");
+const live = D.entries.filter(e => !e.audio);
+
+let html = `<h1>${esc(T.player_title)}</h1><p class="muted">${esc(T.player_intro)}</p>`;
+if (live.length) {
+  html += `<section class="card" id="livebox"><b>${esc(T.live_title)}</b>
+    <p class="muted">${esc(T.live_intro)}</p>
+    <button id="prep">${esc(T.live_prepare)}</button> <span class="muted" id="livestate"></span>
+    <div class="bar"><i id="liveprog"></i></div></section>`;
+}
+D.entries.forEach((e, i) => {
+  html += `<section class="card"><b>${i + 1}. Part ${esc(e.part)}</b> <span class="muted">${esc(e.id)}</span>
+  <p><button data-i="${i}">${esc(T.play)}</button> <span class="muted" id="left${i}"></span></p><audio id="a${i}" ${e.audio ? `src="${e.audio}"` : ""} preload="auto"></audio>
+  <ol>${e.questions.map(q => `<li><span class="muted">${esc(T.question)} ${esc(q.id)}</span>${q.options.map((o, j) => `<span class="opt">(${"ABCD"[j]}) ${esc(o)}</span>`).join("")}</li>`).join("")}</ol></section>`;
+});
+document.getElementById("app").innerHTML = html;
+
+function ready(i) { return !!document.getElementById("a" + i).getAttribute("src"); }
+function refresh(i) {
+  const used = plays[D.entries[i].id] || 0, left = Math.max(0, D.max_plays - used);
+  document.getElementById("left" + i).textContent = !ready(i) ? T.live_waiting : (left ? left + " " + T.plays_left : T.no_plays);
+  document.querySelector(`button[data-i="${i}"]`).disabled = !left || !ready(i);
+}
+D.entries.forEach((_, i) => refresh(i));
+document.querySelectorAll("button[data-i]").forEach(b => b.onclick = () => {
+  const i = +b.dataset.i, id = D.entries[i].id;
+  plays[id] = (plays[id] || 0) + 1; localStorage.setItem(KEY, JSON.stringify(plays));
+  const a = document.getElementById("a" + i); a.currentTime = 0; a.play(); refresh(i);
+});
+
+function wavBlob(samples, sr) {
+  const buf = new ArrayBuffer(44 + samples.length * 2), v = new DataView(buf);
+  const w = (o, s) => [...s].forEach((c, k) => v.setUint8(o + k, c.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + samples.length * 2, true); w(8, "WAVE"); w(12, "fmt ");
+  v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true);
+  v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, samples.length * 2, true);
+  for (let k = 0; k < samples.length; k++) v.setInt16(44 + k * 2, Math.max(-1, Math.min(1, samples[k])) * 32767, true);
+  return new Blob([buf], { type: "audio/wav" });
+}
+
+async function loadModel(prog) {
+  const { KokoroTTS } = await import(D.kokoro.module);
+  const opts = d => ({ dtype: d === "webgpu" ? "fp32" : "q8", device: d,
+    progress_callback: p => { if (p && p.progress != null) prog.style.width = Math.round(p.progress) + "%"; } });
+  if ("gpu" in navigator) {
+    try { return await KokoroTTS.from_pretrained(D.kokoro.model, opts("webgpu")); } catch (e) { console.warn("WebGPU failed, using WASM", e); }
+  }
+  return await KokoroTTS.from_pretrained(D.kokoro.model, opts("wasm"));
+}
+
+const prep = document.getElementById("prep");
+if (prep) prep.onclick = async () => {
+  const state = document.getElementById("livestate"), prog = document.getElementById("liveprog");
+  prep.disabled = true;
+  try {
+    state.textContent = T.live_loading;
+    const t0 = performance.now();
+    const tts = await loadModel(prog);
+    let done = 0; const total = live.reduce((n, e) => n + e.speak.length, 0);
+    for (const e of live) {
+      const parts = []; let sr = 24000;
+      for (const ln of e.speak) {
+        state.textContent = `${T.live_generating} ${done + 1}/${total}`;
+        const a = await tts.generate(ln.text, { voice: ln.voice, speed: D.speed || 1 });
+        sr = a.sampling_rate || sr; parts.push(a.audio); parts.push(new Float32Array(Math.round(sr * 0.6)));
+        done++; prog.style.width = Math.round(done / total * 100) + "%";
+      }
+      const n = parts.reduce((k, p) => k + p.length, 0), all = new Float32Array(n);
+      let off = 0; for (const p of parts) { all.set(p, off); off += p.length; }
+      const i = D.entries.indexOf(e);
+      document.getElementById("a" + i).src = URL.createObjectURL(wavBlob(all, sr));
+      refresh(i);
+    }
+    state.textContent = `${T.live_ready} (${Math.round((performance.now() - t0) / 1000)} s)`;
+  } catch (err) {
+    console.error(err);
+    state.innerHTML = `<span class="err">${esc(T.live_error)}</span>`;
+    prep.disabled = false;
+  }
+};
+</script>
+</body>
+</html>

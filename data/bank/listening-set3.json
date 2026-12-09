@@ -1,0 +1,1473 @@
+[
+ {
+  "id": "ls3-a001",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "travel",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you manage to get a cheap flight home for spring break?"
+   },
+   {
+    "speaker": "M",
+    "text": "Are you kidding? Fares cost an arm and a leg this year."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a001-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He hurt his arm while traveling",
+     "Plane tickets were very expensive",
+     "He got a discount on his fare",
+     "He will walk part of the way home"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'Cost an arm and a leg' means very expensive; options about body parts are literal-reading traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a002",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "sports",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "How did the soccer team do against State yesterday?"
+   },
+   {
+    "speaker": "W",
+    "text": "They won hands down."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a002-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "The game was very close",
+     "Some players injured their hands",
+     "The team won easily",
+     "The team lost by one goal"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Won hands down' means won easily; the injured-hands option is a literal trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a003",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "You look a little under the weather, Tom."
+   },
+   {
+    "speaker": "M",
+    "text": "Yeah, I think I'm coming down with the flu that's going around."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a003-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He got caught in the rain",
+     "He thinks he is getting sick",
+     "He is worried about the forecast",
+     "He is going down to the clinic"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'Coming down with' means becoming ill; weather and 'going down' are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a004",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "weekend plans",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Want to go hiking Saturday? We could head out early."
+   },
+   {
+    "speaker": "W",
+    "text": "I'll have to take a rain check. My cousin is visiting this weekend."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a004-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She would like to go another time",
+     "She will check the weather report",
+     "It is supposed to rain on Saturday",
+     "She wants to bring her cousin hiking"
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "A 'rain check' is a polite postponement; the weather options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a005",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you catch the 8:15 bus this morning?"
+   },
+   {
+    "speaker": "M",
+    "text": "No, I missed it by a hair, so I ended up walking."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a005-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He needed to get a haircut",
+     "He barely missed the bus",
+     "He caught the bus at the last second",
+     "The bus arrived very late"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'By a hair' means by a very small margin; the haircut option is a sound-alike trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a006",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "economics",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "How's your economics paper coming along?"
+   },
+   {
+    "speaker": "W",
+    "text": "I'm finally on the home stretch."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a006-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She is writing the paper at home",
+     "She has just started the paper",
+     "She has almost finished the paper",
+     "She asked for a longer deadline"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'On the home stretch' means near the end; 'at home' and 'stretch the deadline' are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a007",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "sports",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I heard you're thinking about trying out for the swim team."
+   },
+   {
+    "speaker": "M",
+    "text": "I am, but I'm getting cold feet about the tryouts."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a007-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "The pool water is too cold",
+     "He has injured his feet",
+     "He is nervous about trying out",
+     "He has already made the team"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Getting cold feet' means becoming nervous; cold water and feet are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a008",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "travel",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How was the drive back from the coast?"
+   },
+   {
+    "speaker": "M",
+    "text": "Smooth sailing the whole way."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a008-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "The trip went without any problems",
+     "He returned by boat",
+     "He went sailing at the coast",
+     "The drive was slowed by storms"
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "'Smooth sailing' means easy and trouble-free; boat options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a009",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Is the morning train to Boston usually on time?"
+   },
+   {
+    "speaker": "W",
+    "text": "Well, I've never once made it to my nine o'clock class when I took it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a009-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The train is often late",
+     "She does not take classes in Boston",
+     "The train leaves at nine o'clock",
+     "She prefers to drive to class"
+    ],
+    "answer": 0,
+    "skill": "implied meaning",
+    "explanation": "She always arrives late on it, implying delays; 'nine o'clock' is a detail trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a010",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The campus clinic is open on Saturdays, isn't it?"
+   },
+   {
+    "speaker": "M",
+    "text": "It used to be, before the budget cuts."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a010-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "The clinic has just added Saturday hours",
+     "The clinic budget was increased",
+     "He has never been to the clinic",
+     "The clinic is no longer open on Saturdays"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "'Used to be' signals the situation has changed; it is not open now."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a011",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "sociology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you finish the reading for sociology?"
+   },
+   {
+    "speaker": "W",
+    "text": "I read the first page about five times."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a011-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She finished it five times faster than usual",
+     "The assignment was only one page long",
+     "She had trouble getting through the reading",
+     "She read the chapter five times"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Rereading the first page repeatedly means she could not make progress; the number five is a detail trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a012",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "weekend plans",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Are you coming to Amy's party Friday night?"
+   },
+   {
+    "speaker": "M",
+    "text": "I have an exam at eight on Saturday morning."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a012-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "The party starts at eight o'clock",
+     "Amy is also taking the exam",
+     "He will study at the party",
+     "He probably will not go to the party"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "An early exam the next day implies he will skip the party; 'eight' is a time trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a013",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "sports",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Is the gym crowded in the evenings?"
+   },
+   {
+    "speaker": "W",
+    "text": "Let's put it this way: I've started going at six in the morning."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a013-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The gym closes at six in the evening",
+     "She prefers to exercise with friends",
+     "The gym is very busy at night",
+     "The gym is empty in the evening"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "She changed her schedule to avoid crowds, implying evenings are busy."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a014",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Can I park in the lot behind the library?"
+   },
+   {
+    "speaker": "M",
+    "text": "Only if you don't mind paying a fifty-dollar fine."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a014-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "Parking there costs fifty dollars a day",
+     "The lot is closed for repairs",
+     "She is not allowed to park there",
+     "She can park there for free"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Mentioning a fine implies parking is prohibited; a daily fee is a literal misreading."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a015",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "My allergies are driving me crazy this week."
+   },
+   {
+    "speaker": "W",
+    "text": "Why not stop by the clinic? They give out free samples of allergy medicine."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a015-q1",
+    "prompt": "What does the woman suggest the man do?",
+    "options": [
+     "Buy medicine at a pharmacy",
+     "Go to the campus clinic",
+     "Stay inside for the week",
+     "Drive to see a specialist"
+    ],
+    "answer": 1,
+    "skill": "suggestion",
+    "explanation": "'Why not...' introduces a suggestion; 'driving me crazy' does not involve a car."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a016",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "travel",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I can't decide whether to fly or take the bus to Chicago."
+   },
+   {
+    "speaker": "M",
+    "text": "If I were you, I'd add up the total cost, including getting to and from the airport."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a016-q1",
+    "prompt": "What does the man suggest the woman do?",
+    "options": [
+     "Take the bus because it is faster",
+     "Ask him for a ride to the airport",
+     "Consider all the costs of each option",
+     "Book the cheapest flight right away"
+    ],
+    "answer": 2,
+    "skill": "suggestion",
+    "explanation": "'If I were you, I'd...' signals advice to compare total costs, not a specific choice."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a017",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "psychology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I keep forgetting the terms for my psychology quiz."
+   },
+   {
+    "speaker": "W",
+    "text": "Have you tried making flash cards and quizzing yourself?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a017-q1",
+    "prompt": "What does the woman suggest?",
+    "options": [
+     "Asking the professor for the terms",
+     "Taking the quiz at a later date",
+     "Forming a study group in class",
+     "Testing himself with flash cards"
+    ],
+    "answer": 3,
+    "skill": "suggestion",
+    "explanation": "The question 'Have you tried...' recommends self-quizzing with flash cards."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a018",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The shuttle to the stadium was packed tonight."
+   },
+   {
+    "speaker": "M",
+    "text": "I've never seen so many people on one bus."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a018-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He has never ridden the shuttle",
+     "He could not see the other passengers",
+     "Only a few people took the bus",
+     "The bus was more crowded than ever"
+    ],
+    "answer": 3,
+    "skill": "negative",
+    "explanation": "'Never seen so many' is an emphatic statement meaning extremely crowded."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a019",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Do you think the flu shot will hurt?"
+   },
+   {
+    "speaker": "W",
+    "text": "It's not as if you've never had a shot before."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a019-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The man has never had a shot",
+     "The man should not be so worried",
+     "The flu shot is very painful",
+     "The man does not need a flu shot"
+    ],
+    "answer": 1,
+    "skill": "negative",
+    "explanation": "'It's not as if you've never...' means he has had shots before, so he should not worry; the option repeating 'never' is a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a020",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The bus is already twenty minutes late."
+   },
+   {
+    "speaker": "M",
+    "text": "That's not unusual when it snows."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a020-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "The bus is often late in snowy weather",
+     "The bus rarely runs late in winter",
+     "It almost never snows in the area",
+     "The bus will arrive in twenty minutes"
+    ],
+    "answer": 0,
+    "skill": "negative",
+    "explanation": "'Not unusual' is a double negative meaning common; the bus is often late in snow."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a021",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "sports",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "That referee made some terrible calls in today's game."
+   },
+   {
+    "speaker": "M",
+    "text": "You can say that again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a021-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He agrees with the woman",
+     "He did not hear what she said",
+     "He wants her to repeat the comment",
+     "He thinks the referee was fair"
+    ],
+    "answer": 0,
+    "skill": "agreement",
+    "explanation": "'You can say that again' expresses strong agreement, not a request to repeat."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a022",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "sociology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Professor Kim's sociology lectures are really thought-provoking."
+   },
+   {
+    "speaker": "W",
+    "text": "I couldn't agree more."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a022-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She disagrees with the man",
+     "She has not attended the lectures",
+     "She finds the lectures confusing",
+     "She completely agrees with the man"
+    ],
+    "answer": 3,
+    "skill": "agreement",
+    "explanation": "'I couldn't agree more' means total agreement; the negative form is a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a023",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I think the new bike lanes downtown are a waste of money."
+   },
+   {
+    "speaker": "W",
+    "text": "Tell that to the hundreds of students who ride in them every day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a023-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She wants him to talk to the students",
+     "She disagrees with the man",
+     "She rarely rides her bike downtown",
+     "She thinks the lanes were too expensive"
+    ],
+    "answer": 1,
+    "skill": "agreement",
+    "explanation": "'Tell that to...' is a way of disagreeing by pointing to the lanes' many users."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a024",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The clinic said my test results will be ready Thursday."
+   },
+   {
+    "speaker": "M",
+    "text": "Thursday? Then I'll drive you over after my last class."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a024-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Pick up his own test results",
+     "Take the woman to the clinic on Thursday",
+     "Skip his last class on Thursday",
+     "Call the clinic about the results"
+    ],
+    "answer": 1,
+    "skill": "future action",
+    "explanation": "He offers to drive her there Thursday after class; the other options misuse details."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a025",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "travel",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "The airline just canceled my flight to Denver."
+   },
+   {
+    "speaker": "W",
+    "text": "The service counter over there can rebook you, and the line's still short."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a025-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Wait in line to buy a bus ticket",
+     "Drive to Denver instead",
+     "Ask for a refund by phone",
+     "Go to the counter to get a new flight"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "The woman points to the counter that can rebook him, so he will go there."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a026",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "weekend plans",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The forecast says it's going to pour all weekend."
+   },
+   {
+    "speaker": "M",
+    "text": "So much for camping. I guess I'll catch up on my reading instead."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a026-q1",
+    "prompt": "What will the man probably do this weekend?",
+    "options": [
+     "Go camping in the rain",
+     "Pour water on the campfire",
+     "Read the weather report",
+     "Stay in and read"
+    ],
+    "answer": 3,
+    "skill": "future action",
+    "explanation": "'So much for camping' cancels the plan; 'pour' refers to rain, not water."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a027",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "sports",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Lisa ran the city marathon in under four hours."
+   },
+   {
+    "speaker": "W",
+    "text": "Lisa? I didn't even know she jogged."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a027-q1",
+    "prompt": "What had the woman assumed about Lisa?",
+    "options": [
+     "She ran four marathons",
+     "She was not a runner",
+     "She was training for a marathon",
+     "She jogged with the man"
+    ],
+    "answer": 1,
+    "skill": "assumption",
+    "explanation": "The woman's surprise shows she assumed Lisa did not run at all."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a028",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "travel",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I'm taking the bus to the airport tomorrow."
+   },
+   {
+    "speaker": "M",
+    "text": "Oh, is your car in the shop again?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a028-q1",
+    "prompt": "What had the man assumed?",
+    "options": [
+     "The woman's car had been fixed",
+     "The woman did not own a car",
+     "The bus did not go to the airport",
+     "The woman would drive to the airport"
+    ],
+    "answer": 3,
+    "skill": "assumption",
+    "explanation": "His question shows he expected her to drive herself."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a029",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "transportation",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "How much is a monthly bus pass now?"
+   },
+   {
+    "speaker": "W",
+    "text": "It's forty dollars, but students get half off with their ID."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a029-q1",
+    "prompt": "How much does a student pay for a monthly pass?",
+    "options": [
+     "Twenty dollars",
+     "Forty dollars",
+     "Fourteen dollars",
+     "Fifty dollars"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "Half of forty is twenty; 'fourteen' sounds like 'forty' and is a trap."
+   }
+  ]
+ },
+ {
+  "id": "ls3-a030",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "health",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "What time does the clinic close on Fridays?"
+   },
+   {
+    "speaker": "M",
+    "text": "Usually at six, but this Friday it's closing two hours early for staff training."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-a030-q1",
+    "prompt": "When will the clinic close this Friday?",
+    "options": [
+     "At two o'clock",
+     "At four o'clock",
+     "At six o'clock",
+     "At eight o'clock"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Six minus two hours is four; 'two' and 'six' are number traps."
+   }
+  ]
+ },
+ {
+  "id": "ls3-b001",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 1,
+  "topic": "travel",
+  "title": "Getting Home for the Holiday",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "speaker": "M",
+    "text": "Hey, Rachel. Are you heading home for Thanksgiving break?"
+   },
+   {
+    "speaker": "W",
+    "text": "I want to, but I haven't figured out how. Flights to Pittsburgh are way too expensive this close to the holiday."
+   },
+   {
+    "speaker": "M",
+    "text": "Have you looked at the train? I took it last year. It's about nine hours, but the seats are comfortable and there's Wi-Fi."
+   },
+   {
+    "speaker": "W",
+    "text": "Nine hours? That's practically a whole day. Couldn't I just take the bus instead?"
+   },
+   {
+    "speaker": "M",
+    "text": "You could, and it's a little cheaper, but the bus makes something like twelve stops. And if it snows, it gets stuck in traffic like everyone else."
+   },
+   {
+    "speaker": "W",
+    "text": "Good point. How much was your train ticket?"
+   },
+   {
+    "speaker": "M",
+    "text": "About seventy dollars round trip, because I bought it a month in advance. The price goes up as the date gets closer."
+   },
+   {
+    "speaker": "W",
+    "text": "Then I'd better not wait any longer. Is there a student discount?"
+   },
+   {
+    "speaker": "M",
+    "text": "Yes, fifteen percent off if you show your student ID. You just have to sign up for a free rail card online first."
+   },
+   {
+    "speaker": "W",
+    "text": "Great. I'll do that tonight and book a seat before the prices go up again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-b001-q1",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+     "Where the man spent last Thanksgiving",
+     "How the woman can travel home for the holiday",
+     "Why train travel is safer than flying",
+     "How to apply for a student ID card"
+    ],
+    "answer": 1,
+    "skill": "main idea",
+    "explanation": "The whole conversation is about choosing transportation for her trip home."
+   },
+   {
+    "id": "ls3-b001-q2",
+    "prompt": "Why doesn't the woman want to fly?",
+    "options": [
+     "The flight takes too long",
+     "The airport is far from campus",
+     "Flights are often canceled by snow",
+     "The tickets cost too much"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "She says flights are 'way too expensive' this close to the holiday."
+   },
+   {
+    "id": "ls3-b001-q3",
+    "prompt": "What must the woman do to get the student discount?",
+    "options": [
+     "Register for a free rail card online",
+     "Buy her ticket at the station",
+     "Travel on a weekday",
+     "Book exactly one month ahead"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "The man says she must sign up for a free rail card online and show her ID."
+   },
+   {
+    "id": "ls3-b001-q4",
+    "prompt": "What will the woman probably do tonight?",
+    "options": [
+     "Look for a cheaper flight",
+     "Reserve a seat on the bus",
+     "Buy a train ticket",
+     "Call her family about the trip"
+    ],
+    "answer": 2,
+    "skill": "future action",
+    "explanation": "She says she will sign up and book a seat tonight before prices rise."
+   }
+  ]
+ },
+ {
+  "id": "ls3-b002",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 2,
+  "topic": "health",
+  "title": "An Ankle Injury",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between a student and a nurse at the campus clinic."
+   },
+   {
+    "speaker": "M",
+    "text": "Hi. I hurt my ankle at basketball practice yesterday, and it's still swollen this morning."
+   },
+   {
+    "speaker": "W",
+    "text": "I'm sorry to hear that. Can you tell me exactly what happened?"
+   },
+   {
+    "speaker": "M",
+    "text": "I came down from a rebound and landed on another player's foot. My ankle rolled to the outside."
+   },
+   {
+    "speaker": "W",
+    "text": "Can you put any weight on it?"
+   },
+   {
+    "speaker": "M",
+    "text": "A little, but it hurts when I climb stairs. I wrapped it in a bandage last night."
+   },
+   {
+    "speaker": "W",
+    "text": "That was a good idea. From what you're describing, it sounds like a sprain rather than a break, but I'd like the doctor to take an X-ray just to be safe."
+   },
+   {
+    "speaker": "M",
+    "text": "Will I have to miss the game on Saturday? It's the conference semifinal."
+   },
+   {
+    "speaker": "W",
+    "text": "Even a mild sprain usually needs at least a week to heal. Playing on it too soon is the most common way people injure it again."
+   },
+   {
+    "speaker": "M",
+    "text": "Coach won't be happy, but I guess I'd rather miss one game than the whole season."
+   },
+   {
+    "speaker": "W",
+    "text": "That's the right attitude. For now, keep it raised, ice it for twenty minutes at a time, and have a seat. The X-ray technician will call your name shortly."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-b002-q1",
+    "prompt": "What is the conversation mainly about?",
+    "options": [
+     "The man's injured ankle and its treatment",
+     "The man's performance in a basketball game",
+     "How to prevent sports injuries",
+     "The clinic's policy on X-rays"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The student describes his ankle injury and the nurse explains what to do."
+   },
+   {
+    "id": "ls3-b002-q2",
+    "prompt": "How did the man hurt his ankle?",
+    "options": [
+     "He landed on another player's foot",
+     "He fell while climbing the stairs",
+     "He slipped on a wet basketball court",
+     "He twisted it while running laps"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "He says he came down from a rebound onto another player's foot; stairs only make it hurt."
+   },
+   {
+    "id": "ls3-b002-q3",
+    "prompt": "Why does the nurse want an X-ray taken?",
+    "options": [
+     "Because the bandage was put on wrong",
+     "Because the coach requires one",
+     "To see how long the sprain has lasted",
+     "To make sure the ankle is not broken"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "She thinks it is a sprain but wants an X-ray 'just to be safe' to rule out a break."
+   },
+   {
+    "id": "ls3-b002-q4",
+    "prompt": "What will the man probably do about Saturday's game?",
+    "options": [
+     "Sit out the game",
+     "Play with his ankle wrapped",
+     "Ask the coach to delay the game",
+     "Play only part of the game"
+    ],
+    "answer": 0,
+    "skill": "inference",
+    "explanation": "He accepts missing one game rather than risking the whole season."
+   }
+  ]
+ },
+ {
+  "id": "ls3-c001",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 2,
+  "topic": "psychology",
+  "title": "The Spacing Effect",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a psychology class."
+   },
+   {
+    "speaker": "P",
+    "text": "Today I want to look at a question every one of you has a personal stake in: what's the best way to study for an exam? Most students, if they're honest, rely on cramming. They read the material over and over the night before the test. And cramming does work, in a limited sense. You may remember enough to pass the next morning."
+   },
+   {
+    "speaker": "P",
+    "text": "The problem is what happens afterward. Psychologists have known for more than a century that information studied in one long session fades quickly. The German researcher Hermann Ebbinghaus tested his own memory using lists of nonsense syllables, and he found that much of what he learned disappeared within a day or two. He called this pattern the forgetting curve."
+   },
+   {
+    "speaker": "P",
+    "text": "But Ebbinghaus discovered something else, too. When he spread his practice out over several days, he needed fewer total repetitions to learn the same list, and he remembered it much longer. This is what we now call the spacing effect."
+   },
+   {
+    "speaker": "P",
+    "text": "Why should spacing help? One explanation is that when you return to material after a break, you have to work a little to recall it. That effort, that slight struggle to remember, seems to strengthen the memory. When you cram, the information is still fresh, so your brain doesn't have to work, and the memory isn't reinforced."
+   },
+   {
+    "speaker": "P",
+    "text": "So what does this mean for you? Instead of studying for three hours on Sunday night, try three one-hour sessions spread across the week. Next time, we'll look at a related technique called self-testing, which, as you'll see, works even better when it's combined with spacing."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-c001-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "The benefits of spreading study sessions over time",
+     "The life and career of Hermann Ebbinghaus",
+     "Why cramming is the best way to pass exams",
+     "How nonsense syllables are used in language"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "The professor explains the spacing effect and how it beats cramming."
+   },
+   {
+    "id": "ls3-c001-q2",
+    "prompt": "What did Ebbinghaus use to test his memory?",
+    "options": [
+     "Students' exam scores",
+     "Pictures of familiar faces",
+     "Passages from textbooks",
+     "Lists of nonsense syllables"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "The professor says Ebbinghaus tested himself with lists of nonsense syllables."
+   },
+   {
+    "id": "ls3-c001-q3",
+    "prompt": "According to the professor, why does spacing improve memory?",
+    "options": [
+     "Shorter sessions make studying less boring",
+     "Students sleep better when they study less",
+     "Information is still fresh after a break",
+     "The effort of recalling strengthens the memory"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "The slight struggle to remember after a break reinforces the memory; freshness is what makes cramming weak."
+   },
+   {
+    "id": "ls3-c001-q4",
+    "prompt": "What will the professor probably discuss next?",
+    "options": [
+     "The history of the forgetting curve",
+     "A method of quizzing oneself",
+     "Ways to stay awake while cramming",
+     "How sleep affects test performance"
+    ],
+    "answer": 1,
+    "skill": "inference",
+    "explanation": "He says next time they will look at self-testing."
+   }
+  ]
+ },
+ {
+  "id": "ls3-c002",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 3,
+  "topic": "sociology",
+  "title": "The Strength of Weak Ties",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a sociology class."
+   },
+   {
+    "speaker": "W",
+    "text": "Last week we talked about close social networks, our families and best friends. Today I want to turn to a surprising idea from the sociologist Mark Granovetter, who in the early 1970s asked a simple question: how do people actually find jobs?"
+   },
+   {
+    "speaker": "W",
+    "text": "Granovetter interviewed several hundred professional and technical workers in a suburb of Boston. Many of them had heard about their jobs through a personal contact, which wasn't surprising. What was surprising was who those contacts were. In most cases, they were not close friends. They were acquaintances, people the job seekers saw only occasionally, like a former coworker or a friend of a friend."
+   },
+   {
+    "speaker": "W",
+    "text": "Granovetter called these relationships weak ties, and he argued that they have a special strength. Think about it this way. Your close friends usually know the same people you know and hear the same news you hear, so they rarely tell you anything new. Acquaintances, on the other hand, move in different circles. They act as bridges to other groups, and so they're more likely to pass along information you wouldn't otherwise get."
+   },
+   {
+    "speaker": "W",
+    "text": "Now, this doesn't mean close friends aren't important. Strong ties give us emotional support and help in a crisis. But when it comes to spreading new information, such as job openings, new ideas, or even rumors, weak ties often matter more."
+   },
+   {
+    "speaker": "W",
+    "text": "For your assignment this week, I'd like you to list twenty people you've been in contact with during the past month and mark each one as a strong tie or a weak tie. We'll compare the results in our discussion section."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-c002-q1",
+    "prompt": "What is the main topic of the lecture?",
+    "options": [
+     "The role of families in raising children",
+     "Why close friends offer emotional support",
+     "The importance of casual social connections",
+     "How companies recruit new employees"
+    ],
+    "answer": 2,
+    "skill": "main idea",
+    "explanation": "The lecture centers on Granovetter's idea that weak ties are surprisingly valuable."
+   },
+   {
+    "id": "ls3-c002-q2",
+    "prompt": "What did Granovetter originally want to find out?",
+    "options": [
+     "Why people move to the suburbs",
+     "How people learned about their jobs",
+     "How many friends a typical person has",
+     "Why workers change careers"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "She says he asked how people actually find jobs."
+   },
+   {
+    "id": "ls3-c002-q3",
+    "prompt": "Why, according to the lecture, are acquaintances useful?",
+    "options": [
+     "They are easier to keep in touch with",
+     "They give more emotional support",
+     "They connect people to new information",
+     "They usually work in the same field"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "Acquaintances bridge different groups and pass along news one would not otherwise hear."
+   },
+   {
+    "id": "ls3-c002-q4",
+    "prompt": "What will the students probably do for their assignment?",
+    "options": [
+     "Interview workers about their jobs",
+     "Classify their recent contacts by type of tie",
+     "Write a summary of Granovetter's study",
+     "Survey close friends about rumors"
+    ],
+    "answer": 1,
+    "skill": "inference",
+    "explanation": "They must list twenty recent contacts and mark each as a strong or weak tie."
+   }
+  ]
+ },
+ {
+  "id": "ls3-c003",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 3,
+  "topic": "economics",
+  "title": "The Sunk Cost Fallacy",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in an economics class."
+   },
+   {
+    "speaker": "P",
+    "text": "Suppose you've paid sixty dollars for a ticket to a basketball game. On the night of the game there's a snowstorm, the roads are icy, and honestly, you'd rather stay home. But you think, I already paid sixty dollars, I can't waste it. So you drive through the storm. Many people would do the same thing. Economists, however, would say you've just made a mistake."
+   },
+   {
+    "speaker": "P",
+    "text": "The sixty dollars is what we call a sunk cost: money that's already been spent and can't be recovered, no matter what you decide. Whether you go to the game or stay home, that money is gone. According to standard economic theory, a rational decision should depend only on future costs and benefits. So the only question you should ask is this: given the storm, would I rather go to the game or stay home tonight?"
+   },
+   {
+    "speaker": "P",
+    "text": "When people let past spending influence their choices, they're committing what's called the sunk cost fallacy. And it isn't limited to individuals. Governments and companies sometimes keep pouring money into failing projects because they've already invested so much. A famous example is the Concorde, the supersonic passenger jet developed by Britain and France. Even after it became clear the plane would never earn a profit, both governments kept funding it, partly because of the huge sums they'd already spent. In fact, the sunk cost fallacy is sometimes called the Concorde fallacy."
+   },
+   {
+    "speaker": "P",
+    "text": "So why do we fall into this trap? Psychologists suggest that we hate to admit that money was wasted, so we keep going in order to justify our earlier choice."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls3-c003-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "The rising cost of tickets to sporting events",
+     "The history of supersonic air travel",
+     "Letting past spending affect present decisions",
+     "How governments should fund new technology"
+    ],
+    "answer": 2,
+    "skill": "main idea",
+    "explanation": "The professor defines and illustrates the sunk cost fallacy."
+   },
+   {
+    "id": "ls3-c003-q2",
+    "prompt": "Why does the professor mention the basketball ticket?",
+    "options": [
+     "To illustrate a common error in decision making",
+     "To show that sports events are overpriced",
+     "To explain how storms affect ticket sales",
+     "To argue that fans should buy tickets early"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "The ticket story is an example of a choice driven by money already spent."
+   },
+   {
+    "id": "ls3-c003-q3",
+    "prompt": "What does the professor say about the Concorde?",
+    "options": [
+     "It was the first jet to earn a large profit",
+     "Britain stopped funding it before France did",
+     "Funding continued even though it was unprofitable",
+     "It was canceled before it ever flew"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "Both governments kept funding it despite knowing it would never be profitable."
+   },
+   {
+    "id": "ls3-c003-q4",
+    "prompt": "What would the professor probably advise the ticket holder to do?",
+    "options": [
+     "Stay home if that is what he prefers",
+     "Go to the game so the money is not wasted",
+     "Sell the ticket for more than sixty dollars",
+     "Ask the arena for a refund"
+    ],
+    "answer": 0,
+    "skill": "inference",
+    "explanation": "Since the cost is sunk, only future preferences should matter, so staying home is rational."
+   }
+  ]
+ }
+]

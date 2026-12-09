@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toplexio</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e4df;--acc:#2f6fdb;--ok:#2e8b57;--warn:#c9761b;--bad:#c0392b;--goal:#7a3fd1}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201f;--ink:#ecece8;--mute:#a3a39c;--line:#34342f;--acc:#6b9cf0;--ok:#5cbf86;--warn:#e0a052;--bad:#e2685b;--goal:#a77ff0}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+h1{font-size:22px;margin:0}h2{font-size:15px;margin:0 0 12px;color:var(--mute);font-weight:600}
+.sub{color:var(--mute);font-size:13px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(12,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;grid-column:span 12}
+@media(min-width:760px){.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}}
+.big{font-size:34px;font-weight:700;line-height:1.1}.unit{font-size:14px;color:var(--mute);font-weight:400}
+.muted{color:var(--mute)}.small{font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--acc)}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;border:1px solid var(--line)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{border:1px solid var(--line);border-radius:8px;padding:6px;font-size:12px;min-height:70px}.day b{display:block;margin-bottom:4px}
+.day.today{border-color:var(--acc)}
+svg text{fill:var(--mute);font-size:11px}
+footer{margin-top:20px;color:var(--mute);font-size:12px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const D = /*__TOPLEXIO_DATA__*/null;
+(function(){
+const T = D.t, $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tt = (k, v) => (T[k] || k).replace(/\{(\w+)\}/g, (m, p) => (typeof v === "object" && v ? (v[p] ?? m) : (p === "n" ? v : m)));
+const SECS = ["listening","structure","reading"];
+const cur = D.current, cfg = D.config, st = D.stats, plan = D.plan;
+const daysLeft = cfg.exam_date ? Math.round((new Date(cfg.exam_date) - new Date(D.today)) / 864e5) : null;
+
+function scaleSvg(){
+  const W=1000,H=70,min=D.total_scale.min,max=D.total_scale.max,x=v=>20+(v-min)/(max-min)*(W-40);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.scale_title)}">`;
+  s+=`<rect x="20" y="28" width="${W-40}" height="10" rx="5" fill="var(--line)"/>`;
+  for(const [lvl,v] of Object.entries(D.total_scale.cefr)){s+=`<line x1="${x(v)}" x2="${x(v)}" y1="22" y2="44" stroke="var(--mute)" stroke-dasharray="2 2"/><text x="${x(v)}" y="58" text-anchor="middle">${lvl} ${v}</text>`}
+  s+=`<text x="20" y="58">${min}</text><text x="${W-20}" y="58" text-anchor="end">${max}</text>`;
+  if(cur.total!=null){s+=`<rect x="20" y="28" width="${x(cur.total)-20}" height="10" rx="5" fill="var(--acc)"/><text x="${x(cur.total)}" y="16" text-anchor="middle" style="fill:var(--acc);font-weight:700">${cur.total}</text>`}
+  const g=cfg.target_score; s+=`<line x1="${x(g)}" x2="${x(g)}" y1="20" y2="46" stroke="var(--goal)" stroke-width="3"/><text x="${x(g)}" y="16" text-anchor="${cur.total!=null&&Math.abs(cur.total-g)<30?'start':'middle'}" style="fill:var(--goal);font-weight:700">${esc(T.target)} ${g}</text>`;
+  return s+"</svg>";
+}
+
+function historySvg(){
+  const ms=D.measures.filter(m=>m.total!=null);
+  if(!ms.length) return `<p class="muted">${esc(T.history_none)}</p>`;
+  const W=640,H=220,P=34;
+  const t0=new Date(ms[0].date).getTime(), t1=cfg.exam_date?new Date(cfg.exam_date).getTime():new Date(ms[ms.length-1].date).getTime()+864e5*30;
+  const lo=Math.max(310,Math.min(...ms.map(m=>m.total),cfg.target_score)-40), hi=Math.min(677,Math.max(...ms.map(m=>m.total),cfg.target_score)+20);
+  const x=d=>P+(new Date(d).getTime()-t0)/Math.max(1,t1-t0)*(W-2*P), y=v=>H-P-(v-lo)/(hi-lo)*(H-2*P);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.history)}">`;
+  for(let v=Math.ceil(lo/50)*50; v<=hi; v+=50) s+=`<line x1="${P}" x2="${W-P}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P-4}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  s+=`<line x1="${P}" x2="${W-P}" y1="${y(cfg.target_score)}" y2="${y(cfg.target_score)}" stroke="var(--goal)" stroke-dasharray="5 4"/><text x="${W-P}" y="${y(cfg.target_score)-5}" text-anchor="end" style="fill:var(--goal)">${esc(T.target)} ${cfg.target_score}</text>`;
+  if(D.projection && cfg.exam_date){const l=ms[ms.length-1]; s+=`<line x1="${x(l.date)}" y1="${y(l.total)}" x2="${x(cfg.exam_date)}" y2="${y(D.projection.projected_total)}" stroke="var(--acc)" stroke-dasharray="3 4"/><circle cx="${x(cfg.exam_date)}" cy="${y(D.projection.projected_total)}" r="4" fill="none" stroke="var(--acc)"/>`}
+  (D.goal_changes||[]).forEach(g=>{const dd=new Date(g.date).getTime(); if(dd<t0||dd>t1) return; s+=`<line x1="${x(g.date)}" x2="${x(g.date)}" y1="${P}" y2="${H-P}" stroke="var(--goal)" stroke-dasharray="1 3"><title>${esc(T.goal_changed)} ${g.date}: ${esc(g.from&&g.from.target)} → ${esc(g.to&&g.to.target)} · ${esc(g.from&&g.from.exam_date||"")} → ${esc(g.to&&g.to.exam_date||"")}</title></line>`});
+  s+=`<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="${ms.map(m=>x(m.date)+","+y(m.total)).join(" ")}"/>`;
+  ms.forEach(m=>{s+=`<circle cx="${x(m.date)}" cy="${y(m.total)}" r="4.5" fill="var(--acc)"><title>${esc(T[m.type]||m.type)} · ${m.date} · ${m.total}</title></circle>`});
+  s+=`<text x="${P}" y="${H-8}">${ms[0].date}</text>`; if(cfg.exam_date) s+=`<text x="${W-P}" y="${H-8}" text-anchor="end">${cfg.exam_date}</text>`;
+  return s+"</svg>";
+}
+
+function minutesSvg(){
+  const W=640,H=120,P=24,days=[];
+  for(let i=27;i>=0;i--){const d=new Date(new Date(D.today).getTime()-i*864e5).toISOString().slice(0,10);days.push([d,st.minutes_by_day[d]||0])}
+  const mx=Math.max(cfg.minutes_per_day,...days.map(d=>d[1])),bw=(W-2*P)/28;
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.study_time)}">`;
+  const yg=H-P-(cfg.minutes_per_day/mx)*(H-2*P);
+  s+=`<line x1="${P}" x2="${W-P}" y1="${yg}" y2="${yg}" stroke="var(--goal)" stroke-dasharray="4 4"/><text x="${W-P}" y="${yg-4}" text-anchor="end" style="fill:var(--goal)">${cfg.minutes_per_day} ${esc(T.minutes_short)}</text>`;
+  days.forEach(([d,m],i)=>{const h=(m/mx)*(H-2*P);s+=`<rect x="${P+i*bw+1}" y="${H-P-h}" width="${bw-2}" height="${Math.max(h,m?2:0)}" rx="2" fill="var(--acc)"><title>${d}: ${m} ${esc(T.minutes_short)}</title></rect>`});
+  s+=`<line x1="${P}" x2="${W-P}" y1="${H-P}" y2="${H-P}" stroke="var(--line)"/><text x="${P}" y="${H-6}">${days[0][0]}</text><text x="${W-P}" y="${H-6}" text-anchor="end">${days[27][0]}</text>`;
+  return s+"</svg>";
+}
+
+function sectionsTable(){
+  let r=`<table><tr><th>${esc(T.sections)}</th><th class="n">${esc(T.current)}</th><th class="n">${esc(T.target)}</th><th class="n">${esc(T.cefr)}</th><th class="n">${esc(T.practice_estimate)}</th></tr>`;
+  for(const k of SECS){const c=cur.sections[k],g=D.targets[k],sc=D.scale[k],p=cur.practice[k];
+    const pct=c==null?0:(c-sc.min)/(sc.max-sc.min)*100, gp=(g-sc.min)/(sc.max-sc.min)*100;
+    r+=`<tr><td>${esc(T[k])}<div class="bar" style="position:relative;margin-top:4px"><i style="width:${pct}%"></i><span style="position:absolute;left:${gp}%;top:-2px;width:2px;height:12px;background:var(--goal)"></span></div></td><td class="n">${c??"–"}</td><td class="n">${g}</td><td class="n">${esc(cur.cefr[k]||"–")}</td><td class="n">${p?p.estimate+` <span class="muted small">(${Math.round(p.accuracy*100)}%)</span>`:"–"}</td></tr>`}
+  return r+"</table>";
+}
+
+function planBlock(){
+  if(!plan) return `<p class="muted">${esc(T.none_yet)}</p>`;
+  const today=D.today; let s=`<div class="small" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">`;
+  plan.phases.forEach(ph=>{const on=ph.start<=today&&today<=ph.end;s+=`<span class="pill" style="${on?'border-color:var(--acc);color:var(--acc);font-weight:600':''}">${esc(T["phase_"+ph.key]||ph.key)} · ${ph.start.slice(5)}→${ph.end.slice(5)}</span>`});
+  s+=`</div><h2>${esc(T.week)}</h2><div class="week">`;
+  const wd=["mon","tue","wed","thu","fri","sat","sun"][(new Date(today+"T12:00").getDay()+6)%7];
+  for(const d of ["mon","tue","wed","thu","fri","sat","sun"]){const bl=plan.weekly[d]||[];
+    s+=`<div class="day ${d===wd?'today':''}"><b>${esc(T[d])}</b>${bl.map(b=>`${esc(T["act_"+b.activity]||b.activity)} <span class="muted">${b.minutes}</span>`).join("<br>")||'<span class="muted">–</span>'}</div>`}
+  s+=`</div>`;
+  const nm=plan.mock_dates.filter(d=>d>=today).slice(0,4);
+  if(nm.length) s+=`<p class="small"><b>${esc(T.next_mocks)}:</b> ${nm.join(" · ")}</p>`;
+  return s;
+}
+
+function list(rows, fmt){return rows.length?`<table>${rows.map(fmt).join("")}</table>`:`<p class="muted">${esc(T.none_yet)}</p>`}
+
+function paceBlock(){
+  const p=D.pace; if(!p) return "";
+  const col={on_track:"ok",ahead:"ok",reached:"ok",behind:"bad",insufficient_data:"mute"}[p.status]||"mute";
+  const a=p.adherence, ratio=a&&a.ratio!=null?Math.round(a.ratio*100):null, fl=p.feasibility&&p.feasibility.level;
+  let h=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><span class="pill" style="color:var(--${col});border-color:currentColor">${esc(T["st_"+p.status]||p.status)}</span>${fl&&T["feas_"+fl]?`<span class="pill">${esc(T["feas_"+fl])}</span>`:""}</div>`;
+  h+=`<table><tr><td>${esc(T.pace_required)}</td><td class="n">${p.required_per_week??"–"} <span class="muted small">${esc(T.pts_week)}</span></td></tr><tr><td>${esc(T.pace_actual)}</td><td class="n">${p.actual_per_week??"–"} <span class="muted small">${esc(T.pts_week)}</span></td></tr><tr><td>${esc(T.pace_adherence)}</td><td class="n">${ratio!=null?ratio+"%":"–"}${a?` <span class="muted small">${a.studied_minutes}/${a.planned_minutes} ${esc(T.minutes_short)}</span>`:""}</td></tr></table>`;
+  const recs=(p.recommendations||[]).slice(0,3).map(r=>{const v=Object.assign({},r,{section:T[r.section]||r.section,ratio:r.ratio!=null?Math.round(r.ratio*100):"",minutes:r.change&&r.change.minutes_per_day?r.change.minutes_per_day-(cfg.minutes_per_day||0):""});return `<li>${esc(tt("rec_"+r.code,v))}</li>`}).join("");
+  if(recs) h+=`<ul class="small" style="margin:10px 0 0;padding-left:18px">${recs}</ul>`;
+  return h;
+}
+
+function storyBlock(){
+  const S=st.story||{episodes:0,links:0,achievements:[],recent:[]};
+  if(!S.episodes) return `<p class="muted small">${esc(T.story_none)}</p>`;
+  let h=`<div class="small" style="margin-bottom:8px"><b>${S.episodes}</b> ${esc(T.episodes)} · <b>${S.links}</b> ${esc(T.shared)}</div>`;
+  if(S.achievements.length) h+=`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${S.achievements.map(a=>`<span class="pill" style="border-color:var(--goal);color:var(--goal)">★ ${esc(T["ach_"+a]||a)}</span>`).join("")}</div>`;
+  const safe=u=>/^https?:\/\//i.test(u||"")?u:null;
+  h+=`<table>${S.recent.slice().reverse().map(e=>`<tr><td>${esc(T.episode)} ${esc(e.episode)} <span class="muted small">${esc(e.date)}</span><div class="small">${esc(e.summary||"")}</div></td><td class="n">${safe(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(T.watch)} · ${esc(e.platform||"")}</a>`:"–"}</td></tr>`).join("")}</table>`;
+  return h;
+}
+
+let onTrack="";
+if(D.projection){const ok=D.projection.projected_total>=cfg.target_score;onTrack=`<span class="pill" style="color:var(--${ok?'ok':'warn'});border-color:currentColor">${esc(ok?T.on_track:T.off_track)}</span>`}
+
+$("#app").innerHTML=`
+<header><div><h1>${esc(T.title)}</h1><div class="sub">${esc(T.subtitle)}</div></div><div class="sub">${esc(T.generated)}: ${esc(D.generated.slice(0,16).replace("T"," "))} · v${esc(D.version)}</div></header>
+<div class="grid">
+ <section class="card s3"><h2>${esc(T.estimated_score)}</h2>${cur.total!=null?`<div class="big">${cur.total} <span class="unit">/ ${cfg.target_score}</span></div><div class="small muted">${esc(T.cefr)} ${esc(cur.cefr_total||"–")}</div>`:`<p class="small muted">${esc(T.no_score)}</p>`}</section>
+ <section class="card s3"><h2>${esc(T.days_left)}</h2>${daysLeft!=null?`<div class="big">${daysLeft}</div><div class="small muted">${esc(T.exam_date)}: ${esc(cfg.exam_date)}</div>`:`<p class="muted">${esc(T.no_exam_date)}</p>`}</section>
+ <section class="card s3"><h2>${esc(T.streak)}</h2><div class="big">${st.streak} <span class="unit">${esc(T.days)}</span></div><div class="small muted">${esc(T.minutes_studied)}: ${st.minutes_studied} ${esc(tt("of_planned",st.minutes_planned))}</div></section>
+ <section class="card s3"><h2>${esc(T.accuracy)}</h2><div class="big">${st.accuracy!=null?Math.round(st.accuracy*100)+"%":"–"}</div><div class="small muted">${st.answers} ${esc(T.answers)}</div></section>
+ <section class="card"><h2>${esc(T.scale_title)}</h2>${scaleSvg()}</section>
+ <section class="card s6"><h2>${esc(T.sections)}</h2>${sectionsTable()}</section>
+ <section class="card s6"><h2>${esc(T.history)}</h2>${historySvg()}<p class="small">${D.projection?`<b>${esc(T.projection)}:</b> ${D.projection.projected_total} (${D.projection.points_per_week>0?"+":""}${D.projection.points_per_week} ${esc(T.per_week)}) ${onTrack}`:`<span class="muted">${esc(T.projection_none)}</span>`}</p></section>
+ <section class="card"><h2>${esc(T.pace)}</h2>${paceBlock()}</section>
+ <section class="card"><h2>${esc(T.plan)}</h2>${planBlock()}</section>
+ <section class="card s8"><h2>${esc(T.study_time)}</h2>${minutesSvg()}</section>
+ <section class="card s4"><h2>${esc(T.vocab)}</h2><div class="big">${st.vocab.cards} <span class="unit">${esc(T.cards)}</span></div><div class="small muted">${st.vocab.due} ${esc(T.due)} · ${st.vocab.learned} ${esc(T.learned)}</div><p class="small muted">${esc(T.replays)}: ${st.audio_replays}</p></section>
+ <section class="card s4"><h2>${esc(T.top_errors)}</h2>${list(st.top_errors,([k,n])=>`<tr><td>${esc(k)}</td><td class="n">${n}</td></tr>`)}</section>
+ <section class="card s4"><h2>${esc(T.weak_skills)}</h2>${list(st.skills.slice(0,8),s=>`<tr><td>${esc(s.skill)} <span class="muted small">${esc(T[s.section]||s.section)}</span></td><td class="n">${s.correct}/${s.of}</td></tr>`)}</section>
+ <section class="card s4"><h2>${esc(T.speaking)}</h2>${st.speaking.length?list(st.speaking.slice().reverse(),s=>`<tr><td>${esc(s.date)} <span class="muted small">${esc(s.topic||"")}</span></td><td class="n">${s.scores&&s.scores.overall!=null?esc(s.scores.overall):""}</td></tr>`):`<p class="muted">${esc(T.speaking_none)}</p>`}</section>
+ <section class="card"><h2>${esc(T.story)}</h2>${storyBlock()}</section>
+</div>
+<footer>${T.dedication?esc(T.dedication)+" ":""}${esc(T.disclaimer)}</footer>`;
+})();
+</script>
+</body>
+</html>

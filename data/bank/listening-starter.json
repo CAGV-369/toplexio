@@ -1,0 +1,784 @@
+[
+ {
+  "id": "ls-a001",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Are you going to the library tonight to work on the chemistry report?"
+   },
+   {
+    "speaker": "M",
+    "text": "I'd love to, but I promised my roommate I'd help him move."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a001-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He will meet the woman at the library",
+     "He will help his roommate instead",
+     "His roommate will help with the report",
+     "He already finished the report"
+    ],
+    "answer": 1,
+    "skill": "implied refusal",
+    "explanation": "'I'd love to, but...' politely says no; he has another commitment."
+   }
+  ]
+ },
+ {
+  "id": "ls-a002",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I can't believe how crowded the cafeteria is today."
+   },
+   {
+    "speaker": "W",
+    "text": "Tell me about it. I waited twenty minutes just to get a sandwich."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a002-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She prefers to eat somewhere else",
+     "She wants to hear more about the cafeteria",
+     "She did not buy anything",
+     "She agrees that it is very crowded"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'Tell me about it' is an idiom that means 'I agree completely'."
+   }
+  ]
+ },
+ {
+  "id": "ls-a003",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Professor Lee said the deadline for the paper has been moved."
+   },
+   {
+    "speaker": "M",
+    "text": "Moved up or pushed back?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a003-q1",
+    "prompt": "What does the man want to know?",
+    "options": [
+     "Where to submit the paper",
+     "How long the paper should be",
+     "Who changed the deadline",
+     "Whether the deadline is earlier or later"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'moved up' = earlier; 'pushed back' = later. He asks which one."
+   }
+  ]
+ },
+ {
+  "id": "ls-a004",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Do you know if the bookstore still has copies of the economics textbook?"
+   },
+   {
+    "speaker": "W",
+    "text": "They had sold out when I went this morning, but they're expecting more on Friday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a004-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The book is not required",
+     "The man should buy the book online",
+     "She will lend the man her book",
+     "The man can get the book later in the week"
+    ],
+    "answer": 3,
+    "skill": "inference",
+    "explanation": "New copies arrive on Friday, so he can get one then."
+   }
+  ]
+ },
+ {
+  "id": "ls-a005",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "This printer is jammed again. I need these copies for my presentation."
+   },
+   {
+    "speaker": "M",
+    "text": "Why don't you try the one in the computer lab downstairs?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a005-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Fixing the printer",
+     "Using another printer",
+     "Giving the presentation without copies",
+     "Asking the lab for help"
+    ],
+    "answer": 1,
+    "skill": "suggestion",
+    "explanation": "'Why don't you...' introduces a suggestion: use the printer downstairs."
+   }
+  ]
+ },
+ {
+  "id": "ls-a006",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you understand the instructions for the lab assignment?"
+   },
+   {
+    "speaker": "W",
+    "text": "Not entirely. I'm going to ask the teaching assistant after class."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a006-q1",
+    "prompt": "What will the woman probably do?",
+    "options": [
+     "Ask the teaching assistant for help",
+     "Work with the man",
+     "Skip the assignment",
+     "Read the instructions again at home"
+    ],
+    "answer": 0,
+    "skill": "future action",
+    "explanation": "She says she will ask the teaching assistant."
+   }
+  ]
+ },
+ {
+  "id": "ls-a007",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I heard you got an internship at the museum this summer."
+   },
+   {
+    "speaker": "M",
+    "text": "I wish. They chose someone with more experience."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a007-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He has a lot of experience",
+     "He is going to work at the museum",
+     "He prefers a different internship",
+     "He did not get the internship"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "'I wish' means it is not true: he wanted it but did not get it."
+   }
+  ]
+ },
+ {
+  "id": "ls-a008",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Should I bring anything to the study group tonight?"
+   },
+   {
+    "speaker": "W",
+    "text": "Just your notes from last week. Snacks are on me."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a008-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "The man should bring snacks",
+     "She forgot her notes",
+     "She will bring the food",
+     "The study group is canceled"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'X is on me' means 'I will pay for or provide X'."
+   }
+  ]
+ },
+ {
+  "id": "ls-a009",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Your essay was excellent. Did it take you long?"
+   },
+   {
+    "speaker": "M",
+    "text": "I'll say. I rewrote the introduction at least five times."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a009-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He did not write the introduction",
+     "He wrote it quickly",
+     "He wants to say something else",
+     "The essay took a long time"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'I'll say' expresses strong agreement: yes, it took a long time."
+   }
+  ]
+ },
+ {
+  "id": "ls-a010",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "The bus to the stadium leaves in five minutes."
+   },
+   {
+    "speaker": "W",
+    "text": "Then we'd better get going, or we'll have to walk."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a010-q1",
+    "prompt": "What does the woman suggest?",
+    "options": [
+     "The bus is late",
+     "They should leave right away",
+     "They should walk to the stadium",
+     "They should take a taxi"
+    ],
+    "answer": 1,
+    "skill": "suggestion",
+    "explanation": "'We'd better get going' means they should leave now to catch the bus."
+   }
+  ]
+ },
+ {
+  "id": "ls-a011",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Have you finished reading the novel for literature class?"
+   },
+   {
+    "speaker": "M",
+    "text": "I could hardly put it down."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a011-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He has not started the novel",
+     "He did not like the novel",
+     "He could not find the novel",
+     "He found the novel very interesting"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'I could hardly put it down' means the book was so interesting that he kept reading."
+   }
+  ]
+ },
+ {
+  "id": "ls-a012",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I'm thinking of taking five courses next semester."
+   },
+   {
+    "speaker": "W",
+    "text": "Are you sure? Last time you said four was too many."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a012-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "Five courses may be too many for the man",
+     "She is also taking five courses",
+     "Four courses were easy for the man",
+     "The man should take more courses"
+    ],
+    "answer": 0,
+    "skill": "inference",
+    "explanation": "She reminds him that four was already too many, so five may be a problem."
+   }
+  ]
+ },
+ {
+  "id": "ls-b001",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "title": "Changing a major",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "speaker": "M",
+    "text": "Hi, Sarah. You look worried. Is everything okay?"
+   },
+   {
+    "speaker": "W",
+    "text": "Oh, hi, David. I just came from the advising office. I'm thinking about changing my major from biology to environmental science."
+   },
+   {
+    "speaker": "M",
+    "text": "Really? But you've always said you wanted to go to medical school."
+   },
+   {
+    "speaker": "W",
+    "text": "I know, but last semester I volunteered with a group that tests water quality in local rivers, and I loved it. I realized I'm more interested in ecosystems than in hospitals."
+   },
+   {
+    "speaker": "M",
+    "text": "That makes sense. Will you have to start over?"
+   },
+   {
+    "speaker": "W",
+    "text": "Not completely. Most of my biology and chemistry courses count toward the new major. The adviser said I'd only need one extra semester, mostly because of a required field course in geology."
+   },
+   {
+    "speaker": "M",
+    "text": "One semester isn't bad. What's worrying you, then?"
+   },
+   {
+    "speaker": "W",
+    "text": "My parents. They've been telling everyone I'm going to be a doctor. I'm not sure how they'll react."
+   },
+   {
+    "speaker": "M",
+    "text": "Maybe you could show them what environmental scientists actually do. My cousin works for the state water agency. I could ask her if you could visit her office."
+   },
+   {
+    "speaker": "W",
+    "text": "That would be great. If they see it's a real career, they might feel better about it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-b001-q1",
+    "prompt": "What are the speakers mainly discussing?",
+    "options": [
+     "The man's cousin's job",
+     "A biology exam",
+     "The woman's plan to change her major",
+     "How to get into medical school"
+    ],
+    "answer": 2,
+    "skill": "main idea",
+    "explanation": "The conversation centers on Sarah changing from biology to environmental science."
+   },
+   {
+    "id": "ls-b001-q2",
+    "prompt": "Why did the woman become interested in environmental science?",
+    "options": [
+     "She failed a biology course",
+     "Her parents suggested it",
+     "Her adviser recommended it",
+     "She volunteered testing river water"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "She volunteered with a group that tests water quality and loved it."
+   },
+   {
+    "id": "ls-b001-q3",
+    "prompt": "Why will the woman need an extra semester?",
+    "options": [
+     "She must take a geology field course",
+     "She wants to work part time",
+     "She has to repeat chemistry",
+     "She plans to study abroad"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "The extra semester is 'mostly because of a required field course in geology'."
+   },
+   {
+    "id": "ls-b001-q4",
+    "prompt": "What does the man offer to do?",
+    "options": [
+     "Ask his cousin about an office visit",
+     "Help her with geology",
+     "Go with her to the adviser",
+     "Talk to the woman's parents"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "He offers to ask his cousin at the state water agency about a visit."
+   }
+  ]
+ },
+ {
+  "id": "ls-b002",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "title": "Group project problem",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "speaker": "W",
+    "text": "Professor Grant, do you have a minute? It's about the group project for marketing."
+   },
+   {
+    "speaker": "M",
+    "text": "Of course, Emily. Come in. What's going on?"
+   },
+   {
+    "speaker": "W",
+    "text": "Well, there are four people in my group, but one of them hasn't come to any of our meetings, and he hasn't answered our messages for two weeks."
+   },
+   {
+    "speaker": "M",
+    "text": "I see. Has he done any part of the work?"
+   },
+   {
+    "speaker": "W",
+    "text": "Nothing so far. The rest of us have divided his section, but we're worried it'll affect our grade."
+   },
+   {
+    "speaker": "M",
+    "text": "I appreciate you telling me. Grades for this project aren't only for the group. Each of you will also submit a short report on what you personally contributed, and that counts for half of your grade."
+   },
+   {
+    "speaker": "W",
+    "text": "Oh, I didn't realize that. That's a relief."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll also contact him myself. Sometimes students are dealing with problems we don't know about. In the meantime, keep notes of your meetings and who did each task."
+   },
+   {
+    "speaker": "W",
+    "text": "We've been doing that already. I'll send you a copy."
+   },
+   {
+    "speaker": "M",
+    "text": "Perfect. That will help me be fair to everyone."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-b002-q1",
+    "prompt": "Why does the student go to see the professor?",
+    "options": [
+     "To report a problem with a group member",
+     "To ask for a deadline extension",
+     "To discuss her grade on an exam",
+     "To change to another group"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "One member has not attended meetings or done any work."
+   },
+   {
+    "id": "ls-b002-q2",
+    "prompt": "What is the student worried about?",
+    "options": [
+     "The professor's opinion of her",
+     "Her group's grade",
+     "Losing her notes",
+     "Her absence from class"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "She is worried it will affect their grade."
+   },
+   {
+    "id": "ls-b002-q3",
+    "prompt": "What information does the professor give that reassures the student?",
+    "options": [
+     "The deadline has been changed",
+     "Half of each grade is based on an individual report",
+     "The project is optional",
+     "The group can have only three members"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Each student submits a report on their own contribution, worth half the grade."
+   },
+   {
+    "id": "ls-b002-q4",
+    "prompt": "What will the student probably do next?",
+    "options": [
+     "Send the professor a copy of the meeting notes",
+     "Rewrite the whole project",
+     "Call the missing student",
+     "Drop the course"
+    ],
+    "answer": 0,
+    "skill": "future action",
+    "explanation": "She says she will send him a copy of their notes."
+   }
+  ]
+ },
+ {
+  "id": "ls-c001",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "title": "Honeybee communication",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a talk in a biology class."
+   },
+   {
+    "speaker": "P",
+    "text": "Today I want to look at one of the most remarkable communication systems in the animal world: the dance of the honeybee. When a forager bee finds a good source of nectar, she returns to the hive and performs a series of movements on the surface of the honeycomb. Other bees gather around her, follow her movements, and then fly out to find the food themselves."
+   },
+   {
+    "speaker": "P",
+    "text": "There are two main types of dance. If the food is close, within about fifty meters of the hive, the bee performs what is called a round dance. She simply runs in small circles, first one way and then the other. This tells the other bees that food is nearby, but not exactly where."
+   },
+   {
+    "speaker": "P",
+    "text": "For food that is farther away, the bee performs the waggle dance. She runs in a straight line while shaking her body from side to side, then circles back and repeats the run. The angle of that straight run tells the direction of the food. If she runs straight up the honeycomb, the food is in the direction of the sun. If she runs at an angle to the right of vertical, the food is at that same angle to the right of the sun. And the length of the waggle run tells the distance: the longer the run, the farther the food."
+   },
+   {
+    "speaker": "P",
+    "text": "What's amazing is that the sun moves across the sky during the day, and bees adjust their dances to account for that movement. This system was first explained by the Austrian scientist Karl von Frisch, who received a Nobel Prize for his work in 1973."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-c001-q1",
+    "prompt": "What is the talk mainly about?",
+    "options": [
+     "How bees produce honey",
+     "How honeybees tell others where food is",
+     "The life of Karl von Frisch",
+     "Why bees are attracted to the sun"
+    ],
+    "answer": 1,
+    "skill": "main idea",
+    "explanation": "The professor describes the dances that communicate the location of food."
+   },
+   {
+    "id": "ls-c001-q2",
+    "prompt": "What does a round dance indicate?",
+    "options": [
+     "The food is close to the hive",
+     "The food is far from the hive",
+     "The hive needs to move",
+     "There is danger near the hive"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "A round dance is used for food within about fifty meters."
+   },
+   {
+    "id": "ls-c001-q3",
+    "prompt": "What does the angle of the waggle run show?",
+    "options": [
+     "The type of flower",
+     "The direction of the food relative to the sun",
+     "The amount of food",
+     "The time of day"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "The angle of the straight run tells the direction of the food relative to the sun."
+   },
+   {
+    "id": "ls-c001-q4",
+    "prompt": "According to the speaker, what does a longer waggle run mean?",
+    "options": [
+     "The food is sweeter",
+     "More bees are needed",
+     "The food is farther away",
+     "The sun is low in the sky"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "'The longer the run, the farther the food.'"
+   },
+   {
+    "id": "ls-c001-q5",
+    "prompt": "What does the professor find amazing?",
+    "options": [
+     "That bees dance only in the morning",
+     "That bees can see colors",
+     "That bees adjust their dances as the sun moves",
+     "That a scientist won a prize for studying bees"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "'bees adjust their dances to account for that movement'."
+   }
+  ]
+ },
+ {
+  "id": "ls-c002",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "title": "The first public libraries",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a talk given by a guide at a city library."
+   },
+   {
+    "speaker": "W",
+    "text": "Welcome, everyone, to the Central Library. Before we begin the tour, I'd like to tell you a little about how public libraries started in this country."
+   },
+   {
+    "speaker": "W",
+    "text": "In the eighteenth century, books were expensive, and most people could not afford to buy many of them. One solution was the subscription library. Members paid a fee to join, and the money was used to buy books that all members could borrow. One of the earliest was founded in Philadelphia in 1731 by a group of young tradesmen who wanted to improve their education."
+   },
+   {
+    "speaker": "W",
+    "text": "However, subscription libraries were still not open to everyone. The idea of a library supported by taxes and free to all residents developed later. In the 1850s, the city of Boston opened one of the first large free public libraries, and other cities soon followed."
+   },
+   {
+    "speaker": "W",
+    "text": "The greatest expansion came at the end of the nineteenth century, when a wealthy businessman, Andrew Carnegie, offered money to build library buildings. There was one condition: each town had to provide the land and promise to pay for books, staff, and maintenance every year. More than sixteen hundred libraries were built in this country with his support, and many of them, including this one, are still in use."
+   },
+   {
+    "speaker": "W",
+    "text": "Now, if you'll follow me, we'll start in the reading room, which still has its original windows from 1904."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-c002-q1",
+    "prompt": "What is the main purpose of the talk?",
+    "options": [
+     "To explain library rules",
+     "To give a short history of public libraries",
+     "To describe the life of Andrew Carnegie",
+     "To ask visitors for donations"
+    ],
+    "answer": 1,
+    "skill": "main idea",
+    "explanation": "The guide summarizes how public libraries developed before the tour."
+   },
+   {
+    "id": "ls-c002-q2",
+    "prompt": "How did subscription libraries get money for books?",
+    "options": [
+     "From selling old books",
+     "From a wealthy businessman",
+     "From member fees",
+     "From taxes"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "Members paid a fee that was used to buy books."
+   },
+   {
+    "id": "ls-c002-q3",
+    "prompt": "What was new about the Boston library in the 1850s?",
+    "options": [
+     "It was built by Andrew Carnegie",
+     "It was supported by taxes and free to all residents",
+     "It only lent books to tradesmen",
+     "It was the first library in the country"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "It was one of the first large free public libraries supported by taxes."
+   },
+   {
+    "id": "ls-c002-q4",
+    "prompt": "What did towns have to do to receive Carnegie's money?",
+    "options": [
+     "Charge a membership fee",
+     "Provide land and pay yearly costs",
+     "Name the library after him",
+     "Build the library within one year"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "They had to provide the land and pay for books, staff and maintenance every year."
+   },
+   {
+    "id": "ls-c002-q5",
+    "prompt": "What can be inferred about the Central Library?",
+    "options": [
+     "It will close soon",
+     "It was founded in 1731",
+     "It is a subscription library",
+     "It was built with Carnegie's support"
+    ],
+    "answer": 3,
+    "skill": "inference",
+    "explanation": "'many of them, including this one, are still in use' and its windows date from 1904."
+   }
+  ]
+ }
+]

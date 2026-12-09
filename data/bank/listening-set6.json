@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "ls6-a001",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "registration",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you manage to get into Professor Hall's linguistics seminar?"
+      },
+      {
+        "speaker": "M",
+        "text": "By the skin of my teeth. I got the last open seat."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a001-q1",
+        "prompt": "What does the man mean?",
+        "options": [
+          "He barely got a place in the seminar",
+          "He hurt himself at registration",
+          "He had to see a dentist first",
+          "He decided the seminar was too full"
+        ],
+        "answer": 0,
+        "skill": "idiom",
+        "explanation": "'By the skin of my teeth' means just barely; the dentist and injury options read the idiom literally."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a002",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "bookstore",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "The bookstore wants ninety dollars for the used ecology text."
+      },
+      {
+        "speaker": "W",
+        "text": "That's highway robbery. The new one online is only a little more."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a002-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The price is far too high",
+          "Someone stole the man's book",
+          "The bookstore is near the highway",
+          "The used book is a good bargain"
+        ],
+        "answer": 0,
+        "skill": "idiom",
+        "explanation": "'Highway robbery' means an unfair price, not an actual theft or a place near a highway."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a003",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "borrowing",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Could I borrow your notes from Tuesday's archaeology lecture?"
+      },
+      {
+        "speaker": "M",
+        "text": "Sure, but they won't do you much good. I was half asleep the whole time."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a003-q1",
+        "prompt": "What does the man imply?",
+        "options": [
+          "He doesn't want to lend his notes",
+          "He slept through the whole semester",
+          "His notes are probably not very useful",
+          "The lecture was moved to Tuesday"
+        ],
+        "answer": 2,
+        "skill": "implied meaning",
+        "explanation": "He agrees to lend them but implies they are poor; he does not refuse."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a004",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "friends",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I thought you were mad at me for missing your presentation."
+      },
+      {
+        "speaker": "W",
+        "text": "Mad? I didn't even notice you weren't there. It's water under the bridge."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a004-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She noticed he was near the river",
+          "She wants him to apologize again",
+          "She is not upset about what happened",
+          "She is still angry with him"
+        ],
+        "answer": 2,
+        "skill": "idiom",
+        "explanation": "'Water under the bridge' means something past that no longer matters; the river option is a literal trap."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a005",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "scholarships",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Have you sent in your scholarship application yet?"
+      },
+      {
+        "speaker": "M",
+        "text": "Not yet. I still need one more letter of recommendation."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a005-q1",
+        "prompt": "What does the man need to do?",
+        "options": [
+          "Get another recommendation letter",
+          "Write a letter to the committee",
+          "Pay the application fee",
+          "Mail the finished application"
+        ],
+        "answer": 0,
+        "skill": "detail",
+        "explanation": "He says he still needs one more letter of recommendation; he is not writing one himself."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a006",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "environment",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "They're taking away all the trash cans in the dorm lounges."
+      },
+      {
+        "speaker": "W",
+        "text": "Really? So where are we supposed to throw things away?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a006-q1",
+        "prompt": "What had the woman assumed?",
+        "options": [
+          "The dorm would close for repairs",
+          "The man had already moved out",
+          "The lounges would get new furniture",
+          "The trash cans would stay in the lounges"
+        ],
+        "answer": 3,
+        "skill": "assumption",
+        "explanation": "'Really?' shows surprise, so she expected the cans to remain."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a007",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "schedules",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "My advisor says I can't take Linguistics 301 without Linguistics 200 first."
+      },
+      {
+        "speaker": "M",
+        "text": "Why don't you ask the professor for a waiver? You took a similar course at your old school."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a007-q1",
+        "prompt": "What does the man suggest the woman do?",
+        "options": [
+          "Take Linguistics 200 at her old school",
+          "Change her advisor",
+          "Drop the linguistics course",
+          "Ask for permission to skip the requirement"
+        ],
+        "answer": 3,
+        "skill": "suggestion",
+        "explanation": "'Why don't you ask for a waiver' is a suggestion to request permission, not to repeat the course."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a008",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "bookstore",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Is the bookstore open on Sundays?"
+      },
+      {
+        "speaker": "W",
+        "text": "Not that I know of. I've never seen it open on a weekend."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a008-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She doesn't think the bookstore opens on Sundays",
+          "The bookstore is open only on weekends",
+          "She works at the bookstore on Sundays",
+          "She knows the Sunday hours exactly"
+        ],
+        "answer": 0,
+        "skill": "negative",
+        "explanation": "'Not that I know of' gives a tentative no; 'weekend' is a sound-alike trap for the weekend-only option."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a009",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "anthropology",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Professor Lin's field trip to the dig site was amazing, wasn't it?"
+      },
+      {
+        "speaker": "M",
+        "text": "It wasn't exactly a waste of time."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a009-q1",
+        "prompt": "What does the man mean?",
+        "options": [
+          "He thought the trip was a waste of time",
+          "He didn't go on the field trip",
+          "The dig site was too far away",
+          "He found the field trip worthwhile"
+        ],
+        "answer": 3,
+        "skill": "negative",
+        "explanation": "'Not exactly a waste of time' is understatement, meaning it was valuable; the opposite option repeats his words."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a010",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "friends",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Sorry I'm late. My bus broke down on the bridge."
+      },
+      {
+        "speaker": "W",
+        "text": "Don't sweat it. The movie hasn't started yet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a010-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The man shouldn't worry about being late",
+          "The man looks hot and tired",
+          "The bus ride was too long",
+          "They have missed the movie"
+        ],
+        "answer": 0,
+        "skill": "idiom",
+        "explanation": "'Don't sweat it' means don't worry; the hot-and-tired option is a literal reading."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a011",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "registration",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "The online registration system crashed again this morning."
+      },
+      {
+        "speaker": "M",
+        "text": "I guess I'll head over to the registrar's office and sign up in person."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a011-q1",
+        "prompt": "What will the man probably do?",
+        "options": [
+          "Wait for the system to be fixed",
+          "Go to the registrar's office",
+          "Report the crash online",
+          "Register next semester instead"
+        ],
+        "answer": 1,
+        "skill": "future action",
+        "explanation": "He says he will head over to the office in person."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a012",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "oceans",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Did you finish the reading on coral reefs?"
+      },
+      {
+        "speaker": "W",
+        "text": "I couldn't make heads or tails of it. Too much chemistry."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a012-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She read only the beginning and the end",
+          "She flipped a coin to decide",
+          "She enjoyed the chemistry sections",
+          "She couldn't understand the reading"
+        ],
+        "answer": 3,
+        "skill": "idiom",
+        "explanation": "'Couldn't make heads or tails of it' means could not understand it; the coin and beginning-and-end options are literal traps."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a013",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "scholarships",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I heard you won the Fenwick Scholarship. Congratulations!"
+      },
+      {
+        "speaker": "M",
+        "text": "I wish. I was only a runner-up."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a013-q1",
+        "prompt": "What does the man imply?",
+        "options": [
+          "He wants to run for student office",
+          "He did not win the scholarship",
+          "He was the first-place winner",
+          "He applied for a different award"
+        ],
+        "answer": 1,
+        "skill": "implied meaning",
+        "explanation": "'I wish' means it is not true; 'runner-up' is second place, and the running option is a sound trap."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a014",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "borrowing",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Can I use your bike to get to the library?"
+      },
+      {
+        "speaker": "W",
+        "text": "Be my guest. Just lock it up when you get there."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a014-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She wants to go to the library too",
+          "The man may borrow her bike",
+          "The man should stay as her guest",
+          "Her bike lock is broken"
+        ],
+        "answer": 1,
+        "skill": "agreement",
+        "explanation": "'Be my guest' gives permission; the visitor option reads it literally."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a015",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "environment",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "The new solar panels on the science building should cut the electric bill in half."
+      },
+      {
+        "speaker": "M",
+        "text": "I'll believe it when I see it."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a015-q1",
+        "prompt": "What does the man imply?",
+        "options": [
+          "He wants to see the panels being installed",
+          "He agrees the bill will be cut in half",
+          "He hasn't noticed the new panels",
+          "He doubts the panels will save that much"
+        ],
+        "answer": 3,
+        "skill": "implied meaning",
+        "explanation": "'I'll believe it when I see it' expresses doubt, not a wish to watch the installation."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a016",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "friends",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Jenny said you told everyone about her surprise party."
+      },
+      {
+        "speaker": "W",
+        "text": "Me? I didn't say a word. She must have me confused with somebody else."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a016-q1",
+        "prompt": "What does the woman imply?",
+        "options": [
+          "She was invited to the wrong party",
+          "Jenny planned her own party",
+          "She told only a few people",
+          "Someone else revealed the secret"
+        ],
+        "answer": 3,
+        "skill": "implied meaning",
+        "explanation": "She denies saying anything and suggests Jenny is blaming the wrong person."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a017",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "schedules",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Do you want to study for the anthropology midterm together tonight?"
+      },
+      {
+        "speaker": "M",
+        "text": "I'm afraid I'm tied up until nine."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a017-q1",
+        "prompt": "What does the man mean?",
+        "options": [
+          "He has hurt his arm",
+          "He will study until nine",
+          "He is busy until nine",
+          "He is afraid of the exam"
+        ],
+        "answer": 2,
+        "skill": "idiom",
+        "explanation": "'Tied up' means busy; the injury and fear options are literal or sound traps."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a018",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "bookstore",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I can't find the linguistics workbook anywhere on the shelves."
+      },
+      {
+        "speaker": "W",
+        "text": "Have you tried asking at the special-order counter in the back?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a018-q1",
+        "prompt": "What does the woman suggest?",
+        "options": [
+          "Order the book from another store",
+          "Look on the back shelves again",
+          "Use a different workbook",
+          "Check at the special-order counter"
+        ],
+        "answer": 3,
+        "skill": "suggestion",
+        "explanation": "'Have you tried asking...' suggests the counter; 'back' is a word trap for the shelves option."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a019",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "registration",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "If I drop the biology lab now, will I lose my full-time status?"
+      },
+      {
+        "speaker": "M",
+        "text": "Not unless you go below twelve credits, and you'd still have thirteen."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a019-q1",
+        "prompt": "What can be inferred about the woman?",
+        "options": [
+          "She can drop the lab without losing full-time status",
+          "She has fewer than twelve credits",
+          "She must keep the biology lab",
+          "She will become a part-time student"
+        ],
+        "answer": 0,
+        "skill": "negative",
+        "explanation": "'Not unless' plus thirteen remaining credits means her status is safe."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a020",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "environment",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Are you going to the beach cleanup on Saturday?"
+      },
+      {
+        "speaker": "W",
+        "text": "Count me in. I'll bring extra gloves too."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a020-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She wants the man to count the gloves",
+          "She has already cleaned the beach",
+          "She will join the cleanup",
+          "She can't go on Saturday"
+        ],
+        "answer": 2,
+        "skill": "agreement",
+        "explanation": "'Count me in' means include me; counting gloves is a literal trap."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a021",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "archaeology",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "The museum is looking for volunteers to sort pottery fragments this summer."
+      },
+      {
+        "speaker": "M",
+        "text": "That sounds right up my alley. Where do I sign up?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a021-q1",
+        "prompt": "What does the man mean?",
+        "options": [
+          "The museum is on his street",
+          "The work suits his interests",
+          "He wants to find a shortcut",
+          "He has already signed up"
+        ],
+        "answer": 1,
+        "skill": "idiom",
+        "explanation": "'Right up my alley' means exactly the kind of thing he likes; the street option is literal."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a022",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "scholarships",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "The scholarship office said my application was missing a transcript."
+      },
+      {
+        "speaker": "W",
+        "text": "Didn't you have the registrar send it directly last month?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a022-q1",
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The registrar lost the man's application",
+          "She thought the transcript had already been sent",
+          "The man should apply next month",
+          "She will send the transcript herself"
+        ],
+        "answer": 1,
+        "skill": "assumption",
+        "explanation": "Her negative question shows she believed the transcript had been sent."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a023",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "borrowing",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Do you still have my calculator from last week?"
+      },
+      {
+        "speaker": "M",
+        "text": "Oh no, I forgot all about it. I'll drop it off at your room after class."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a023-q1",
+        "prompt": "What will the man probably do?",
+        "options": [
+          "Return the calculator later today",
+          "Buy the woman a new calculator",
+          "Skip class to find it",
+          "Ask the woman to pick it up"
+        ],
+        "answer": 0,
+        "skill": "future action",
+        "explanation": "He says he will drop it off after class."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a024",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "linguistics",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Professor Diaz's lecture on language families was fascinating."
+      },
+      {
+        "speaker": "W",
+        "text": "You can say that again. I could have listened all day."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a024-q1",
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She wants him to repeat his comment",
+          "She didn't hear the lecture well",
+          "The lecture lasted all day",
+          "She completely agrees with the man"
+        ],
+        "answer": 3,
+        "skill": "agreement",
+        "explanation": "'You can say that again' shows strong agreement, not a request to repeat."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a025",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "friends",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Mark still hasn't paid me back for the concert tickets."
+      },
+      {
+        "speaker": "M",
+        "text": "Knowing him, you'd better not hold your breath."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a025-q1",
+        "prompt": "What does the man imply?",
+        "options": [
+          "The woman should stop worrying",
+          "Mark probably won't pay soon",
+          "Mark has already paid her",
+          "The concert was too crowded"
+        ],
+        "answer": 1,
+        "skill": "implied meaning",
+        "explanation": "'Don't hold your breath' means don't expect it to happen soon."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a026",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "schedules",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Does the shuttle to the marine lab run every hour?"
+      },
+      {
+        "speaker": "W",
+        "text": "Only in the morning. After noon it's every two hours."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a026-q1",
+        "prompt": "What does the woman say about the shuttle?",
+        "options": [
+          "It runs less often in the afternoon",
+          "It runs every hour all day",
+          "It does not go to the marine lab",
+          "It stops running at noon"
+        ],
+        "answer": 0,
+        "skill": "detail",
+        "explanation": "She says it runs hourly only in the morning and every two hours after noon."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a027",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 2,
+    "topic": "bookstore",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Should I sell my old textbooks back to the bookstore?"
+      },
+      {
+        "speaker": "M",
+        "text": "You'd get more if you posted them on the student exchange board."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a027-q1",
+        "prompt": "What does the man suggest?",
+        "options": [
+          "Keeping the books for next year",
+          "Returning the books for a refund",
+          "Asking the bookstore for a higher price",
+          "Selling the books to other students"
+        ],
+        "answer": 3,
+        "skill": "suggestion",
+        "explanation": "He suggests the student exchange board, where students buy from each other."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a028",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "ecology",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I've decided to switch my major from business to ecology."
+      },
+      {
+        "speaker": "W",
+        "text": "Well, that's quite a change of heart! I'd better tell Professor Ames you'll need a new advisor."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a028-q1",
+        "prompt": "What will the woman probably do?",
+        "options": [
+          "Change her own major to ecology",
+          "Inform a professor about the change",
+          "Become the man's new advisor",
+          "Try to talk him out of it"
+        ],
+        "answer": 1,
+        "skill": "future action",
+        "explanation": "She says she had better tell Professor Ames; 'change of heart' is not a medical problem."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a029",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 1,
+    "topic": "oceans",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Is the whale-watching trip still on for tomorrow?"
+      },
+      {
+        "speaker": "M",
+        "text": "If this storm keeps up, they'll probably call it off."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a029-q1",
+        "prompt": "What does the man mean?",
+        "options": [
+          "The trip has been moved to today",
+          "Someone will phone the man tomorrow",
+          "The trip may be canceled",
+          "The boat will sail despite the storm"
+        ],
+        "answer": 2,
+        "skill": "idiom",
+        "explanation": "'Call it off' means cancel; the phone option is a literal reading of 'call'."
+      }
+    ]
+  },
+  {
+    "id": "ls6-a030",
+    "kind": "script",
+    "section": "listening",
+    "part": "A",
+    "level": 3,
+    "topic": "friends",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I'm sorry I snapped at you yesterday. I was really stressed about exams."
+      },
+      {
+        "speaker": "W",
+        "text": "Forget it. I know you didn't mean it, and I've had days like that myself."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-a030-q1",
+        "prompt": "What does the woman imply?",
+        "options": [
+          "She has forgotten what happened",
+          "She understands why the man was upset",
+          "She is still hurt by his words",
+          "She also has exams tomorrow"
+        ],
+        "answer": 1,
+        "skill": "implied meaning",
+        "explanation": "'Forget it' accepts the apology; she sympathizes because she has felt the same stress."
+      }
+    ]
+  },
+  {
+    "id": "ls6-b001",
+    "kind": "script",
+    "section": "listening",
+    "part": "B",
+    "title": "Lost library book and a fine",
+    "level": 2,
+    "topic": "borrowing",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Listen to a conversation between two students."
+      },
+      {
+        "speaker": "M",
+        "text": "Hey, Rachel, you look worried. What's going on?"
+      },
+      {
+        "speaker": "W",
+        "text": "I got an email from the library. I owe a forty-dollar fine for a book I borrowed in September."
+      },
+      {
+        "speaker": "M",
+        "text": "Forty dollars? Did you lose it?"
+      },
+      {
+        "speaker": "W",
+        "text": "No, that's the strange part. I returned it weeks ago. I dropped it in the outside return box on a Sunday night, because the building was already closed."
+      },
+      {
+        "speaker": "M",
+        "text": "Maybe it never got scanned. That happened to my roommate last year."
+      },
+      {
+        "speaker": "W",
+        "text": "So what did he do?"
+      },
+      {
+        "speaker": "M",
+        "text": "He went to the circulation desk and asked them to search the shelves. The book was sitting right where it belonged, and they canceled the fine."
+      },
+      {
+        "speaker": "W",
+        "text": "That's a relief. I really can't afford forty dollars right now. But I have a chemistry lab all afternoon."
+      },
+      {
+        "speaker": "M",
+        "text": "The desk is open until ten on weeknights. You could go after dinner."
+      },
+      {
+        "speaker": "W",
+        "text": "Good idea. I'll bring the email with me so they have the call number."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-b001-q1",
+        "prompt": "What is the conversation mainly about?",
+        "options": [
+          "How to find a book for a lab report",
+          "The library's new weekend hours",
+          "A library fine for a book the woman returned",
+          "A book the man's roommate lost"
+        ],
+        "answer": 2,
+        "skill": "main idea",
+        "explanation": "The whole conversation concerns the fine for a book she says she already returned."
+      },
+      {
+        "id": "ls6-b001-q2",
+        "prompt": "How did the woman return the book?",
+        "options": [
+          "She gave it to a librarian",
+          "She mailed it to the library",
+          "She put it in an outside return box",
+          "She asked the man to return it"
+        ],
+        "answer": 2,
+        "skill": "detail",
+        "explanation": "She says she dropped it in the outside return box on a Sunday."
+      },
+      {
+        "id": "ls6-b001-q3",
+        "prompt": "What happened in the case of the man's roommate?",
+        "options": [
+          "He had to pay the full fine",
+          "The book was found in his room",
+          "The book was found on the shelf and the fine was canceled",
+          "He lost his library privileges"
+        ],
+        "answer": 2,
+        "skill": "detail",
+        "explanation": "The man says the book was where it belonged and the fine was canceled."
+      },
+      {
+        "id": "ls6-b001-q4",
+        "prompt": "What will the woman probably do this evening?",
+        "options": [
+          "Pay the fine online",
+          "Search her room for the book",
+          "Go to the circulation desk",
+          "Skip her lab"
+        ],
+        "answer": 2,
+        "skill": "future action",
+        "explanation": "She agrees to go after dinner and bring the email."
+      }
+    ]
+  },
+  {
+    "id": "ls6-b002",
+    "kind": "script",
+    "section": "listening",
+    "part": "B",
+    "title": "Planning a campus composting project",
+    "level": 3,
+    "topic": "environment",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Listen to a conversation between two students."
+      },
+      {
+        "speaker": "W",
+        "text": "Hi, Tom. Did the student council approve your composting idea?"
+      },
+      {
+        "speaker": "M",
+        "text": "Sort of. They like it, but they won't give us any money until we show it can work."
+      },
+      {
+        "speaker": "W",
+        "text": "So you need a trial run first?"
+      },
+      {
+        "speaker": "M",
+        "text": "Exactly. I'm thinking of starting small with just one dining hall for a month."
+      },
+      {
+        "speaker": "W",
+        "text": "Which one? The north dining hall serves the most students."
+      },
+      {
+        "speaker": "M",
+        "text": "That's the problem. It's too big for a test. The east hall is smaller, and the manager there already separates food waste."
+      },
+      {
+        "speaker": "W",
+        "text": "Makes sense. But where would the compost actually go?"
+      },
+      {
+        "speaker": "M",
+        "text": "The horticulture department said they'd take it for their greenhouse beds. They'll even lend us the bins."
+      },
+      {
+        "speaker": "W",
+        "text": "That covers the equipment, then. What about people to collect it?"
+      },
+      {
+        "speaker": "M",
+        "text": "That's where I was hoping you'd come in. Your environmental club has a lot of members."
+      },
+      {
+        "speaker": "W",
+        "text": "I'll bring it up at our meeting on Thursday. I'm sure a few people would sign up."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-b002-q1",
+        "prompt": "What are the students mainly discussing?",
+        "options": [
+          "How to test a composting program on campus",
+          "Why the student council rejected a proposal",
+          "Ways to reduce the size of dining halls",
+          "How the greenhouse grows vegetables"
+        ],
+        "answer": 0,
+        "skill": "main idea",
+        "explanation": "They discuss setting up a one-month trial of composting."
+      },
+      {
+        "id": "ls6-b002-q2",
+        "prompt": "Why does the man prefer the east dining hall?",
+        "options": [
+          "It serves the most students",
+          "It is next to the greenhouse",
+          "Its manager is in the environmental club",
+          "It is smaller and already separates food waste"
+        ],
+        "answer": 3,
+        "skill": "detail",
+        "explanation": "He says it is smaller and its manager already separates food waste."
+      },
+      {
+        "id": "ls6-b002-q3",
+        "prompt": "What will the horticulture department provide?",
+        "options": [
+          "Money for the trial",
+          "Bins for collecting the compost",
+          "Volunteers to collect waste",
+          "Space in the dining hall"
+        ],
+        "answer": 1,
+        "skill": "detail",
+        "explanation": "The department will take the compost and lend the bins."
+      },
+      {
+        "id": "ls6-b002-q4",
+        "prompt": "What can be inferred about the woman?",
+        "options": [
+          "She works in the east dining hall",
+          "She is a member of the environmental club",
+          "She is on the student council",
+          "She disagrees with the man's plan"
+        ],
+        "answer": 1,
+        "skill": "inference",
+        "explanation": "The man refers to 'your environmental club', and she will raise the idea at the meeting."
+      }
+    ]
+  },
+  {
+    "id": "ls6-c001",
+    "kind": "script",
+    "section": "listening",
+    "part": "C",
+    "title": "Reading the past through trash",
+    "level": 1,
+    "topic": "archaeology",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Listen to part of a lecture in an archaeology class."
+      },
+      {
+        "speaker": "P",
+        "text": "Today I want to talk about something that doesn't sound very glamorous: garbage. Archaeologists love ancient trash heaps, which we call middens. A midden is simply a place where people threw away food remains, broken tools, shells, and other waste, sometimes for hundreds of years."
+      },
+      {
+        "speaker": "P",
+        "text": "Why are middens so valuable? First, they are layered. The oldest garbage is at the bottom and the newest is at the top. So when we dig down carefully, we are moving back in time. We can see, for example, when a community stopped eating one kind of shellfish and started eating another."
+      },
+      {
+        "speaker": "P",
+        "text": "Second, trash tells the truth. Written records often describe what rulers wanted people to believe. But nobody decorates a garbage pile. If a town claimed to be wealthy but its midden is full of cheap fish bones and repaired pots, we learn something the official records left out."
+      },
+      {
+        "speaker": "P",
+        "text": "Some coastal middens along the Atlantic are enormous, as tall as a two-story building and made mostly of oyster shells. By measuring the size of the shells in each layer, researchers found that the oysters got smaller over time. That suggests people were harvesting them faster than they could grow."
+      },
+      {
+        "speaker": "P",
+        "text": "Next time, we'll look at how modern archaeologists have studied the garbage of present-day cities to test their methods. Believe it or not, some of them spent years sorting through household trash bags."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-c001-q1",
+        "prompt": "What is the lecture mainly about?",
+        "options": [
+          "What ancient trash heaps reveal about the past",
+          "How oysters grow along the Atlantic coast",
+          "Why written records are always accurate",
+          "How to build two-story buildings from shells"
+        ],
+        "answer": 0,
+        "skill": "main idea",
+        "explanation": "The professor explains why middens are valuable to archaeologists."
+      },
+      {
+        "id": "ls6-c001-q2",
+        "prompt": "According to the professor, why are middens useful for dating?",
+        "options": [
+          "They contain written dates",
+          "Shells change color over time",
+          "They are always located near towns",
+          "Their layers show older material below newer material"
+        ],
+        "answer": 3,
+        "skill": "detail",
+        "explanation": "He says the oldest garbage is at the bottom and the newest at the top."
+      },
+      {
+        "id": "ls6-c001-q3",
+        "prompt": "What did researchers learn from oyster shells in coastal middens?",
+        "options": [
+          "Oysters were used as money",
+          "Oysters were eaten only by rulers",
+          "Oysters became smaller over time",
+          "Oysters disappeared completely"
+        ],
+        "answer": 2,
+        "skill": "detail",
+        "explanation": "Shell sizes decreased in later layers, suggesting overharvesting."
+      },
+      {
+        "id": "ls6-c001-q4",
+        "prompt": "Why does the professor mention official records?",
+        "options": [
+          "To show that middens are easy to read",
+          "To contrast them with the honest evidence of trash",
+          "To explain how towns grew wealthy",
+          "To introduce the topic of the next class"
+        ],
+        "answer": 1,
+        "skill": "inference",
+        "explanation": "He says records can mislead, but nobody decorates a garbage pile."
+      }
+    ]
+  },
+  {
+    "id": "ls6-c002",
+    "kind": "script",
+    "section": "listening",
+    "part": "C",
+    "title": "Gift exchange in island societies",
+    "level": 2,
+    "topic": "anthropology",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Listen to part of a lecture in an anthropology class."
+      },
+      {
+        "speaker": "W",
+        "text": "Last week we discussed markets, where people trade goods in order to get something of equal value right away. Today I'd like to look at a very different system: gift exchange."
+      },
+      {
+        "speaker": "W",
+        "text": "One of the best-known examples comes from a group of islands in the western Pacific. For generations, people there carried two kinds of ornaments from island to island in a great circle. Shell necklaces traveled in one direction, and shell armbands traveled in the other."
+      },
+      {
+        "speaker": "W",
+        "text": "Now, here's what puzzled early observers. These ornaments had no practical use. People rarely wore them, and nobody kept them for long. Each one was held for a while and then passed on to a partner on another island. So why make dangerous canoe voyages for objects you're going to give away?"
+      },
+      {
+        "speaker": "W",
+        "text": "The answer is that the ornaments weren't really the point. The exchange created long-lasting partnerships between people on distant islands. A man with many partners gained prestige, and those partners were also his allies and his hosts when he traveled. Ordinary trading in food and tools often took place alongside the ceremonial exchange, but it was the gifts that held the relationships together."
+      },
+      {
+        "speaker": "W",
+        "text": "Anthropologists have used this example to argue that giving is never completely free. A gift creates an obligation to give something back, and that obligation ties people together. Think about the last time someone gave you a birthday present. Didn't you feel you should do the same for them?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-c002-q1",
+        "prompt": "What is the main topic of the lecture?",
+        "options": [
+          "How shell jewelry is manufactured",
+          "Why markets are more efficient than gifts",
+          "How gift exchange builds social relationships",
+          "How canoes were built in the Pacific"
+        ],
+        "answer": 2,
+        "skill": "main idea",
+        "explanation": "She explains that the exchange of ornaments created lasting partnerships."
+      },
+      {
+        "id": "ls6-c002-q2",
+        "prompt": "What does the professor say about the ornaments?",
+        "options": [
+          "They were worn every day",
+          "They had little practical use",
+          "They were kept by families for generations",
+          "They were traded for food at markets"
+        ],
+        "answer": 1,
+        "skill": "detail",
+        "explanation": "She says people rarely wore them and passed them on."
+      },
+      {
+        "id": "ls6-c002-q3",
+        "prompt": "According to the professor, what did a man with many partners gain?",
+        "options": [
+          "Prestige and allies on other islands",
+          "A large collection of ornaments",
+          "Ownership of several canoes",
+          "Control over the markets"
+        ],
+        "answer": 0,
+        "skill": "detail",
+        "explanation": "She says many partners brought prestige, allies, and hosts."
+      },
+      {
+        "id": "ls6-c002-q4",
+        "prompt": "Why does the professor mention birthday presents?",
+        "options": [
+          "To change the topic to modern holidays",
+          "To explain how ornaments were made",
+          "To show that the idea applies to students' own lives",
+          "To argue that gifts should be avoided"
+        ],
+        "answer": 2,
+        "skill": "inference",
+        "explanation": "She uses a familiar example to illustrate the obligation to give back."
+      }
+    ]
+  },
+  {
+    "id": "ls6-c003",
+    "kind": "script",
+    "section": "listening",
+    "part": "C",
+    "title": "How languages borrow words",
+    "level": 3,
+    "topic": "linguistics",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Listen to part of a lecture in a linguistics class."
+      },
+      {
+        "speaker": "P",
+        "text": "When two groups of people come into contact, their languages almost always exchange words. Linguists call these borrowings, although that's a funny term, because the words are never given back."
+      },
+      {
+        "speaker": "P",
+        "text": "English is a champion borrower. After the Norman conquest in 1066, French became the language of the ruling class in England for about three centuries. You can still see the effects today. Consider the names of animals and their meat. The animal in the field kept its old English name, like cow or pig, because the people who raised the animals spoke English. But the meat on the table got French-based names, beef and pork, because the people eating it spoke French."
+      },
+      {
+        "speaker": "P",
+        "text": "Now, borrowing isn't random. Words for new objects and ideas travel most easily. When a culture meets something it has never seen before, it often just takes the name along with the thing. That's why so many languages around the world use some version of the word for coffee or tea."
+      },
+      {
+        "speaker": "P",
+        "text": "On the other hand, basic vocabulary, words like mother, water, two, or eat, is much harder to replace. These words are used so often that speakers rarely feel a need for a new one. That's actually very useful to us. Because core words are stable, linguists compare them across languages to figure out which languages are related."
+      },
+      {
+        "speaker": "P",
+        "text": "So, in a sense, borrowed words tell us about history and contact, while core words tell us about family relationships between languages. Keep that distinction in mind for Thursday's assignment."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ls6-c003-q1",
+        "prompt": "What is the lecture mainly about?",
+        "options": [
+          "Why and how languages take words from one another",
+          "The history of the Norman conquest",
+          "How animals were raised in medieval England",
+          "The origins of coffee and tea"
+        ],
+        "answer": 0,
+        "skill": "main idea",
+        "explanation": "The professor discusses patterns of word borrowing and why core words resist it."
+      },
+      {
+        "id": "ls6-c003-q2",
+        "prompt": "Why do English names for meat come from French?",
+        "options": [
+          "French farmers raised most of the animals",
+          "The English had no words for animals",
+          "The meat was imported from France",
+          "French speakers were the ones who ate the meat"
+        ],
+        "answer": 3,
+        "skill": "detail",
+        "explanation": "He says the people eating the meat spoke French."
+      },
+      {
+        "id": "ls6-c003-q3",
+        "prompt": "Which kind of words are most easily borrowed?",
+        "options": [
+          "Words for numbers",
+          "Words for new objects and ideas",
+          "Words for family members",
+          "Words for basic actions"
+        ],
+        "answer": 1,
+        "skill": "detail",
+        "explanation": "He says words for new things travel most easily."
+      },
+      {
+        "id": "ls6-c003-q4",
+        "prompt": "Why does the professor discuss basic vocabulary?",
+        "options": [
+          "To explain how linguists identify related languages",
+          "To show that English has no core words",
+          "To argue that borrowing is random",
+          "To describe the meat trade in England"
+        ],
+        "answer": 0,
+        "skill": "inference",
+        "explanation": "Stable core words are compared across languages to find relationships."
+      }
+    ]
+  }
+]

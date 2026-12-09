@@ -1,0 +1,13 @@
+{
+  "name": "toplexio",
+  "owner": {
+    "name": "Toplexio"
+  },
+  "plugins": [
+    {
+      "name": "toplexio",
+      "source": "./",
+      "description": "Toplexio SOFIA: TOEFL ITP® exam preparation with plan, mocks, listening, speaking, video story and dashboard."
+    }
+  ]
+}

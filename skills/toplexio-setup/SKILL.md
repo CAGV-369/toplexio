@@ -1,0 +1,50 @@
+---
+name: toplexio-setup
+description: Set up or change a Toplexio student profile for TOEFL ITP: target score, exam date, study days and minutes, languages, accent, and the starting point (diagnostic or previous score). Use on first use, when the student wants to change their goal or schedule, or when they report a previous TOEFL ITP or practice score.
+---
+
+# Toplexio: setup and starting point
+
+## Engine and student folder
+
+All data lives in the student's own folder (suggested: `Documents/Toplexio`). If no folder is connected, ask the student to connect or choose one before anything else, and remember its path for the session.
+
+Run the engine with:
+
+```bash
+python3 "${CLAUDE_PLUGIN_ROOT}/engine/toplexio.py" --dir "<student folder>" <command> ...
+```
+
+Every command prints JSON. Never edit `historial.jsonl` by hand: every event goes through the engine so the dashboard stays correct.
+
+Talk to the student in `config.ui_language`. Explanations may use the student's native language (`config.native_language`), but the exam material itself is always in English.
+
+## First-time setup
+
+1. `init` (creates `config.json`, `historial.jsonl` and the subfolders).
+2. Interview, one short question at a time, and save each answer with `config --set key=value`:
+   - `ui_language` (ask first, in the language the student wrote in): code such as `es`, `en`, `pt`, `fr`.
+   - `target_score` (310 to 677). Mention the CEFR cuts: B1 433, B2 543, C1 620.
+   - `exam_date` (YYYY-MM-DD).
+   - `study_days` (comma list of mon,tue,wed,thu,fri,sat,sun) and `minutes_per_day`.
+   - `native_language`, `audio_accent` (american or british), `speaking` (true/false; the ITP has no speaking but it helps for studies abroad).
+3. Starting point, `start_mode`:
+   - **Previous score** (official ITP, ETS practice test, school placement): ask for the three section scores and the date, then
+     `measure --kind baseline --listening N --structure N --reading N --date YYYY-MM-DD --source "<where>"`.
+     If they only know the total, ask whether they remember sections; if not, split it evenly with `section_targets` logic (total × 3/10 per section) and say it is approximate.
+   - **Diagnostic**: run a short mock with the **toplexio-mock** skill (`mock build` then grade), which records the result as `--kind mock`; then re-log the same section scores as `measure --kind diagnostic` so the dashboard labels it correctly.
+4. `plan`. If `plan.status` is `exam_passed`, ask for the new exam date; if `exam_today` or `final_days`, switch to light review and rest advice. If `assumed_exam_date` is true, say the plan assumes 12 weeks until they set a date. Then explain the phases, the weekly blocks and the mock dates in plain words.
+5. `dashboard` and tell the student where `dashboard.html` is (they open it in any browser).
+
+## Interface language
+
+`i18n/en.json` and `i18n/es.json` ship with the plugin. For any other `ui_language`, translate `${CLAUDE_PLUGIN_ROOT}/i18n/en.json` (same keys, keep `{n}` placeholders) and save it as `<student folder>/i18n/<code>.json`. The engine picks it up automatically.
+
+## Changing the goal or the date later
+
+The student can move the target score or the exam date at any time, up or down.
+1. `goal check --target N --date YYYY-MM-DD` first, and explain the result in plain words: points needed, `required_per_week`, and the `level` (comfortable, demanding, very_demanding, unrealistic; `unknown` if there is no score yet). If it is unrealistic, say so honestly and offer alternatives (later date, lower target, more weekly time), but the decision is the student's.
+2. `goal set --target N --date YYYY-MM-DD --reason "<their reason>"`. This records the change (history is never erased), archives the old plan in `planes/` and rebuilds the plan.
+3. Explain what changed in the plan (phases, mock dates, weekly blocks) and run `dashboard`. The progress chart marks the date of the change.
+
+Other settings go through `config --set`; changes to study days, minutes or speaking rebuild the plan automatically (`replanned: true`).

@@ -1,0 +1,643 @@
+[
+ {
+  "id": "ls-a013",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Could you lend me your notes from Monday's lecture?"
+   },
+   {
+    "speaker": "W",
+    "text": "I would if I hadn't left my notebook on the bus."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a013-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She took the bus to the lecture",
+     "She will bring the notes on Monday",
+     "She did not attend the lecture",
+     "She cannot lend her notes"
+    ],
+    "answer": 3,
+    "skill": "conditional",
+    "explanation": "'I would if I hadn't left it' means she lost the notebook, so she can't lend it."
+   }
+  ]
+ },
+ {
+  "id": "ls-a014",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I'm exhausted. I've been studying since six this morning."
+   },
+   {
+    "speaker": "M",
+    "text": "Why not call it a day?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a014-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Studying until evening",
+     "Calling a classmate",
+     "Stopping for today",
+     "Waking up earlier tomorrow"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Call it a day' means stop working for the day."
+   }
+  ]
+ },
+ {
+  "id": "ls-a015",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you enjoy the concert last night?"
+   },
+   {
+    "speaker": "W",
+    "text": "It couldn't have been better."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a015-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She expected it to be better",
+     "The concert was canceled",
+     "The concert was excellent",
+     "She could not attend"
+    ],
+    "answer": 2,
+    "skill": "negative comparison",
+    "explanation": "'Couldn't have been better' is strong praise: it was the best possible."
+   }
+  ]
+ },
+ {
+  "id": "ls-a016",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Professor Hall's exam was much easier than I expected."
+   },
+   {
+    "speaker": "M",
+    "text": "Not for me. I hardly finished half of it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a016-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "He found the exam difficult",
+     "He finished early",
+     "He also found the exam easy",
+     "He did not take the exam"
+    ],
+    "answer": 0,
+    "skill": "implied meaning",
+    "explanation": "'Not for me' disagrees, and finishing only half shows it was hard for him."
+   }
+  ]
+ },
+ {
+  "id": "ls-a017",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "The library closes at nine tonight, right?"
+   },
+   {
+    "speaker": "W",
+    "text": "Normally, but during finals week it stays open until midnight."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a017-q1",
+    "prompt": "What does the woman say about the library?",
+    "options": [
+     "It is closed this week",
+     "It has longer hours now",
+     "It closes earlier during finals",
+     "It opens at midnight"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "During finals week it stays open until midnight, later than usual."
+   }
+  ]
+ },
+ {
+  "id": "ls-a018",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I can't decide whether to take statistics or calculus next term."
+   },
+   {
+    "speaker": "M",
+    "text": "If I were you, I'd take the one that fits your major."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a018-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Choosing the course related to her major",
+     "Taking both courses",
+     "Asking the professor",
+     "Waiting until next year"
+    ],
+    "answer": 0,
+    "skill": "suggestion",
+    "explanation": "'If I were you, I'd...' gives advice: take the course that fits her major."
+   }
+  ]
+ },
+ {
+  "id": "ls-a019",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Have you seen my umbrella anywhere?"
+   },
+   {
+    "speaker": "W",
+    "text": "Isn't that it by the door?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a019-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She borrowed the umbrella",
+     "The umbrella may be by the door",
+     "She has not seen the man today",
+     "It is not raining"
+    ],
+    "answer": 1,
+    "skill": "negative question",
+    "explanation": "A negative question like 'Isn't that it...?' suggests she thinks it is there."
+   }
+  ]
+ },
+ {
+  "id": "ls-a020",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The cafeteria raised its prices again."
+   },
+   {
+    "speaker": "M",
+    "text": "So I noticed. My lunch cost two dollars more today."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a020-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He did not notice the change",
+     "He no longer eats at the cafeteria",
+     "His lunch was cheaper today",
+     "He also saw that prices went up"
+    ],
+    "answer": 3,
+    "skill": "agreement",
+    "explanation": "'So I noticed' confirms he saw the price increase too."
+   }
+  ]
+ },
+ {
+  "id": "ls-a021",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I'm going to the bookstore. Do you need anything?"
+   },
+   {
+    "speaker": "W",
+    "text": "Now that you mention it, I could use a couple of pens."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a021-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She does not need anything",
+     "She would like the man to buy pens",
+     "She already has many pens",
+     "She will go to the bookstore later"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'I could use...' means she would like to have some pens."
+   }
+  ]
+ },
+ {
+  "id": "ls-a022",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did Mark ever return the money you lent him?"
+   },
+   {
+    "speaker": "M",
+    "text": "Not yet, but he promised to pay me back on Friday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a022-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "Mark has already paid him",
+     "He forgot about the money",
+     "Mark will pay him later",
+     "He lent Mark money on Friday"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "'Not yet' plus the promise for Friday means it will be paid later."
+   }
+  ]
+ },
+ {
+  "id": "ls-a023",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Should we take a taxi to the airport?"
+   },
+   {
+    "speaker": "W",
+    "text": "With all this traffic, the subway would be quicker."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a023-q1",
+    "prompt": "What does the woman suggest?",
+    "options": [
+     "Taking the subway",
+     "Driving their own car",
+     "Leaving later",
+     "Waiting for the traffic to clear"
+    ],
+    "answer": 0,
+    "skill": "suggestion",
+    "explanation": "She says the subway would be faster, so she suggests it."
+   }
+  ]
+ },
+ {
+  "id": "ls-a024",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How did your interview go?"
+   },
+   {
+    "speaker": "M",
+    "text": "I think I talked too much and listened too little."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a024-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "The interviewer talked too much",
+     "The interview went very well",
+     "He is not satisfied with how he did",
+     "He missed the interview"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "He criticizes his own performance, so he is not satisfied."
+   }
+  ]
+ },
+ {
+  "id": "ls-a025",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I didn't know you could play the piano."
+   },
+   {
+    "speaker": "W",
+    "text": "I haven't touched one since high school."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a025-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She plays the piano every day",
+     "She never learned the piano",
+     "She played the piano long ago",
+     "She teaches piano in a high school"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "She has not played since high school, so she played in the past."
+   }
+  ]
+ },
+ {
+  "id": "ls-a026",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "This apartment is nice, but the rent is a bit high."
+   },
+   {
+    "speaker": "M",
+    "text": "Still, it's only a five-minute walk to campus."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a026-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "The location makes up for the cost",
+     "The rent is too high to accept",
+     "The campus is far away",
+     "They should look for a cheaper place"
+    ],
+    "answer": 0,
+    "skill": "contrast",
+    "explanation": "'Still' introduces an advantage that compensates for the price."
+   }
+  ]
+ },
+ {
+  "id": "ls-a027",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Are you going to the department picnic on Saturday?"
+   },
+   {
+    "speaker": "W",
+    "text": "I wouldn't miss it for the world."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a027-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She will go if the weather is good",
+     "She will definitely go",
+     "She has not been invited",
+     "She cannot go"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'I wouldn't miss it for the world' means she will certainly attend."
+   }
+  ]
+ },
+ {
+  "id": "ls-a028",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you remember to lock the lab before leaving?"
+   },
+   {
+    "speaker": "M",
+    "text": "Oh no, I knew I was forgetting something."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a028-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Buy a new lock",
+     "Go back and lock the lab",
+     "Stay in the lab",
+     "Ask the woman to lock it"
+    ],
+    "answer": 1,
+    "skill": "future action",
+    "explanation": "He realizes he forgot, so he will probably return to lock it."
+   }
+  ]
+ },
+ {
+  "id": "ls-a029",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Jenny got the highest grade in the class on the history test."
+   },
+   {
+    "speaker": "W",
+    "text": "That doesn't surprise me. She studies every single day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a029-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She expected Jenny to do well",
+     "She also got a high grade",
+     "She is surprised by Jenny's grade",
+     "Jenny rarely studies"
+    ],
+    "answer": 0,
+    "skill": "implied meaning",
+    "explanation": "'That doesn't surprise me' means she expected it because Jenny studies daily."
+   }
+  ]
+ },
+ {
+  "id": "ls-a030",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I'm thinking of joining the swim team."
+   },
+   {
+    "speaker": "M",
+    "text": "You'd better get used to early mornings, then. Practice starts at six."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-a030-q1",
+    "prompt": "What does the man imply about the swim team?",
+    "options": [
+     "It needs more members",
+     "It practices very early",
+     "It practices in the evening",
+     "It is hard to join"
+    ],
+    "answer": 1,
+    "skill": "inference",
+    "explanation": "Practice starts at six in the morning, so she must get up early."
+   }
+  ]
+ },
+ {
+  "id": "ls-c003",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "title": "How coral reefs grow",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a marine science class."
+   },
+   {
+    "speaker": "P",
+    "text": "Most people think of coral as a kind of rock or perhaps a plant, but corals are actually animals. Each coral is made up of thousands of tiny individuals called polyps. A polyp is soft, about the size of a pencil eraser, and it builds a hard cup of calcium carbonate around itself for protection."
+   },
+   {
+    "speaker": "P",
+    "text": "When a polyp dies, its hard cup remains, and new polyps grow on top of it. Over hundreds and thousands of years, these layers build up into the huge structures we call reefs. The Great Barrier Reef in Australia, for example, is so large that it can be seen from space."
+   },
+   {
+    "speaker": "P",
+    "text": "Now, here's something important. Inside the polyps live tiny algae. The algae use sunlight to make food, and they share that food with the coral. In return, the coral gives the algae a safe place to live. That's why most reef-building corals grow only in shallow, clear water, where sunlight can reach them."
+   },
+   {
+    "speaker": "P",
+    "text": "When the water becomes too warm, the coral expels the algae. Without them, the coral loses its color and turns white. We call this bleaching. If the water cools down quickly, the algae can return, but if the high temperatures last too long, the coral may die."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls-c003-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "How to protect beaches from waves",
+     "How coral reefs form and survive",
+     "Different kinds of ocean algae",
+     "The history of the Great Barrier Reef"
+    ],
+    "answer": 1,
+    "skill": "main idea",
+    "explanation": "The professor explains what corals are, how reefs grow and what threatens them."
+   },
+   {
+    "id": "ls-c003-q2",
+    "prompt": "According to the professor, what is a polyp?",
+    "options": [
+     "A tiny coral animal",
+     "A piece of rock",
+     "A type of algae",
+     "A kind of fish"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "'Each coral is made up of thousands of tiny individuals called polyps.'"
+   },
+   {
+    "id": "ls-c003-q3",
+    "prompt": "Why do most reef-building corals grow in shallow water?",
+    "options": [
+     "The waves bring them food",
+     "There are fewer predators",
+     "The water there is warmer",
+     "Their algae need sunlight"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "The algae use sunlight to make food, so the corals need clear, shallow water."
+   },
+   {
+    "id": "ls-c003-q4",
+    "prompt": "What happens during coral bleaching?",
+    "options": [
+     "The coral grows faster",
+     "New polyps grow on old cups",
+     "The coral expels its algae and turns white",
+     "The water becomes clearer"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "When water is too warm, coral expels the algae, loses its color and turns white."
+   }
+  ]
+ }
+]

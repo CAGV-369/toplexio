@@ -1,0 +1,1489 @@
+[
+ {
+  "id": "ls2-a001",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "exams",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How did your geology midterm go? You were so worried about it."
+   },
+   {
+    "speaker": "M",
+    "text": "Honestly, it was a piece of cake."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a001-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He had dessert right after the exam",
+     "He ate a snack during the exam",
+     "The exam covered pieces of rock",
+     "The exam was very easy for him"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'A piece of cake' means very easy; the dessert and food options are literal-reading traps."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a002",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "office hours",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you get a chance to ask Professor Lin about your grade?"
+   },
+   {
+    "speaker": "W",
+    "text": "I tried, but her office hours were packed, so I'll have to take a rain check."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a002-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She needs to check the weather report",
+     "Her grade check was canceled by rain",
+     "She will talk to the professor another time",
+     "She packed her things and left early"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Take a rain check' means postpone to a later time; 'rain' and 'packed' are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a003",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "group projects",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Is Jason doing his share of the work on the group project?"
+   },
+   {
+    "speaker": "M",
+    "text": "Are you kidding? He hasn't lifted a finger."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a003-q1",
+    "prompt": "What does the man say about Jason?",
+    "options": [
+     "Jason has injured his finger",
+     "Jason has done nothing to help",
+     "Jason has done the heavy work",
+     "Jason pointed out some problems"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "'Not lift a finger' means do no work at all; the finger and lifting options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a004",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "part-time jobs",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I want to keep my job at the cafe, but I also want to raise my grades this term."
+   },
+   {
+    "speaker": "M",
+    "text": "Well, you can't have your cake and eat it too."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a004-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "She shouldn't eat while she is working",
+     "She may have to choose between the two",
+     "She should bring a cake to the cafe",
+     "She can easily manage both goals"
+    ],
+    "answer": 1,
+    "skill": "idiom",
+    "explanation": "The idiom means you cannot have two incompatible things; the cake options read it literally."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a005",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "astronomy",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you understand the professor's explanation of black holes?"
+   },
+   {
+    "speaker": "M",
+    "text": "Most of it went right over my head."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a005-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He sat too far back to hear it",
+     "He was looking up at the sky",
+     "The explanation was too short",
+     "The explanation was too hard for him"
+    ],
+    "answer": 3,
+    "skill": "idiom",
+    "explanation": "'Go over someone's head' means be too difficult to understand; 'looking up' is a literal trap."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a006",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "classes",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I have three papers due on Friday and a lab report on Monday."
+   },
+   {
+    "speaker": "W",
+    "text": "Sounds like you've got your work cut out for you."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a006-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "The man faces a difficult task",
+     "Someone has reduced his workload",
+     "He should cut his papers shorter",
+     "His work has been organized for him"
+    ],
+    "answer": 0,
+    "skill": "idiom",
+    "explanation": "'Have your work cut out for you' means face a hard job; 'cut' options are sound-alike literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a007",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "group projects",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Should we start the presentation slides tonight?"
+   },
+   {
+    "speaker": "M",
+    "text": "Let's play it by ear and see how tired we are after the lab."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a007-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Listening to a recording of the lab",
+     "Adding music to the presentation",
+     "Deciding later based on how they feel",
+     "Finishing all the slides tonight"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Play it by ear' means decide as things develop; 'ear' and music options are literal traps."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a008",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "exams",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "I heard Professor Grant is giving a pop quiz tomorrow."
+   },
+   {
+    "speaker": "W",
+    "text": "I'd take that with a grain of salt. Jeff starts rumors like that every week."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a008-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "The quiz will be on chemistry",
+     "Jeff will give the quiz tomorrow",
+     "She doubts the information is true",
+     "She believes the quiz will be short"
+    ],
+    "answer": 2,
+    "skill": "idiom",
+    "explanation": "'Take it with a grain of salt' means be skeptical; 'salt' suggesting chemistry is a literal trap."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a009",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "exams",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Is the library open late during exam week?"
+   },
+   {
+    "speaker": "W",
+    "text": "Have you ever seen it empty at midnight in December?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a009-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The library closes at midnight",
+     "The library is usually empty in December",
+     "The library stays open late during exams",
+     "She has never visited the library at night"
+    ],
+    "answer": 2,
+    "skill": "implied meaning",
+    "explanation": "Her rhetorical question means it is always busy late, so it is open; the other options repeat her words."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a010",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "geology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Did you finish reading the chapter on plate tectonics?"
+   },
+   {
+    "speaker": "W",
+    "text": "I've read the first page about five times."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a010-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She finished the chapter five times",
+     "The chapter is only five pages long",
+     "She really enjoyed the first page",
+     "She can't concentrate on the reading"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "Rereading one page means she is stuck; the number five is used as a distractor."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a011",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "classes",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Professor Abbott said our lab reports can be handwritten."
+   },
+   {
+    "speaker": "M",
+    "text": "Then why did she take points off mine for being messy?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a011-q1",
+    "prompt": "What does the man imply?",
+    "options": [
+     "Neatness still matters to the professor",
+     "He decided to type his lab report",
+     "He lost his lab report somewhere",
+     "He thinks reports must be typed"
+    ],
+    "answer": 0,
+    "skill": "implied meaning",
+    "explanation": "He suggests handwriting is allowed only if it is neat; 'take points off' is not losing the report."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a012",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "part-time jobs",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Is the new manager at the coffee shop easy to work for?"
+   },
+   {
+    "speaker": "W",
+    "text": "Let's just say I've started looking at the job ads again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a012-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "She hopes to become a manager soon",
+     "She found this job through an ad",
+     "She enjoys reading ads at work",
+     "She doesn't like her new manager"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "Looking for a new job implies she is unhappy; the ad options repeat words literally."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a013",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "astronomy",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Did you sign up for the observatory night for your astronomy class?"
+   },
+   {
+    "speaker": "M",
+    "text": "The list was full by the time I got out of my lab."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a013-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He signed the list after his lab",
+     "He would rather stay in the lab",
+     "The observatory closes at night",
+     "He was not able to sign up"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "A full list means he could not sign up; 'after his lab' twists his words."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a014",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "earth science",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Do you know if the bus for the field trip leaves at eight?"
+   },
+   {
+    "speaker": "W",
+    "text": "That's what the syllabus says, but Dr. Reyes changes things all the time."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a014-q1",
+    "prompt": "What does the woman imply?",
+    "options": [
+     "The syllabus hasn't been posted",
+     "Dr. Reyes will drive the bus",
+     "The bus leaves at eight every day",
+     "The departure time might change"
+    ],
+    "answer": 3,
+    "skill": "implied meaning",
+    "explanation": "Saying the professor changes plans implies eight o'clock is not certain."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a015",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "geology",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I keep mixing up the different types of rocks."
+   },
+   {
+    "speaker": "M",
+    "text": "Why not make flash cards with a picture on one side and the name on the other?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a015-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Making cards to study the rocks",
+     "Taking photos of real rocks",
+     "Switching to a different class",
+     "Sorting the rocks by their size"
+    ],
+    "answer": 0,
+    "skill": "suggestion",
+    "explanation": "'Why not...' introduces a suggestion to make flash cards; 'picture' is a sound-alike trap for photos."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a016",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "group projects",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Our group can't agree on a topic for the project."
+   },
+   {
+    "speaker": "W",
+    "text": "Maybe each of you should write down two ideas and then take a vote."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a016-q1",
+    "prompt": "What does the woman suggest?",
+    "options": [
+     "Voting on the members' ideas",
+     "Letting the professor choose",
+     "Doing separate projects",
+     "Writing a two-page proposal"
+    ],
+    "answer": 0,
+    "skill": "suggestion",
+    "explanation": "She suggests listing ideas and voting; 'two' is reused in a distractor."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a017",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "office hours",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I missed the review session for the astronomy exam."
+   },
+   {
+    "speaker": "M",
+    "text": "If I were you, I'd drop by Professor Kim's office hours tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a017-q1",
+    "prompt": "What does the man suggest?",
+    "options": [
+     "Dropping the astronomy course",
+     "Borrowing his review notes",
+     "Visiting the professor tomorrow",
+     "Asking for a later exam date"
+    ],
+    "answer": 2,
+    "skill": "suggestion",
+    "explanation": "'Drop by' means visit briefly; 'drop the course' is a sound-alike trap."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a018",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "exams",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "How did you do on the earth science quiz?"
+   },
+   {
+    "speaker": "M",
+    "text": "I've never done better on a quiz."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a018-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He has never taken a quiz",
+     "He did poorly on the quiz",
+     "He did about as well as usual",
+     "He did extremely well on it"
+    ],
+    "answer": 3,
+    "skill": "negative",
+    "explanation": "'Never done better' is a comparative negative meaning this was his best result."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a019",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "geology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Was the geology field trip worth going on?"
+   },
+   {
+    "speaker": "W",
+    "text": "It wasn't a waste of time, that's for sure."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a019-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "The trip took too long",
+     "She isn't sure about going",
+     "The trip was worthwhile",
+     "The trip was canceled"
+    ],
+    "answer": 2,
+    "skill": "negative",
+    "explanation": "'Wasn't a waste of time' is a negative that means it was valuable."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a020",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "part-time jobs",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Are you going to apply for the tutoring job?"
+   },
+   {
+    "speaker": "M",
+    "text": "It's not that I'm not interested; I just don't have time this semester."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a020-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He isn't interested in tutoring",
+     "He is interested but too busy",
+     "He already has a tutoring job",
+     "He will apply later this semester"
+    ],
+    "answer": 1,
+    "skill": "negative",
+    "explanation": "'Not that I'm not interested' is a double negative meaning he is interested."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a021",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "geology",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "That lecture on volcanoes was fascinating."
+   },
+   {
+    "speaker": "W",
+    "text": "You can say that again."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a021-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She agrees with the man",
+     "She wants him to repeat it",
+     "She missed the lecture",
+     "The lecture was too long"
+    ],
+    "answer": 0,
+    "skill": "agreement",
+    "explanation": "'You can say that again' expresses strong agreement, not a request to repeat."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a022",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "classes",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "I think the professor should post the lecture slides before class."
+   },
+   {
+    "speaker": "M",
+    "text": "I couldn't agree more."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a022-q1",
+    "prompt": "What does the man mean?",
+    "options": [
+     "He disagrees with her",
+     "He can't make up his mind",
+     "He agrees completely",
+     "He wants slides after class"
+    ],
+    "answer": 2,
+    "skill": "agreement",
+    "explanation": "'Couldn't agree more' means total agreement; the negative form is the trap."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a023",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "group projects",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Group projects are always more work than doing an assignment alone."
+   },
+   {
+    "speaker": "W",
+    "text": "I'm not so sure about that. It depends on the group."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a023-q1",
+    "prompt": "What does the woman mean?",
+    "options": [
+     "She agrees that groups are harder",
+     "She doesn't fully agree with him",
+     "She prefers working by herself",
+     "She isn't in a group this term"
+    ],
+    "answer": 1,
+    "skill": "agreement",
+    "explanation": "'I'm not so sure' signals mild disagreement."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a024",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 1,
+  "topic": "classes",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The printer in the computer lab is out of paper again."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll run over to the department office and grab a pack."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a024-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Use a different printer",
+     "Get paper from the office",
+     "Run home to print",
+     "Ask her to buy paper"
+    ],
+    "answer": 1,
+    "skill": "future action",
+    "explanation": "He says he will get a pack of paper from the office; 'run' means go quickly, not go home."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a025",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "group projects",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "Professor Hale wants our outlines by Thursday, and our group hasn't even met."
+   },
+   {
+    "speaker": "W",
+    "text": "I'll send everyone a message tonight to set up a meeting."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a025-q1",
+    "prompt": "What will the woman probably do?",
+    "options": [
+     "Write the outline by herself",
+     "Ask the professor for more time",
+     "Contact the other group members",
+     "Meet Professor Hale on Thursday"
+    ],
+    "answer": 2,
+    "skill": "future action",
+    "explanation": "She will message the group to arrange a meeting; Thursday is a detail trap."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a026",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "astronomy",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "The bookstore says the astronomy textbook won't arrive for two weeks."
+   },
+   {
+    "speaker": "M",
+    "text": "In that case, I'd better see if the library has a copy on reserve."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a026-q1",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Wait two weeks for the book",
+     "Look for the book at the library",
+     "Drop the astronomy course",
+     "Order the book from a website"
+    ],
+    "answer": 1,
+    "skill": "future action",
+    "explanation": "He plans to check the library reserve; waiting two weeks repeats a detail."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a027",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "exams",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Professor Moore canceled the final exam and replaced it with a research paper."
+   },
+   {
+    "speaker": "M",
+    "text": "So we don't have to take the final after all?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a027-q1",
+    "prompt": "What had the man assumed?",
+    "options": [
+     "The paper had been canceled",
+     "He would write a paper instead",
+     "There would be a final exam",
+     "The final would be easy"
+    ],
+    "answer": 2,
+    "skill": "assumption",
+    "explanation": "'After all' shows he expected the exam to take place."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a028",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "classes",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "Rachel found an error in the data Professor Ortiz showed in class today."
+   },
+   {
+    "speaker": "M",
+    "text": "Rachel did? She hardly ever speaks up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a028-q1",
+    "prompt": "What can be inferred about the man?",
+    "options": [
+     "He found the error himself",
+     "He thinks the data was correct",
+     "He often talks with Rachel",
+     "He didn't expect Rachel to speak up"
+    ],
+    "answer": 3,
+    "skill": "assumption",
+    "explanation": "His surprised question shows he assumed quiet Rachel would not point out an error."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a029",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 3,
+  "topic": "earth science",
+  "lines": [
+   {
+    "speaker": "W",
+    "text": "When is the earthquake research paper due?"
+   },
+   {
+    "speaker": "M",
+    "text": "It was supposed to be due next Monday, but the professor pushed it back a week."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a029-q1",
+    "prompt": "When is the paper due?",
+    "options": [
+     "A week from next Monday",
+     "Next Monday",
+     "This Friday",
+     "Last Monday"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "'Pushed it back a week' moves the deadline one week later than next Monday."
+   }
+  ]
+ },
+ {
+  "id": "ls2-a030",
+  "kind": "script",
+  "section": "listening",
+  "part": "A",
+  "level": 2,
+  "topic": "part-time jobs",
+  "lines": [
+   {
+    "speaker": "M",
+    "text": "How many hours are you working at the campus museum now?"
+   },
+   {
+    "speaker": "W",
+    "text": "I used to work twenty, but I cut back to twelve so I could take an extra lab."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-a030-q1",
+    "prompt": "How many hours does the woman work now?",
+    "options": [
+     "Twenty",
+     "Twelve",
+     "Eight",
+     "Thirty-two"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "She cut back from twenty to twelve; twenty is the old number."
+   }
+  ]
+ },
+ {
+  "id": "ls2-b001",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 1,
+  "topic": "group projects",
+  "title": "Changing a Project Format",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "speaker": "W",
+    "text": "Hey, Marcus. Did you see the email from Professor Dunn about our earth science group project?"
+   },
+   {
+    "speaker": "M",
+    "text": "No, I haven't checked my email since this morning. Is something wrong?"
+   },
+   {
+    "speaker": "W",
+    "text": "Not wrong exactly, but she changed the format. Instead of a written report, each group now has to give a fifteen-minute presentation."
+   },
+   {
+    "speaker": "M",
+    "text": "A presentation? Is it still due on the same day?"
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, the twenty-third. And she said we can still use the data we collected from the river samples."
+   },
+   {
+    "speaker": "M",
+    "text": "Good, because I spent two whole weekends collecting those. So how should we split up the work?"
+   },
+   {
+    "speaker": "W",
+    "text": "I was thinking you could explain how we collected the samples, since you did most of that. Priya can present the test results, and I'll handle the conclusions."
+   },
+   {
+    "speaker": "M",
+    "text": "That sounds fair. What about the slides, though? None of us is great at design."
+   },
+   {
+    "speaker": "W",
+    "text": "The writing center runs a free workshop on presentation slides every Wednesday afternoon. I'm planning to go this week."
+   },
+   {
+    "speaker": "M",
+    "text": "I work at the bookstore on Wednesdays, but I'll ask my manager if I can switch my shift to Thursday so I can come too."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-b001-q1",
+    "prompt": "What are the students mainly discussing?",
+    "options": [
+     "How to respond to a change in an assignment",
+     "Why their river samples were not accurate",
+     "Which topic to choose for a new project",
+     "How to find a part-time job on campus"
+    ],
+    "answer": 0,
+    "skill": "main idea",
+    "explanation": "They discuss reorganizing their work after the report became a presentation."
+   },
+   {
+    "id": "ls2-b001-q2",
+    "prompt": "What did the professor change about the project?",
+    "options": [
+     "It is now due one week earlier",
+     "It must be presented instead of written",
+     "Each student must work alone",
+     "The groups must collect new data"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "The report was replaced by a fifteen-minute presentation; the due date stayed the same."
+   },
+   {
+    "id": "ls2-b001-q3",
+    "prompt": "What will the man present?",
+    "options": [
+     "The results of the water tests",
+     "The conclusions of the project",
+     "Tips for designing the slides",
+     "How the river samples were collected"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "The woman suggests he explain the collection since he did most of it."
+   },
+   {
+    "id": "ls2-b001-q4",
+    "prompt": "What will the man probably do?",
+    "options": [
+     "Quit his job at the bookstore",
+     "Skip the slide workshop",
+     "Ask to change his work schedule",
+     "Teach the others how to design slides"
+    ],
+    "answer": 2,
+    "skill": "future action",
+    "explanation": "He says he will ask his manager to switch his shift to Thursday."
+   }
+  ]
+ },
+ {
+  "id": "ls2-b002",
+  "kind": "script",
+  "section": "listening",
+  "part": "B",
+  "level": 3,
+  "topic": "astronomy",
+  "title": "Clouds and an Observation Log",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "speaker": "M",
+    "text": "Professor Walsh, do you have a minute? I wanted to ask about the observation log for the astronomy lab."
+   },
+   {
+    "speaker": "W",
+    "text": "Of course, come in. What's the problem?"
+   },
+   {
+    "speaker": "M",
+    "text": "We're supposed to record the positions of Jupiter's moons over two weeks, but it's been cloudy five nights in a row. I'm worried I won't have enough data."
+   },
+   {
+    "speaker": "W",
+    "text": "You're not the only one. Several students have mentioned it. How many nights have you recorded so far?"
+   },
+   {
+    "speaker": "M",
+    "text": "Only three, and the log is due on the fifteenth."
+   },
+   {
+    "speaker": "W",
+    "text": "Well, I can't control the weather, but you do have options. The university has access to a remote telescope in Arizona that students can request time on. The skies there are almost always clear."
+   },
+   {
+    "speaker": "M",
+    "text": "I had no idea. Is it hard to get access?"
+   },
+   {
+    "speaker": "W",
+    "text": "You fill out a short form online, and the lab assistant schedules you, usually within a day or two. Just be sure to note in your log which nights you used the remote images."
+   },
+   {
+    "speaker": "M",
+    "text": "That's a relief. Should I still observe from here when the sky is clear?"
+   },
+   {
+    "speaker": "W",
+    "text": "Absolutely. Comparing your own observations with the remote images could actually make your report stronger."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-b002-q1",
+    "prompt": "Why does the student go to see the professor?",
+    "options": [
+     "He wants to change his lab partner",
+     "He lost his observation log",
+     "Bad weather has kept him from collecting data",
+     "He needs help using a telescope"
+    ],
+    "answer": 2,
+    "skill": "main idea",
+    "explanation": "He explains that clouds have prevented him from recording enough nights."
+   },
+   {
+    "id": "ls2-b002-q2",
+    "prompt": "How many nights has the student recorded so far?",
+    "options": [
+     "Five",
+     "Two",
+     "Fifteen",
+     "Three"
+    ],
+    "answer": 3,
+    "skill": "detail",
+    "explanation": "He says only three; five is the number of cloudy nights and fifteen is the due date."
+   },
+   {
+    "id": "ls2-b002-q3",
+    "prompt": "What does the professor say about the remote telescope?",
+    "options": [
+     "It is reserved for graduate students",
+     "It is in a place with mostly clear skies",
+     "It requires a long training course",
+     "It can only be used on weekends"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "She says the skies in Arizona are almost always clear."
+   },
+   {
+    "id": "ls2-b002-q4",
+    "prompt": "What does the professor imply about using both sets of observations?",
+    "options": [
+     "It could improve the quality of his report",
+     "It would take too much time to finish",
+     "It is against the rules of the lab",
+     "It would make his data less reliable"
+    ],
+    "answer": 0,
+    "skill": "inference",
+    "explanation": "She says comparing them could make his report stronger."
+   }
+  ]
+ },
+ {
+  "id": "ls2-c001",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 2,
+  "topic": "geology",
+  "title": "How Limestone Caves Form",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in a geology class."
+   },
+   {
+    "speaker": "P",
+    "text": "Today I want to talk about how most caves form, because it's a good example of slow chemical change shaping the landscape. The majority of large caves in the world are found in limestone, and there's a reason for that."
+   },
+   {
+    "speaker": "P",
+    "text": "Limestone is made mostly of calcium carbonate, a mineral that dissolves in weak acids. So where does the acid come from? As rain falls through the air and then soaks through the soil, it picks up carbon dioxide. That carbon dioxide combines with the water to form carbonic acid. It's very weak, but over thousands of years it's strong enough to do serious work."
+   },
+   {
+    "speaker": "P",
+    "text": "The acidic water seeps down through cracks in the limestone. As it moves, it dissolves the rock along those cracks and slowly widens them. Narrow cracks become channels, channels become passages, and eventually some passages grow into large chambers."
+   },
+   {
+    "speaker": "P",
+    "text": "Most of this dissolving happens at or just below the water table, the level below which the ground is completely saturated. So when we find caves at several different levels in the same hillside, it tells us the water table has dropped over time, perhaps because a nearby river cut its valley deeper."
+   },
+   {
+    "speaker": "P",
+    "text": "Once a cave is above the water table and filled with air, a different process takes over. Water dripping from the ceiling releases carbon dioxide into the cave air, and the calcium carbonate comes back out of the water as solid mineral. That's how stalactites and stalagmites grow."
+   },
+   {
+    "speaker": "P",
+    "text": "Next time, I'll show you photographs from a large cave system, and you'll be able to identify each of these stages."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-c001-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "Why rivers cut deep valleys",
+     "How caves form in limestone",
+     "How to explore caves safely",
+     "Where carbon dioxide is stored"
+    ],
+    "answer": 1,
+    "skill": "main idea",
+    "explanation": "The professor traces cave formation from acidic water to dripstone formations."
+   },
+   {
+    "id": "ls2-c001-q2",
+    "prompt": "According to the professor, how does carbonic acid form?",
+    "options": [
+     "Limestone releases acid into rivers",
+     "Rainwater absorbs carbon dioxide",
+     "Cave air reacts with minerals",
+     "Volcanic gases mix with groundwater"
+    ],
+    "answer": 1,
+    "skill": "detail",
+    "explanation": "Rain picks up carbon dioxide from the air and soil, forming carbonic acid."
+   },
+   {
+    "id": "ls2-c001-q3",
+    "prompt": "What does it indicate when caves are found at several levels in a hillside?",
+    "options": [
+     "The water table has dropped over time",
+     "The limestone has several different layers",
+     "Several rivers once flowed inside the hill",
+     "The caves were formed by earthquakes"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "Caves form near the water table, so caves at different levels show it moved down."
+   },
+   {
+    "id": "ls2-c001-q4",
+    "prompt": "What will the professor probably do in the next class?",
+    "options": [
+     "Take the students on a cave trip",
+     "Show pictures of a cave system",
+     "Give a quiz on cave formation",
+     "Discuss volcanic caves"
+    ],
+    "answer": 1,
+    "skill": "inference",
+    "explanation": "He says next time he will show photographs of a large cave system."
+   }
+  ]
+ },
+ {
+  "id": "ls2-c002",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 3,
+  "topic": "astronomy",
+  "title": "Why Meteor Showers Return",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in an astronomy class."
+   },
+   {
+    "speaker": "W",
+    "text": "Many of you have probably watched a meteor shower, when dozens of shooting stars appear in a single night. Today I'd like to explain why these showers happen on roughly the same dates every year."
+   },
+   {
+    "speaker": "W",
+    "text": "First, a meteor isn't a star at all. It's a small piece of rock or dust, often no bigger than a grain of sand, that enters Earth's atmosphere at extremely high speed. The air in front of it heats it until it glows, and it burns up high above the ground."
+   },
+   {
+    "speaker": "W",
+    "text": "So where do all these particles come from? Most meteor showers are connected to comets. A comet is a chunk of ice and dust, and each time it passes close to the Sun, some of the ice turns to gas and releases dust. Over many orbits, that dust spreads out along the comet's path, forming a kind of trail."
+   },
+   {
+    "speaker": "W",
+    "text": "Earth travels around the Sun on its own orbit, and if that orbit crosses a comet's trail, we pass through the dust at the same point every year. That's why the Perseid shower, for instance, peaks in the middle of August year after year."
+   },
+   {
+    "speaker": "W",
+    "text": "Showers are named for the constellation they seem to come from. The meteors appear to spread out from a single point in the sky, called the radiant. But that's really a matter of perspective, much like the way parallel railroad tracks seem to meet in the distance."
+   },
+   {
+    "speaker": "W",
+    "text": "Some years a shower is much stronger than usual. That generally happens when Earth passes through a part of the trail where the comet left dust fairly recently, so the particles are still packed closely together."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-c002-q1",
+    "prompt": "What is the main topic of the lecture?",
+    "options": [
+     "How comets are formed in space",
+     "How constellations got their names",
+     "Why some stars appear to fall",
+     "Why meteor showers occur at predictable times"
+    ],
+    "answer": 3,
+    "skill": "main idea",
+    "explanation": "The lecture explains the yearly timing of showers through comet dust trails."
+   },
+   {
+    "id": "ls2-c002-q2",
+    "prompt": "According to the professor, what is a meteor?",
+    "options": [
+     "A small particle burning up in the atmosphere",
+     "A small star that falls toward Earth",
+     "A piece of ice breaking off a comet",
+     "A large rock that reaches the ground"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "She says a meteor is a tiny piece of rock or dust that glows and burns up."
+   },
+   {
+    "id": "ls2-c002-q3",
+    "prompt": "Why does the professor mention railroad tracks?",
+    "options": [
+     "To explain why meteors seem to come from one point",
+     "To compare the speed of meteors and trains",
+     "To describe the shape of a comet's orbit",
+     "To show how dust spreads along a trail"
+    ],
+    "answer": 0,
+    "skill": "organization",
+    "explanation": "The tracks illustrate the perspective effect behind the radiant."
+   },
+   {
+    "id": "ls2-c002-q4",
+    "prompt": "According to the professor, why are some showers unusually strong?",
+    "options": [
+     "The comet passes very close to Earth",
+     "The constellation is especially bright",
+     "Earth passes through recently released dust",
+     "Earth's orbit changes that year"
+    ],
+    "answer": 2,
+    "skill": "detail",
+    "explanation": "Recent dust is still packed closely, producing more meteors."
+   }
+  ]
+ },
+ {
+  "id": "ls2-c003",
+  "kind": "script",
+  "section": "listening",
+  "part": "C",
+  "level": 3,
+  "topic": "earth science",
+  "title": "Locating an Earthquake",
+  "lines": [
+   {
+    "speaker": "N",
+    "text": "Listen to part of a lecture in an earth science class."
+   },
+   {
+    "speaker": "P",
+    "text": "Last week we talked about what causes earthquakes. Today I want to focus on a practical question: when an earthquake happens, how do scientists figure out where it started?"
+   },
+   {
+    "speaker": "P",
+    "text": "The answer depends on the fact that an earthquake sends out different kinds of waves. The two most important for us are P waves and S waves. P waves, or primary waves, are the fastest, and they push and pull the rock in the direction the wave is moving. S waves, or secondary waves, shake the rock from side to side, and they travel at a little more than half the speed of P waves."
+   },
+   {
+    "speaker": "P",
+    "text": "Because of that difference in speed, P waves always reach a recording station first, and the S waves arrive some time later. And here's the key point: the farther the station is from the earthquake, the bigger the gap between the two arrivals. It's a bit like seeing lightning and counting the seconds until you hear the thunder."
+   },
+   {
+    "speaker": "P",
+    "text": "So by measuring that gap, a single station can tell how far away the earthquake was. What it can't tell is the direction. The earthquake could be anywhere on a circle around that station."
+   },
+   {
+    "speaker": "P",
+    "text": "That's why we need at least three stations. Each one draws its own circle on the map, and the point where all three circles cross is the location of the earthquake. This method is called triangulation."
+   },
+   {
+    "speaker": "P",
+    "text": "Modern networks use hundreds of stations, and computers do the math in seconds, but the basic idea hasn't changed."
+   }
+  ],
+  "questions": [
+   {
+    "id": "ls2-c003-q1",
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+     "What causes earthquakes to happen",
+     "How to build earthquake-proof buildings",
+     "Why some earthquakes are stronger than others",
+     "How scientists locate where an earthquake began"
+    ],
+    "answer": 3,
+    "skill": "main idea",
+    "explanation": "The professor explains how wave arrival times reveal an earthquake's location."
+   },
+   {
+    "id": "ls2-c003-q2",
+    "prompt": "How are S waves different from P waves?",
+    "options": [
+     "They are slower and move rock side to side",
+     "They are faster and move rock up and down",
+     "They arrive at stations before P waves",
+     "They travel only along the surface"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "S waves travel at a little more than half the speed of P waves and shake sideways."
+   },
+   {
+    "id": "ls2-c003-q3",
+    "prompt": "Why does the professor mention lightning and thunder?",
+    "options": [
+     "To explain what causes earthquakes",
+     "To show how a time delay can indicate distance",
+     "To compare sound waves with S waves",
+     "To describe weather during earthquakes"
+    ],
+    "answer": 1,
+    "skill": "organization",
+    "explanation": "The delay between seeing and hearing illustrates the P-S gap."
+   },
+   {
+    "id": "ls2-c003-q4",
+    "prompt": "Why are at least three stations needed?",
+    "options": [
+     "One station shows distance but not direction",
+     "One station cannot detect S waves",
+     "Three stations make the waves travel faster",
+     "Computers need three numbers to start"
+    ],
+    "answer": 0,
+    "skill": "detail",
+    "explanation": "A single station only places the earthquake on a circle; three circles intersect at one point."
+   }
+  ]
+ }
+]

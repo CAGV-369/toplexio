@@ -1,0 +1,892 @@
+[
+ {
+  "id": "st-c001",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "___ the first transcontinental railroad was completed in 1869, crossing the United States took months.",
+  "options": [
+   "That before",
+   "Before that",
+   "Before",
+   "It was before"
+  ],
+  "answer": 2,
+  "skill": "adverb clause connector",
+  "explanation": "An adverb clause needs a subordinating conjunction ('Before') followed by subject + verb."
+ },
+ {
+  "id": "st-c002",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "The giant sequoia, ___ in the Sierra Nevada, is among the largest living organisms.",
+  "options": [
+   "is found mainly",
+   "it is found",
+   "found mainly",
+   "which found"
+  ],
+  "answer": 2,
+  "skill": "reduced relative clause",
+  "explanation": "'found mainly in...' is a reduced form of 'which is found mainly in...'. The sentence already has its main verb ('is')."
+ },
+ {
+  "id": "st-c003",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Not until the invention of the telescope ___ the moons of Jupiter.",
+  "options": [
+   "astronomers seeing",
+   "did see astronomers",
+   "astronomers could see",
+   "could astronomers see"
+  ],
+  "answer": 3,
+  "skill": "inversion",
+  "explanation": "A sentence that starts with 'Not until...' requires question word order: auxiliary + subject + verb."
+ },
+ {
+  "id": "st-c004",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "___ is the process by which plants convert sunlight into chemical energy.",
+  "options": [
+   "Photosynthesis",
+   "It photosynthesis",
+   "That photosynthesis",
+   "Photosynthesis, which"
+  ],
+  "answer": 0,
+  "skill": "missing subject",
+  "explanation": "The sentence needs a simple noun subject for 'is'."
+ },
+ {
+  "id": "st-c005",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "The more carefully a scientist designs an experiment, ___ the results are likely to be.",
+  "options": [
+   "the more reliable",
+   "reliable",
+   "most reliable",
+   "more reliable"
+  ],
+  "answer": 0,
+  "skill": "double comparative",
+  "explanation": "The pattern is 'the more X, the more Y'; both halves need 'the' + comparative."
+ },
+ {
+  "id": "st-c006",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Coral reefs provide shelter for thousands of species, ___ them some of the most diverse ecosystems on Earth.",
+  "options": [
+   "make",
+   "which make",
+   "making",
+   "to have made"
+  ],
+  "answer": 2,
+  "skill": "participial phrase",
+  "explanation": "After a complete clause and a comma, a present participle ('making') adds a result of the whole idea."
+ },
+ {
+  "id": "st-c007",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Benjamin Franklin was not only a printer ___ a diplomat and a scientist.",
+  "options": [
+   "and also",
+   "but also",
+   "as well",
+   "or else"
+  ],
+  "answer": 1,
+  "skill": "paired conjunction",
+  "explanation": "'not only' is always paired with 'but also'."
+ },
+ {
+  "id": "st-c008",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Glaciers move so slowly ___ their motion is rarely visible to the eye.",
+  "options": [
+   "that",
+   "than",
+   "as",
+   "which"
+  ],
+  "answer": 0,
+  "skill": "so...that",
+  "explanation": "'so + adverb/adjective' is completed by 'that' + clause."
+ },
+ {
+  "id": "st-c009",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "In 1848, gold ___ at Sutter's Mill in California.",
+  "options": [
+   "discovering",
+   "was discovered",
+   "has discovered",
+   "discovered"
+  ],
+  "answer": 1,
+  "skill": "passive voice",
+  "explanation": "Gold did not discover anything; it was discovered. The past passive is 'was discovered'."
+ },
+ {
+  "id": "st-c010",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Scientists still debate ___ the dinosaurs disappeared so suddenly.",
+  "options": [
+   "for",
+   "the reason",
+   "because",
+   "why"
+  ],
+  "answer": 3,
+  "skill": "noun clause",
+  "explanation": "'debate' needs an object; 'why + subject + verb' forms a noun clause."
+ },
+ {
+  "id": "st-c011",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Mercury is the planet ___ to the Sun.",
+  "options": [
+   "the closest of",
+   "closest",
+   "most close",
+   "closer"
+  ],
+  "answer": 1,
+  "skill": "superlative",
+  "explanation": "Among all planets, use the superlative 'closest'. 'the' is already before 'planet'."
+ },
+ {
+  "id": "st-c012",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Although ___ for her novels, Willa Cather also wrote poetry.",
+  "options": [
+   "best known",
+   "she best known",
+   "best knowing",
+   "was best known"
+  ],
+  "answer": 0,
+  "skill": "reduced adverb clause",
+  "explanation": "'Although best known' is a reduced form of 'Although she is best known'."
+ },
+ {
+  "id": "st-c013",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "The Rocky Mountains extend ___ northern Canada to New Mexico.",
+  "options": [
+   "out",
+   "between",
+   "from",
+   "since"
+  ],
+  "answer": 2,
+  "skill": "preposition",
+  "explanation": "The pair is 'from X to Y'. 'between' would need 'and'."
+ },
+ {
+  "id": "st-c014",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "It was the printing press ___ made books affordable for ordinary people.",
+  "options": [
+   "it",
+   "and",
+   "what",
+   "that"
+  ],
+  "answer": 3,
+  "skill": "cleft sentence",
+  "explanation": "The cleft pattern is 'It was X that...'."
+ },
+ {
+  "id": "st-c015",
+  "kind": "item",
+  "section": "structure",
+  "type": "completion",
+  "stem": "Had the levees been stronger, the city ___ less damage.",
+  "options": [
+   "will have suffered",
+   "had suffered",
+   "would have suffered",
+   "would suffer"
+  ],
+  "answer": 2,
+  "skill": "conditional",
+  "explanation": "'Had the levees been' = 'If the levees had been' (past unreal), so the result is 'would have + past participle'."
+ },
+ {
+  "id": "st-e001",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The ",
+   "chemical",
+   " element helium ",
+   "were",
+   " first detected ",
+   "in",
+   " the spectrum of the Sun ",
+   "before",
+   " it was found on Earth."
+  ],
+  "options": [
+   "chemical",
+   "were",
+   "in",
+   "before"
+  ],
+  "answer": 1,
+  "skill": "subject-verb agreement",
+  "explanation": "The subject 'helium' is singular: 'was first detected'."
+ },
+ {
+  "id": "st-e002",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Many ",
+   "species",
+   " of birds migrate ",
+   "thousand",
+   " of kilometers ",
+   "each",
+   " year to ",
+   "reach",
+   " warmer climates."
+  ],
+  "options": [
+   "species",
+   "thousand",
+   "each",
+   "reach"
+  ],
+  "answer": 1,
+  "skill": "noun form",
+  "explanation": "'thousands of kilometers' needs the plural."
+ },
+ {
+  "id": "st-e003",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The Great Lakes ",
+   "contain",
+   " about twenty percent of the world's fresh surface water, and ",
+   "its",
+   " shores are home to ",
+   "more than",
+   " thirty million ",
+   "people",
+   "."
+  ],
+  "options": [
+   "contain",
+   "its",
+   "more than",
+   "people"
+  ],
+  "answer": 1,
+  "skill": "pronoun agreement",
+  "explanation": "The possessive refers to 'the Great Lakes' (plural): 'their shores'."
+ },
+ {
+  "id": "st-e004",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Thomas Edison is ",
+   "remembered",
+   " for inventing the phonograph, improving the light bulb, and ",
+   "he developed",
+   " a ",
+   "practical",
+   " system of electric ",
+   "power",
+   "."
+  ],
+  "options": [
+   "remembered",
+   "he developed",
+   "practical",
+   "power"
+  ],
+  "answer": 1,
+  "skill": "parallel structure",
+  "explanation": "The list uses -ing forms: inventing, improving, developing."
+ },
+ {
+  "id": "st-e005",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "",
+   "Despite of",
+   " its small size, the hummingbird ",
+   "can",
+   " fly ",
+   "remarkably",
+   " long distances ",
+   "during",
+   " migration."
+  ],
+  "options": [
+   "Despite of",
+   "can",
+   "remarkably",
+   "during"
+  ],
+  "answer": 0,
+  "skill": "preposition",
+  "explanation": "Use 'Despite' or 'In spite of', never 'Despite of'."
+ },
+ {
+  "id": "st-e006",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Jazz, ",
+   "which",
+   " developed in New Orleans ",
+   "in",
+   " the early twentieth century, ",
+   "combine",
+   " African and European musical ",
+   "traditions",
+   "."
+  ],
+  "options": [
+   "which",
+   "in",
+   "combine",
+   "traditions"
+  ],
+  "answer": 2,
+  "skill": "subject-verb agreement",
+  "explanation": "The subject is 'Jazz' (singular): 'combines'. The relative clause between commas does not change it."
+ },
+ {
+  "id": "st-e007",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The Amazon rainforest ",
+   "produces",
+   " a large ",
+   "portion",
+   " of the oxygen ",
+   "that",
+   " many species ",
+   "depends on",
+   "."
+  ],
+  "options": [
+   "produces",
+   "portion",
+   "that",
+   "depends on"
+  ],
+  "answer": 3,
+  "skill": "subject-verb agreement",
+  "explanation": "'many species' is plural: 'depend on'."
+ },
+ {
+  "id": "st-e008",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "",
+   "Economy",
+   " growth in the nineteenth century was ",
+   "largely",
+   " driven by ",
+   "the",
+   " expansion of the ",
+   "railroads",
+   "."
+  ],
+  "options": [
+   "Economy",
+   "largely",
+   "the",
+   "railroads"
+  ],
+  "answer": 0,
+  "skill": "word form",
+  "explanation": "Before a noun we need the adjective: 'Economic growth'."
+ },
+ {
+  "id": "st-e009",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Marie Curie was ",
+   "the first",
+   " person to ",
+   "win",
+   " Nobel Prizes in two ",
+   "difference",
+   " scientific ",
+   "fields",
+   "."
+  ],
+  "options": [
+   "the first",
+   "win",
+   "difference",
+   "fields"
+  ],
+  "answer": 2,
+  "skill": "word form",
+  "explanation": "An adjective is needed before 'scientific fields': 'different'."
+ },
+ {
+  "id": "st-e010",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Bats use echolocation ",
+   "to",
+   " find insects ",
+   "in",
+   " complete darkness, ",
+   "an",
+   " ability that ",
+   "scientists have studied it",
+   " for decades."
+  ],
+  "options": [
+   "to",
+   "in",
+   "an",
+   "scientists have studied it"
+  ],
+  "answer": 3,
+  "skill": "redundant pronoun",
+  "explanation": "'that' already is the object of 'studied'; 'it' repeats it."
+ },
+ {
+  "id": "st-e011",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The ",
+   "amount",
+   " of people living in cities has ",
+   "increased",
+   " dramatically ",
+   "since",
+   " the ",
+   "Industrial",
+   " Revolution."
+  ],
+  "options": [
+   "amount",
+   "increased",
+   "since",
+   "Industrial"
+  ],
+  "answer": 0,
+  "skill": "countable vs uncountable",
+  "explanation": "'people' is countable: 'the number of people'."
+ },
+ {
+  "id": "st-e012",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Elephants are ",
+   "able",
+   " to communicate ",
+   "each other",
+   " using low-frequency sounds ",
+   "that",
+   " humans ",
+   "cannot",
+   " hear."
+  ],
+  "options": [
+   "able",
+   "each other",
+   "that",
+   "cannot"
+  ],
+  "answer": 1,
+  "skill": "preposition",
+  "explanation": "'communicate with each other'."
+ },
+ {
+  "id": "st-e013",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The novel was ",
+   "such",
+   " popular that it ",
+   "was",
+   " translated into ",
+   "more than",
+   " forty languages ",
+   "within",
+   " a decade."
+  ],
+  "options": [
+   "such",
+   "was",
+   "more than",
+   "within"
+  ],
+  "answer": 0,
+  "skill": "so vs such",
+  "explanation": "Before an adjective alone use 'so': 'so popular that'. 'such' goes before a noun phrase ('such a popular book')."
+ },
+ {
+  "id": "st-e014",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Before the invention of refrigeration, people ",
+   "preserved",
+   " food by ",
+   "drying",
+   ", salting, ",
+   "or to smoke",
+   " ",
+   "it",
+   "."
+  ],
+  "options": [
+   "preserved",
+   "drying",
+   "or to smoke",
+   "it"
+  ],
+  "answer": 2,
+  "skill": "parallel structure",
+  "explanation": "The list after 'by' uses -ing forms: drying, salting, or smoking it."
+ },
+ {
+  "id": "st-e015",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Each of the planets in our solar system ",
+   "follows",
+   " an elliptical ",
+   "orbit",
+   " around ",
+   "the",
+   " Sun at ",
+   "their",
+   " own speed."
+  ],
+  "options": [
+   "follows",
+   "orbit",
+   "the",
+   "their"
+  ],
+  "answer": 3,
+  "skill": "pronoun agreement",
+  "explanation": "'Each' is singular: 'its own speed'."
+ },
+ {
+  "id": "st-e016",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The Wright brothers' first flight ",
+   "lasted",
+   " only twelve seconds, ",
+   "yet",
+   " it ",
+   "changing",
+   " transportation ",
+   "forever",
+   "."
+  ],
+  "options": [
+   "lasted",
+   "yet",
+   "changing",
+   "forever"
+  ],
+  "answer": 2,
+  "skill": "verb form",
+  "explanation": "The clause after 'yet' needs a finite verb: 'it changed'."
+ },
+ {
+  "id": "st-e017",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Ice is ",
+   "less",
+   " dense ",
+   "as",
+   " liquid water, which is why ",
+   "it",
+   " floats ",
+   "on",
+   " lakes in winter."
+  ],
+  "options": [
+   "less",
+   "as",
+   "it",
+   "on"
+  ],
+  "answer": 1,
+  "skill": "comparison",
+  "explanation": "A comparative ('less dense') is followed by 'than'."
+ },
+ {
+  "id": "st-e018",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The museum's collection includes ",
+   "many",
+   " fossils, ",
+   "several",
+   " rare minerals, ",
+   "and",
+   " ",
+   "a lot artifacts",
+   " from ancient Greece."
+  ],
+  "options": [
+   "many",
+   "several",
+   "and",
+   "a lot artifacts"
+  ],
+  "answer": 3,
+  "skill": "quantifier",
+  "explanation": "'a lot of artifacts' needs 'of'."
+ },
+ {
+  "id": "st-e019",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The ",
+   "discover",
+   " of penicillin in 1928 ",
+   "transformed",
+   " the ",
+   "treatment",
+   " of bacterial ",
+   "infections",
+   "."
+  ],
+  "options": [
+   "discover",
+   "transformed",
+   "treatment",
+   "infections"
+  ],
+  "answer": 0,
+  "skill": "word form",
+  "explanation": "After 'The' and before 'of' a noun is needed: 'discovery'."
+ },
+ {
+  "id": "st-e020",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Abraham Lincoln, ",
+   "who",
+   " ",
+   "were",
+   " born in a log cabin in Kentucky, ",
+   "became",
+   " the sixteenth president of ",
+   "the",
+   " United States."
+  ],
+  "options": [
+   "who",
+   "were",
+   "became",
+   "the"
+  ],
+  "answer": 1,
+  "skill": "subject-verb agreement",
+  "explanation": "'who' refers to Lincoln (singular): 'was born'."
+ },
+ {
+  "id": "st-e021",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Tornadoes ",
+   "are",
+   " most common in the central United States, ",
+   "where",
+   " warm moist air ",
+   "meet",
+   " cold dry air ",
+   "from",
+   " Canada."
+  ],
+  "options": [
+   "are",
+   "where",
+   "meet",
+   "from"
+  ],
+  "answer": 2,
+  "skill": "subject-verb agreement",
+  "explanation": "'warm moist air' is uncountable and singular: 'meets'."
+ },
+ {
+  "id": "st-e022",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The human brain ",
+   "contains",
+   " ",
+   "billions",
+   " of nerve cells that ",
+   "communicate",
+   " through ",
+   "electrical and chemistry",
+   " signals."
+  ],
+  "options": [
+   "contains",
+   "billions",
+   "communicate",
+   "electrical and chemistry"
+  ],
+  "answer": 3,
+  "skill": "parallel structure",
+  "explanation": "Two adjectives joined by 'and': 'electrical and chemical signals'."
+ },
+ {
+  "id": "st-e023",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The Pacific Ocean is ",
+   "more large",
+   " than ",
+   "all",
+   " of Earth's land ",
+   "areas",
+   " ",
+   "combined",
+   "."
+  ],
+  "options": [
+   "more large",
+   "all",
+   "areas",
+   "combined"
+  ],
+  "answer": 0,
+  "skill": "comparative form",
+  "explanation": "One-syllable adjectives take -er: 'larger'."
+ },
+ {
+  "id": "st-e024",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "Students ",
+   "who",
+   " ",
+   "sleeps",
+   " well before an exam ",
+   "generally",
+   " perform ",
+   "better",
+   " than those who do not."
+  ],
+  "options": [
+   "who",
+   "sleeps",
+   "generally",
+   "better"
+  ],
+  "answer": 1,
+  "skill": "subject-verb agreement",
+  "explanation": "'who' refers to 'Students' (plural): 'who sleep'."
+ },
+ {
+  "id": "st-e025",
+  "kind": "item",
+  "section": "structure",
+  "type": "error",
+  "parts": [
+   "The first public library in America ",
+   "was",
+   " founded ",
+   "by",
+   " Benjamin Franklin and ",
+   "a group of",
+   " friends ",
+   "on",
+   " 1731."
+  ],
+  "options": [
+   "was",
+   "by",
+   "a group of",
+   "on"
+  ],
+  "answer": 3,
+  "skill": "preposition",
+  "explanation": "Years take 'in': 'in 1731'. 'on' is for days and dates."
+ }
+]
