@@ -975,7 +975,7 @@ def cmd_pace(st, a):
 # The profile lives only in the student's folder (perfil.json). Age is never written to historial.jsonl.
 SCHOOL_LEVELS = ["primary", "middle_school", "high_school", "university", "graduate", "working", "other"]
 STYLES = ["examples", "rules", "visual", "practice_first", "conversation", "step_by_step"]
-PROFILE_DEFAULT = {"age": None, "school_level": None, "exam_purpose": None, "learning_styles": [], "english_comfort": None,
+PROFILE_DEFAULT = {"name": None, "age": None, "school_level": None, "exam_purpose": None, "learning_styles": [], "english_comfort": None,
                    "interests": [], "guardian_ok_publish": None}
 ADAPT_DEFAULT = {"levels": {}, "topics": {}, "simpler_until": None, "block_delta": 0, "reviews": [], "mini_lessons": [], "recent": []}
 SIGNALS = {"not_understood", "too_hard", "frustrated", "understood", "too_easy", "simpler", "harder", "normal"}
@@ -1016,6 +1016,8 @@ def coerce_profile(k, v):
         return [str(x).strip()[:40] for x in (v if isinstance(v, list) else str(v).split(",")) if str(x).strip()][:10]
     if k == "guardian_ok_publish":
         return _bool(v)
+    if k == "name":
+        return str(v).strip()[:40]
     return str(v).strip()[:200]
 
 
@@ -1763,6 +1765,7 @@ def cmd_dashboard(st, a):
         "plan": load_plan(st),
         "stats": stats(st, cfg),
         "today": today().isoformat(),
+        "student_name": load_profile(st).get("name"),
         "t": i18n(st, cfg.get("ui_language", "en")),
     }
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")

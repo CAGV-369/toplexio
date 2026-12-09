@@ -5,54 +5,114 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toplexio · Listening</title>
 <style>
-:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e4df;--acc:#2f6fdb;--bad:#c0392b}
-@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201f;--ink:#ecece8;--mute:#a3a39c;--line:#34342f;--acc:#6b9cf0;--bad:#e2685b}}
-body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
-main{max-width:760px;margin:0 auto;padding:24px 16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
-button{font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
-button:disabled{opacity:.4;cursor:default}
-.muted{color:var(--mute);font-size:13px}ol{padding-left:22px}li{margin:8px 0}
-.opt{display:block;margin-left:4px}
-.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px}.bar>i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
-.err{color:var(--bad)}
+:root{--bg:#f4f2fb;--card:#fff;--ink:#1b1736;--mute:#6e6a86;--line:#e9e6f5;--soft:#f6f4fd;--bad:#ef4444;
+ --hero:linear-gradient(125deg,#0e7490 0%,#0ea5b7 35%,#7c3aed 75%,#db2777 100%);--shadow:0 1px 2px rgba(27,23,54,.04),0 8px 24px -8px rgba(76,52,170,.18)}
+@media (prefers-color-scheme:dark){:root{--bg:#110f1f;--card:#1b1830;--ink:#efedfa;--mute:#a7a2c2;--line:#2c2846;--soft:#221e3a;--shadow:0 8px 24px -8px rgba(0,0,0,.6)}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+main{max-width:780px;margin:0 auto;padding:20px 16px 120px}
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:26px;color:#fff;background:var(--hero);box-shadow:0 20px 50px -20px rgba(14,165,183,.6)}
+.hero:before{content:"";position:absolute;width:380px;height:380px;right:-120px;top:-170px;border-radius:50%;background:radial-gradient(circle,#a5f3fc,transparent 65%);opacity:.4;animation:float 12s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-30px,20px) scale(1.1)}}
+.hero h1{position:relative;margin:0 0 6px;font-size:26px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.hero p{position:relative;margin:0;opacity:.92}
+.card{background:var(--card);border-radius:22px;padding:20px;margin:16px 0;box-shadow:var(--shadow);animation:in .45s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.top{display:flex;align-items:center;gap:16px}
+.n{font-size:13px;font-weight:700;color:var(--mute)}.n b{color:var(--ink);font-size:17px}
+.play{width:64px;height:64px;flex:none;border:0;border-radius:50%;cursor:pointer;color:#fff;background:linear-gradient(135deg,#0ea5b7,#7c3aed);box-shadow:0 10px 22px -8px rgba(124,58,237,.7);display:grid;place-items:center;transition:transform .15s}
+.play:hover:not(:disabled){transform:scale(1.07)}.play:active:not(:disabled){transform:scale(.96)}
+.play:disabled{opacity:.35;cursor:default;box-shadow:none}.play.playing:disabled{opacity:1}
+.play svg{width:26px;height:26px}
+.eq{display:none;gap:3px;align-items:flex-end;height:22px}.eq i{width:4px;border-radius:2px;background:#fff;animation:eq .9s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}.eq i:nth-child(4){animation-delay:.45s}
+@keyframes eq{0%,100%{height:5px}50%{height:22px}}
+.playing .eq{display:flex}.playing .tri{display:none}
+.grow{flex:1;min-width:0}
+.prog{height:8px;border-radius:8px;background:var(--soft);overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#0ea5b7,#7c3aed,#db2777);transition:width .2s linear}
+.left{display:flex;gap:5px;align-items:center;margin-top:8px;font-size:12px;color:var(--mute)}
+.left .d{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#0ea5b7,#7c3aed)}.left .d.used{background:var(--line)}
+.q{margin-top:18px}.q .qid{font-size:12px;color:var(--mute);margin-bottom:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--soft);border:2px solid transparent;border-radius:14px;padding:10px 12px;cursor:pointer;transition:all .15s}
+.opt:hover{border-color:#c4b5fd;transform:translateX(3px)}
+.opt .l{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;font-weight:800;background:var(--card);color:#7c3aed}
+.opt[aria-pressed=true]{border-color:#7c3aed;background:linear-gradient(135deg,rgba(124,58,237,.12),rgba(219,39,119,.1))}
+.opt[aria-pressed=true] .l{background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff}
+.livebtn{font:inherit;font-weight:700;border:0;border-radius:14px;padding:12px 18px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#7c3aed,#db2777)}
+.livebtn:disabled{opacity:.5;cursor:default}
+.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin-top:12px}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7c3aed,#db2777);transition:width .2s}
+.muted{color:var(--mute);font-size:13px}.err{color:var(--bad)}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;display:flex;justify-content:center;pointer-events:none}
+.dock div{pointer-events:auto;max-width:748px;width:100%;display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--ink);color:var(--card);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px -12px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.dock.on div{transform:none}
+.dock button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:8px 14px;cursor:pointer;color:#fff;background:linear-gradient(135deg,#7c3aed,#db2777);flex:none}
+@media (prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main id="app"></main>
+<div class="dock" id="dock"><div><span id="sum"></span><button id="copy"></button></div></div>
 <script type="module">
 const D = /*__TOPLEXIO_DATA__*/null;
 const T = D.t, esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const KEY = "toplexio-plays";
 const plays = JSON.parse(localStorage.getItem(KEY) || "{}");
 const live = D.entries.filter(e => !e.audio);
+const PLAY = '<svg class="tri" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span class="eq"><i></i><i></i><i></i><i></i></span>';
 
-let html = `<h1>${esc(T.player_title)}</h1><p class="muted">${esc(T.player_intro)}</p>`;
+let html = `<section class="hero"><h1>🎧 ${esc(T.player_title)}</h1><p>${esc(T.player_intro)}</p></section>`;
 if (live.length) {
   html += `<section class="card" id="livebox"><b>${esc(T.live_title)}</b>
     <p class="muted">${esc(T.live_intro)}</p>
-    <button id="prep">${esc(T.live_prepare)}</button> <span class="muted" id="livestate"></span>
+    <button class="livebtn" id="prep">${esc(T.live_prepare)}</button> <span class="muted" id="livestate"></span>
     <div class="bar"><i id="liveprog"></i></div></section>`;
 }
+let qn = 0;
 D.entries.forEach((e, i) => {
-  html += `<section class="card"><b>${i + 1}. Part ${esc(e.part)}</b> <span class="muted">${esc(e.id)}</span>
-  <p><button data-i="${i}">${esc(T.play)}</button> <span class="muted" id="left${i}"></span></p><audio id="a${i}" ${e.audio ? `src="${e.audio}"` : ""} preload="auto"></audio>
-  <ol>${e.questions.map(q => `<li><span class="muted">${esc(T.question)} ${esc(q.id)}</span>${q.options.map((o, j) => `<span class="opt">(${"ABCD"[j]}) ${esc(o)}</span>`).join("")}</li>`).join("")}</ol></section>`;
+  html += `<section class="card" style="animation-delay:${i * 70}ms"><div class="top">
+    <button class="play" data-i="${i}" aria-label="${esc(T.play)}">${PLAY}</button>
+    <div class="grow"><div class="n"><b>${i + 1}.</b> Part ${esc(e.part)} · <span>${esc(e.id)}</span></div>
+      <div class="prog"><i id="p${i}"></i></div><div class="left" id="left${i}"></div></div></div>
+    <audio id="a${i}" ${e.audio ? `src="${e.audio}"` : ""} preload="auto"></audio>
+    ${e.questions.map(q => { qn++; return `<div class="q"><div class="qid">${esc(T.question)} ${qn} · ${esc(q.id)}</div><div class="opts">${q.options.map((o, j) => `<button class="opt" data-q="${esc(q.id)}" data-n="${qn}" data-l="${"ABCD"[j]}" aria-pressed="false"><span class="l">${"ABCD"[j]}</span><span>${esc(o)}</span></button>`).join("")}</div></div>` }).join("")}
+  </section>`;
 });
 document.getElementById("app").innerHTML = html;
 
 function ready(i) { return !!document.getElementById("a" + i).getAttribute("src"); }
 function refresh(i) {
-  const used = plays[D.entries[i].id] || 0, left = Math.max(0, D.max_plays - used);
-  document.getElementById("left" + i).textContent = !ready(i) ? T.live_waiting : (left ? left + " " + T.plays_left : T.no_plays);
+  const used = plays[D.entries[i].id] || 0, left = Math.max(0, D.max_plays - used), el = document.getElementById("left" + i);
+  const dots = Array.from({length: D.max_plays}, (_, k) => `<i class="d ${k < used ? "used" : ""}"></i>`).join("");
+  el.innerHTML = !ready(i) ? esc(T.live_waiting) : dots + " " + esc(left ? left + " " + T.plays_left : T.no_plays);
   document.querySelector(`button[data-i="${i}"]`).disabled = !left || !ready(i);
 }
-D.entries.forEach((_, i) => refresh(i));
+D.entries.forEach((_, i) => {
+  refresh(i);
+  const a = document.getElementById("a" + i), b = document.querySelector(`button[data-i="${i}"]`), p = document.getElementById("p" + i);
+  a.addEventListener("timeupdate", () => { if (a.duration) p.style.width = (a.currentTime / a.duration * 100) + "%"; });
+  a.addEventListener("ended", () => { b.classList.remove("playing"); p.style.width = "100%"; });
+  a.addEventListener("pause", () => b.classList.remove("playing"));
+});
 document.querySelectorAll("button[data-i]").forEach(b => b.onclick = () => {
   const i = +b.dataset.i, id = D.entries[i].id;
   plays[id] = (plays[id] || 0) + 1; localStorage.setItem(KEY, JSON.stringify(plays));
-  const a = document.getElementById("a" + i); a.currentTime = 0; a.play(); refresh(i);
+  document.querySelectorAll("audio").forEach(x => { if (!x.paused) x.pause(); });
+  const a = document.getElementById("a" + i); a.currentTime = 0; a.play(); b.classList.add("playing"); refresh(i);
 });
+const picks = {};
+const sumEl = document.getElementById("sum"), copyBtn = document.getElementById("copy");
+copyBtn.textContent = T.copy_answers || "Copy";
+function summary() { return Object.keys(picks).sort((a, b) => a - b).map(n => `${n}-${picks[n]}`).join(", "); }
+document.querySelectorAll(".opt").forEach(o => o.onclick = () => {
+  document.querySelectorAll(`.opt[data-q="${CSS.escape(o.dataset.q)}"]`).forEach(x => x.setAttribute("aria-pressed", x === o));
+  picks[o.dataset.n] = o.dataset.l;
+  sumEl.textContent = `${T.your_answers || "Answers"}: ${summary()}`;
+  document.getElementById("dock").classList.add("on");
+});
+copyBtn.onclick = async () => {
+  try { await navigator.clipboard.writeText(summary()); copyBtn.textContent = T.copied || "Copied"; setTimeout(() => copyBtn.textContent = T.copy_answers || "Copy", 1500); } catch (e) { console.warn(e); }
+};
 
 function wavBlob(samples, sr) {
   const buf = new ArrayBuffer(44 + samples.length * 2), v = new DataView(buf);

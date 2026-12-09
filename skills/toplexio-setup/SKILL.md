@@ -29,6 +29,7 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
    - `study_days` (comma list of mon,tue,wed,thu,fri,sat,sun) and `minutes_per_day`.
    - `native_language`, `audio_accent` (american or british), `speaking` (true/false; the ITP has no speaking but it helps for studies abroad).
 3. Learner profile (stored only in the student's folder, used to adapt the teaching; see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`). Ask briefly and naturally, one at a time, and save with `profile set --set key=value ...`:
+   - `name`: the name or nickname the student wants to see on the dashboard (optional).
    - `age` and `school_level` (primary, middle_school, high_school, university, graduate, working, other). Explain that the age stays only in their folder.
    - `exam_purpose` (e.g. "admission to high school program", "university", "job").
    - `learning_styles` (comma list: examples, rules, visual, practice_first, conversation, step_by_step). Offer them as simple choices ("Do you prefer to see examples first or the rule first?", asked in the student's language).

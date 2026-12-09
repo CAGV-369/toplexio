@@ -5,26 +5,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toplexio</title>
 <style>
-:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1b;--mute:#6b6b66;--line:#e4e4df;--acc:#2f6fdb;--ok:#2e8b57;--warn:#c9761b;--bad:#c0392b;--goal:#7a3fd1}
-@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201f;--ink:#ecece8;--mute:#a3a39c;--line:#34342f;--acc:#6b9cf0;--ok:#5cbf86;--warn:#e0a052;--bad:#e2685b;--goal:#a77ff0}}
-*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
-main{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
-header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-h1{font-size:22px;margin:0}h2{font-size:15px;margin:0 0 12px;color:var(--mute);font-weight:600}
-.sub{color:var(--mute);font-size:13px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(12,1fr)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;grid-column:span 12}
-@media(min-width:760px){.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}}
-.big{font-size:34px;font-weight:700;line-height:1.1}.unit{font-size:14px;color:var(--mute);font-weight:400}
+:root{
+  --bg:#f4f2fb;--card:#ffffff;--ink:#1b1736;--mute:#6e6a86;--line:#e9e6f5;--soft:#f6f4fd;
+  --L:#0ea5b7;--L2:#22d3ee;--S:#7c3aed;--S2:#a78bfa;--R:#f97316;--R2:#fbbf24;
+  --goal:#ec4899;--ok:#10b981;--warn:#f59e0b;--bad:#ef4444;
+  --hero:linear-gradient(125deg,#4338ca 0%,#7c3aed 38%,#db2777 72%,#f97316 100%);
+  --shadow:0 1px 2px rgba(27,23,54,.04),0 8px 24px -8px rgba(76,52,170,.18);
+  --shadow-h:0 2px 4px rgba(27,23,54,.05),0 18px 38px -12px rgba(76,52,170,.32);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#110f1f;--card:#1b1830;--ink:#efedfa;--mute:#a7a2c2;--line:#2c2846;--soft:#221e3a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -8px rgba(0,0,0,.6);--shadow-h:0 2px 4px rgba(0,0,0,.3),0 18px 38px -12px rgba(124,58,237,.45)}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+main{max-width:1120px;margin:0 auto;padding:20px 16px 56px}
+.num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.02em}
 .muted{color:var(--mute)}.small{font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mute);font-weight:600}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
-.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--acc)}
-.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;border:1px solid var(--line)}
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{border:1px solid var(--line);border-radius:8px;padding:6px;font-size:12px;min-height:70px}.day b{display:block;margin-bottom:4px}
-.day.today{border-color:var(--acc)}
-svg text{fill:var(--mute);font-size:11px}
-footer{margin-top:20px;color:var(--mute);font-size:12px}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:28px;padding:28px;color:#fff;background:var(--hero);box-shadow:0 20px 50px -20px rgba(124,58,237,.6)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(10px);opacity:.35;pointer-events:none}
+.hero:before{width:420px;height:420px;right:-120px;top:-180px;background:radial-gradient(circle,#fde68a,transparent 65%);animation:float 12s ease-in-out infinite}
+.hero:after{width:360px;height:360px;left:-140px;bottom:-200px;background:radial-gradient(circle,#67e8f9,transparent 65%);animation:float 14s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(30px,20px) scale(1.08)}}
+.hero-top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;opacity:.9}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.02em}
+.brand i{width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.22);display:grid;place-items:center;font-style:normal;backdrop-filter:blur(6px)}
+.hero-body{position:relative;display:grid;grid-template-columns:1fr;gap:22px;align-items:center;margin-top:18px}
+@media(min-width:820px){.hero-body{grid-template-columns:230px 1fr}}
+.ring{position:relative;width:210px;height:210px;margin:0 auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .score{font-size:54px;line-height:1}
+.ring .of{font-size:13px;opacity:.85;margin-top:4px}
+.hello{font-size:30px;font-weight:800;margin:0 0 4px;letter-spacing:-.02em}
+.tagline{font-size:17px;opacity:.95;margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px);border-radius:16px;padding:10px 14px;min-width:120px;transition:transform .2s,background .2s}
+.chip:hover{transform:translateY(-3px);background:rgba(255,255,255,.24)}
+.chip b{display:block;font-size:24px;line-height:1.1}
+.chip>span{font-size:12px;opacity:.9}
+/* tabs */
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;margin:18px 0 16px;padding:6px;background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(12px);border-radius:16px;box-shadow:var(--shadow);overflow-x:auto}
+.tab{flex:1;white-space:nowrap;border:0;background:none;color:var(--mute);font:inherit;font-weight:600;padding:10px 14px;border-radius:12px;cursor:pointer;transition:all .2s}
+.tab:hover{color:var(--ink);background:var(--soft)}
+.tab[aria-selected=true]{color:#fff;background:linear-gradient(120deg,#6d28d9,#db2777);box-shadow:0 6px 16px -6px rgba(219,39,119,.6)}
+.panel{display:none;animation:in .45s ease both}.panel.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+/* cards */
+.grid{display:grid;align-items:start;gap:16px;grid-template-columns:repeat(12,1fr)}
+.card{grid-column:span 12;background:var(--card);border-radius:22px;padding:20px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;position:relative}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+@media(min-width:820px){.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}}
+h2{font-size:16px;margin:0 0 14px;display:flex;align-items:center;gap:8px}
+h2 .ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff;flex:none}
+.ic svg{width:17px;height:17px}
+/* sections */
+.sec{grid-column:span 12;cursor:pointer;border-radius:22px;padding:20px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.sec:hover{transform:translateY(-4px) scale(1.01);box-shadow:var(--shadow-h)}
+.sec.L{background:linear-gradient(140deg,#0e7490,#06b6d4 60%,#67e8f9)}
+.sec.S{background:linear-gradient(140deg,#5b21b6,#7c3aed 60%,#c4b5fd)}
+.sec.R{background:linear-gradient(140deg,#c2410c,#f97316 60%,#fcd34d)}
+.sec .head{display:flex;justify-content:space-between;align-items:center}
+.sec .name{font-weight:700;font-size:15px;display:flex;gap:8px;align-items:center}
+.sec .lvl{white-space:nowrap;flex:none;font-size:11px;font-weight:700;background:rgba(255,255,255,.22);padding:3px 9px;border-radius:20px}
+.sec .big{font-size:44px;line-height:1;margin:14px 0 2px}
+.sec .big small{font-size:15px;font-weight:600;opacity:.85}
+.track{position:relative;height:10px;border-radius:10px;background:rgba(255,255,255,.28);margin:14px 0 6px}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:10px;background:#fff;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.track b{position:absolute;top:-5px;width:4px;height:20px;border-radius:3px;background:#fff;box-shadow:0 0 0 3px rgba(0,0,0,.12)}
+.sec .meta{display:flex;justify-content:space-between;font-size:12px;opacity:.92}
+.sec .more{max-height:0;overflow:hidden;transition:max-height .4s ease,margin .4s;font-size:13px}
+.sec.open .more{max-height:260px;margin-top:12px}
+.sec .more div{display:flex;justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.25)}
+@media(min-width:820px){.sec{grid-column:span 4}}
+.chev{transition:transform .3s;opacity:.9}.sec.open .chev{transform:rotate(180deg)}
+/* rows */
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:20px;font-size:12px;font-weight:600;background:var(--soft)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.meter{height:8px;border-radius:8px;background:var(--soft);overflow:hidden;flex:1;max-width:140px}
+.meter i{display:block;height:100%;border-radius:8px;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+/* journey */
+.journey{position:relative;display:flex;justify-content:space-between;gap:4px;padding:8px 0 4px;overflow-x:auto}
+.journey:before{content:"";position:absolute;left:24px;right:24px;top:31px;height:6px;border-radius:6px;background:var(--soft)}
+.journey .fill{position:absolute;left:24px;top:31px;height:6px;border-radius:6px;background:linear-gradient(90deg,#7c3aed,#ec4899,#f97316);width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.stop{position:relative;flex:1;min-width:92px;text-align:center;font-size:12px}
+.stop .node{width:34px;height:34px;margin:0 auto 8px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:3px solid var(--line);font-weight:800;color:var(--mute);position:relative;z-index:1;transition:transform .2s}
+.stop:hover .node{transform:scale(1.12)}
+.stop.done .node{background:linear-gradient(135deg,#7c3aed,#ec4899);border-color:transparent;color:#fff}
+.stop.now .node{background:#fff;border-color:#ec4899;color:#ec4899;box-shadow:0 0 0 0 rgba(236,72,153,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(236,72,153,0)}100%{box-shadow:0 0 0 0 rgba(236,72,153,0)}}
+.stop .lab{font-weight:700}.stop .dt{color:var(--mute);font-size:11px}
+.here{display:inline-block;margin-top:4px;font-size:10px;font-weight:800;color:#fff;background:#ec4899;border-radius:10px;padding:1px 7px}
+/* week */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{border:0;font:inherit;cursor:pointer;background:var(--soft);color:var(--ink);border-radius:16px;padding:10px 4px;text-align:center;transition:all .2s}
+.day:hover{transform:translateY(-2px)}
+.day b{display:block;font-size:13px}.day span{font-size:11px;color:var(--mute)}
+.day .bars{display:flex;gap:2px;height:6px;margin:8px 6px 0;border-radius:4px;overflow:hidden}
+.day.today{outline:2px solid #ec4899;outline-offset:-2px}
+.day[aria-pressed=true]{background:linear-gradient(135deg,#6d28d9,#db2777);color:#fff}.day[aria-pressed=true] span{color:#fde7f3}
+.blocks{display:grid;gap:10px;margin-top:14px}
+.block{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:var(--soft);animation:in .35s ease both}
+.block .ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;flex:none}
+.block .grow{flex:1}.block .min{font-weight:800}
+/* charts */
+.chart{position:relative}.chart svg{display:block;overflow:visible}
+.chart text{fill:var(--mute);font-size:11px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--card);font-size:12px;padding:6px 10px;border-radius:10px;white-space:nowrap;transform:translate(-50%,-120%);opacity:0;transition:opacity .15s}
+.hoverable{cursor:pointer;transition:opacity .2s}
+/* badges & story */
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:14px;font-weight:700;font-size:13px;color:#fff;background:linear-gradient(135deg,#f59e0b,#ec4899);box-shadow:0 8px 18px -10px rgba(236,72,153,.8)}
+.badge.off{background:var(--soft);color:var(--mute);box-shadow:none}
+.ep{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}.ep:last-child{border:0}
+.ep .n{width:44px;height:44px;border-radius:14px;flex:none;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,#4338ca,#db2777)}
+a{color:#db2777;font-weight:600}
+footer{margin-top:24px;color:var(--mute);font-size:12px;text-align:center}
+@media(max-width:560px){.hero{padding:22px;border-radius:24px}.hello{font-size:24px}.ring{width:180px;height:180px}.ring .score{font-size:46px}.week{gap:4px}.day{padding:8px 2px}.chips{display:grid;grid-template-columns:1fr 1fr}.chip{min-width:0}.tab{padding:9px 10px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -32,134 +132,232 @@ footer{margin-top:20px;color:var(--mute);font-size:12px}
 <script>
 const D = /*__TOPLEXIO_DATA__*/null;
 (function(){
-const T = D.t, $ = s => document.querySelector(s);
+const T = D.t, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const tt = (k, v) => (T[k] || k).replace(/\{(\w+)\}/g, (m, p) => (typeof v === "object" && v ? (v[p] ?? m) : (p === "n" ? v : m)));
-const SECS = ["listening","structure","reading"];
-const cur = D.current, cfg = D.config, st = D.stats, plan = D.plan;
+const SECS = ["listening","structure","reading"], LET = {listening:"L",structure:"S",reading:"R"};
+const COL = {listening:["#0ea5b7","#22d3ee"],structure:["#7c3aed","#a78bfa"],reading:["#f97316","#fbbf24"],speaking:["#ec4899","#f472b6"],vocab_review:["#10b981","#34d399"]};
+const grad = k => `linear-gradient(135deg,${(COL[k]||COL.structure)[0]},${(COL[k]||COL.structure)[1]})`;
+const cur = D.current, cfg = D.config, st = D.stats, plan = D.plan, L = D.teaching;
 const daysLeft = cfg.exam_date ? Math.round((new Date(cfg.exam_date) - new Date(D.today)) / 864e5) : null;
+const IC = {
+  listening:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="7" rx="2"/><rect x="17" y="14" width="4" height="7" rx="2"/></svg>',
+  structure:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>',
+  reading:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg>',
+  speaking:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>',
+  vocab_review:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="14" height="14" rx="3"/><path d="M7 2h11a3 3 0 0 1 3 3v11"/></svg>',
+  chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20h18M6 16l4-5 4 3 5-7"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg>',
+  target:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
+  map:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>',
+  film:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>',
+  alert:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 18h0"/></svg>'
+};
+const icon = (k, bg) => `<span class="ic" style="background:${bg||grad(k)}">${IC[k]||IC.spark}</span>`;
+const card = (cls, title, ic, bg, body) => `<section class="card ${cls}"><h2>${icon(ic, bg)}${esc(title)}</h2>${body}</section>`;
+const empty = s => `<p class="muted small">${esc(s||T.none_yet)}</p>`;
 
-function scaleSvg(){
-  const W=1000,H=70,min=D.total_scale.min,max=D.total_scale.max,x=v=>20+(v-min)/(max-min)*(W-40);
-  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.scale_title)}">`;
-  s+=`<rect x="20" y="28" width="${W-40}" height="10" rx="5" fill="var(--line)"/>`;
-  for(const [lvl,v] of Object.entries(D.total_scale.cefr)){s+=`<line x1="${x(v)}" x2="${x(v)}" y1="22" y2="44" stroke="var(--mute)" stroke-dasharray="2 2"/><text x="${x(v)}" y="58" text-anchor="middle">${lvl} ${v}</text>`}
-  s+=`<text x="20" y="58">${min}</text><text x="${W-20}" y="58" text-anchor="end">${max}</text>`;
-  if(cur.total!=null){s+=`<rect x="20" y="28" width="${x(cur.total)-20}" height="10" rx="5" fill="var(--acc)"/><text x="${x(cur.total)}" y="16" text-anchor="middle" style="fill:var(--acc);font-weight:700">${cur.total}</text>`}
-  const g=cfg.target_score; s+=`<line x1="${x(g)}" x2="${x(g)}" y1="20" y2="46" stroke="var(--goal)" stroke-width="3"/><text x="${x(g)}" y="16" text-anchor="${cur.total!=null&&Math.abs(cur.total-g)<30?'start':'middle'}" style="fill:var(--goal);font-weight:700">${esc(T.target)} ${g}</text>`;
-  return s+"</svg>";
+/* ---------- hero ---------- */
+function hero(){
+  const g = cfg.target_score, tot = cur.total, min = D.total_scale.min, max = D.total_scale.max;
+  const pct = tot != null ? Math.max(0, Math.min(1, (tot - min) / (g - min))) : 0;
+  const R = 92, C = 2 * Math.PI * R;
+  const name = D.student_name ? tt("hello", {name: esc(D.student_name)}) : esc(T.hello_anon);
+  const line = tot == null ? T.hero_noscore : (tot >= g ? T.hero_reached : tt("hero_points", g - tot));
+  const streak = st.streak ? `${T.streak} · ${T.days}` : T.streak_zero;
+  return `<section class="hero">
+   <div class="hero-top"><div class="brand"><i>✦</i>${esc(T.title)}</div><div>${esc(T.generated)} ${esc(D.generated.slice(0,16).replace("T"," "))} · v${esc(D.version)}</div></div>
+   <div class="hero-body">
+    <div class="ring"><svg width="100%" height="100%" viewBox="0 0 210 210">
+      <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+      <circle cx="105" cy="105" r="${R}" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="16"/>
+      <circle id="ringv" cx="105" cy="105" r="${R}" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)" data-off="${C*(1-pct)}"/>
+     </svg><div class="center"><div class="score num" data-count="${tot ?? ""}">${tot ?? "–"}</div><div class="of">${esc(T.goal_short)} ${g}${cur.cefr_total?` · ${esc(T.cefr)} ${esc(cur.cefr_total)}`:""}</div></div></div>
+    <div><h1 class="hello">${name}</h1><p class="tagline">${esc(line)}</p>
+     <div class="chips">
+      <div class="chip"><b class="num" data-count="${st.streak}">${st.streak}</b><span>🔥 ${esc(streak)}</span></div>
+      <div class="chip"><b class="num" data-count="${daysLeft ?? ""}">${daysLeft ?? "–"}</b><span>${esc(T.days_left)}</span></div>
+      <div class="chip"><b class="num">${st.accuracy != null ? `<span data-count="${Math.round(st.accuracy*100)}">${Math.round(st.accuracy*100)}</span>%` : "–"}</b><span>${esc(T.accuracy)} · ${st.answers} ${esc(T.answers)}</span></div>
+      <div class="chip"><b class="num" data-count="${st.minutes_studied}">${st.minutes_studied}</b><span>${esc(T.minutes_studied)}</span></div>
+     </div></div>
+   </div></section>`;
 }
 
+/* ---------- sections ---------- */
+function sectionCards(){
+  return SECS.map(k => {
+    const c = cur.sections[k], g = D.targets[k], sc = D.scale[k], p = cur.practice[k];
+    const pos = v => Math.max(0, Math.min(100, (v - sc.min) / (sc.max - sc.min) * 100));
+    const weak = st.skills.filter(s => s.section === k).slice(0, 4);
+    const lvl = L && L.levels ? (T["lvl_" + L.levels[k]] || L.levels[k]) : "";
+    return `<div class="sec ${LET[k]}" data-sec tabindex="0" role="button" aria-expanded="false">
+      <div class="head"><div class="name">${IC[k].replace('<svg','<svg width="20" height="20"')} ${esc(T[k])}</div>${lvl?`<span class="lvl">${esc(lvl)}</span>`:""}</div>
+      <div class="big num">${c != null ? `<span data-count="${c}">${c}</span>` : "–"} <small>/ ${g}</small></div>
+      <div class="track"><i data-w="${c != null ? pos(c) : 0}"></i><b style="left:calc(${pos(g)}% - 2px)" title="${esc(T.target)} ${g}"></b></div>
+      <div class="meta"><span>${esc(T.cefr)} ${esc(cur.cefr[k] || "–")}${p ? ` · ${esc(T.practice_estimate)} ${p.estimate}` : ""}</span><span class="chev">▾</span></div>
+      <div class="more"><div><b>${esc(T.section_detail)}</b><span></span></div>${weak.length ? weak.map(s => `<div><span>${esc(s.skill)}</span><span>${s.correct}/${s.of}</span></div>`).join("") : `<div><span>${esc(T.all_good)}</span><span></span></div>`}</div>
+    </div>`;
+  }).join("");
+}
+
+/* ---------- charts ---------- */
 function historySvg(){
-  const ms=D.measures.filter(m=>m.total!=null);
-  if(!ms.length) return `<p class="muted">${esc(T.history_none)}</p>`;
-  const W=640,H=220,P=34;
-  const t0=new Date(ms[0].date).getTime(), t1=cfg.exam_date?new Date(cfg.exam_date).getTime():new Date(ms[ms.length-1].date).getTime()+864e5*30;
-  const lo=Math.max(310,Math.min(...ms.map(m=>m.total),cfg.target_score)-40), hi=Math.min(677,Math.max(...ms.map(m=>m.total),cfg.target_score)+20);
-  const x=d=>P+(new Date(d).getTime()-t0)/Math.max(1,t1-t0)*(W-2*P), y=v=>H-P-(v-lo)/(hi-lo)*(H-2*P);
-  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.history)}">`;
-  for(let v=Math.ceil(lo/50)*50; v<=hi; v+=50) s+=`<line x1="${P}" x2="${W-P}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P-4}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
-  s+=`<line x1="${P}" x2="${W-P}" y1="${y(cfg.target_score)}" y2="${y(cfg.target_score)}" stroke="var(--goal)" stroke-dasharray="5 4"/><text x="${W-P}" y="${y(cfg.target_score)-5}" text-anchor="end" style="fill:var(--goal)">${esc(T.target)} ${cfg.target_score}</text>`;
-  if(D.projection && cfg.exam_date){const l=ms[ms.length-1]; s+=`<line x1="${x(l.date)}" y1="${y(l.total)}" x2="${x(cfg.exam_date)}" y2="${y(D.projection.projected_total)}" stroke="var(--acc)" stroke-dasharray="3 4"/><circle cx="${x(cfg.exam_date)}" cy="${y(D.projection.projected_total)}" r="4" fill="none" stroke="var(--acc)"/>`}
-  (D.goal_changes||[]).forEach(g=>{const dd=new Date(g.date).getTime(); if(dd<t0||dd>t1) return; s+=`<line x1="${x(g.date)}" x2="${x(g.date)}" y1="${P}" y2="${H-P}" stroke="var(--goal)" stroke-dasharray="1 3"><title>${esc(T.goal_changed)} ${g.date}: ${esc(g.from&&g.from.target)} → ${esc(g.to&&g.to.target)} · ${esc(g.from&&g.from.exam_date||"")} → ${esc(g.to&&g.to.exam_date||"")}</title></line>`});
-  s+=`<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="${ms.map(m=>x(m.date)+","+y(m.total)).join(" ")}"/>`;
-  ms.forEach(m=>{s+=`<circle cx="${x(m.date)}" cy="${y(m.total)}" r="4.5" fill="var(--acc)"><title>${esc(T[m.type]||m.type)} · ${m.date} · ${m.total}</title></circle>`});
-  s+=`<text x="${P}" y="${H-8}">${ms[0].date}</text>`; if(cfg.exam_date) s+=`<text x="${W-P}" y="${H-8}" text-anchor="end">${cfg.exam_date}</text>`;
-  return s+"</svg>";
+  const ms = D.measures.filter(m => m.total != null);
+  if (!ms.length) return empty(T.history_none);
+  const W = 640, H = 230, P = 36;
+  const t0 = new Date(ms[0].date).getTime(), t1 = cfg.exam_date ? new Date(cfg.exam_date).getTime() : new Date(ms[ms.length-1].date).getTime() + 864e5*30;
+  const lo = Math.max(310, Math.min(...ms.map(m => m.total), cfg.target_score) - 40), hi = Math.min(677, Math.max(...ms.map(m => m.total), cfg.target_score) + 20);
+  const x = d => P + (new Date(d).getTime() - t0) / Math.max(1, t1 - t0) * (W - 2*P), y = v => H - P - (v - lo) / (hi - lo) * (H - 2*P);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.history)}"><defs><linearGradient id="ha" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></linearGradient><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>`;
+  for (let v = Math.ceil(lo/50)*50; v <= hi; v += 50) s += `<line x1="${P}" x2="${W-P}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  s += `<line x1="${P}" x2="${W-P}" y1="${y(cfg.target_score)}" y2="${y(cfg.target_score)}" stroke="#ec4899" stroke-width="2" stroke-dasharray="6 5"/><text x="${W-P}" y="${y(cfg.target_score)-7}" text-anchor="end" style="fill:#ec4899;font-weight:700">${esc(T.target)} ${cfg.target_score}</text>`;
+  if (ms.length > 1) s += `<path d="M${x(ms[0].date)},${H-P} ${ms.map(m => `L${x(m.date)},${y(m.total)}`).join(" ")} L${x(ms[ms.length-1].date)},${H-P}Z" fill="url(#ha)"/>`;
+  if (D.projection && cfg.exam_date) { const l = ms[ms.length-1]; s += `<line x1="${x(l.date)}" y1="${y(l.total)}" x2="${x(cfg.exam_date)}" y2="${y(D.projection.projected_total)}" stroke="#a78bfa" stroke-width="2" stroke-dasharray="3 5"/><circle class="hoverable" data-tip="${esc(T.projection)}: ${D.projection.projected_total}" cx="${x(cfg.exam_date)}" cy="${y(D.projection.projected_total)}" r="6" fill="var(--card)" stroke="#a78bfa" stroke-width="2.5"/>` }
+  (D.goal_changes || []).forEach(g => { const dd = new Date(g.date).getTime(); if (dd < t0 || dd > t1) return; s += `<line class="hoverable" data-tip="${esc(T.goal_changed)} ${esc(g.date)}: ${esc(g.from && g.from.target)} → ${esc(g.to && g.to.target)}" x1="${x(g.date)}" x2="${x(g.date)}" y1="${P}" y2="${H-P}" stroke="#ec4899" stroke-width="6" stroke-opacity=".15"/>` });
+  s += `<polyline fill="none" stroke="url(#hl)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="${ms.map(m => x(m.date)+","+y(m.total)).join(" ")}"/>`;
+  ms.forEach(m => { s += `<circle class="hoverable" data-tip="${esc(T[m.type]||m.type)} · ${esc(m.date)} · ${m.total}" cx="${x(m.date)}" cy="${y(m.total)}" r="7" fill="#7c3aed" stroke="var(--card)" stroke-width="3"/>` });
+  s += `<text x="${P}" y="${H-10}">${esc(ms[0].date)}</text>`; if (cfg.exam_date) s += `<text x="${W-P}" y="${H-10}" text-anchor="end">${esc(cfg.exam_date)}</text>`;
+  return `<div class="chart">${s}</svg><div class="tip"></div></div>` + `<p class="small">${D.projection ? `<b>${esc(T.projection)}:</b> ${D.projection.projected_total} (${D.projection.points_per_week > 0 ? "+" : ""}${D.projection.points_per_week} ${esc(T.per_week)}) <span class="pill" style="color:${D.projection.projected_total >= cfg.target_score ? "var(--ok)" : "var(--warn)"}">${esc(D.projection.projected_total >= cfg.target_score ? T.on_track : T.off_track)}</span>` : `<span class="muted">${esc(T.projection_none)}</span>`}</p>`;
 }
 
 function minutesSvg(){
-  const W=640,H=120,P=24,days=[];
-  for(let i=27;i>=0;i--){const d=new Date(new Date(D.today).getTime()-i*864e5).toISOString().slice(0,10);days.push([d,st.minutes_by_day[d]||0])}
-  const mx=Math.max(cfg.minutes_per_day,...days.map(d=>d[1])),bw=(W-2*P)/28;
-  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.study_time)}">`;
-  const yg=H-P-(cfg.minutes_per_day/mx)*(H-2*P);
-  s+=`<line x1="${P}" x2="${W-P}" y1="${yg}" y2="${yg}" stroke="var(--goal)" stroke-dasharray="4 4"/><text x="${W-P}" y="${yg-4}" text-anchor="end" style="fill:var(--goal)">${cfg.minutes_per_day} ${esc(T.minutes_short)}</text>`;
-  days.forEach(([d,m],i)=>{const h=(m/mx)*(H-2*P);s+=`<rect x="${P+i*bw+1}" y="${H-P-h}" width="${bw-2}" height="${Math.max(h,m?2:0)}" rx="2" fill="var(--acc)"><title>${d}: ${m} ${esc(T.minutes_short)}</title></rect>`});
-  s+=`<line x1="${P}" x2="${W-P}" y1="${H-P}" y2="${H-P}" stroke="var(--line)"/><text x="${P}" y="${H-6}">${days[0][0]}</text><text x="${W-P}" y="${H-6}" text-anchor="end">${days[27][0]}</text>`;
-  return s+"</svg>";
+  const W = 1000, H = 170, P = 26, days = [];
+  for (let i = 27; i >= 0; i--) { const d = new Date(new Date(D.today).getTime() - i*864e5).toISOString().slice(0,10); days.push([d, st.minutes_by_day[d] || 0]) }
+  const mx = Math.max(cfg.minutes_per_day, ...days.map(d => d[1])), bw = (W - 2*P) / 28;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(T.study_time)}"><defs><linearGradient id="mb" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>`;
+  const yg = H - P - (cfg.minutes_per_day / mx) * (H - 2*P);
+  days.forEach(([d, m], i) => { const h = (m / mx) * (H - 2*P); s += `<rect x="${P+i*bw+2}" y="${P}" width="${bw-4}" height="${H-2*P}" rx="6" fill="var(--soft)"/><rect class="hoverable" data-tip="${esc(d)}: ${m} ${esc(T.minutes_short)}" x="${P+i*bw+2}" y="${H-P-h}" width="${bw-4}" height="${Math.max(h, m ? 4 : 0)}" rx="6" fill="url(#mb)"/>` });
+  s += `<line x1="${P}" x2="${W-P}" y1="${yg}" y2="${yg}" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 5"/><text x="${W-P}" y="${yg-6}" text-anchor="end" style="fill:#f59e0b;font-weight:700">${cfg.minutes_per_day} ${esc(T.minutes_short)}</text>`;
+  s += `<text x="${P}" y="${H-6}">${days[0][0]}</text><text x="${W-P}" y="${H-6}" text-anchor="end">${days[27][0]}</text>`;
+  return `<div class="chart">${s}</svg><div class="tip"></div></div>`;
 }
 
-function sectionsTable(){
-  let r=`<table><tr><th>${esc(T.sections)}</th><th class="n">${esc(T.current)}</th><th class="n">${esc(T.target)}</th><th class="n">${esc(T.cefr)}</th><th class="n">${esc(T.practice_estimate)}</th></tr>`;
-  for(const k of SECS){const c=cur.sections[k],g=D.targets[k],sc=D.scale[k],p=cur.practice[k];
-    const pct=c==null?0:(c-sc.min)/(sc.max-sc.min)*100, gp=(g-sc.min)/(sc.max-sc.min)*100;
-    r+=`<tr><td>${esc(T[k])}<div class="bar" style="position:relative;margin-top:4px"><i style="width:${pct}%"></i><span style="position:absolute;left:${gp}%;top:-2px;width:2px;height:12px;background:var(--goal)"></span></div></td><td class="n">${c??"–"}</td><td class="n">${g}</td><td class="n">${esc(cur.cefr[k]||"–")}</td><td class="n">${p?p.estimate+` <span class="muted small">(${Math.round(p.accuracy*100)}%)</span>`:"–"}</td></tr>`}
-  return r+"</table>";
+/* ---------- plan ---------- */
+const WD = ["mon","tue","wed","thu","fri","sat","sun"];
+const todayKey = WD[(new Date(D.today + "T12:00").getDay() + 6) % 7];
+function journey(){
+  if (!plan) return empty();
+  const ph = plan.phases, today = D.today; let idx = ph.findIndex(p => p.start <= today && today <= p.end); if (idx < 0) idx = today < ph[0].start ? -1 : ph.length;
+  const fill = ph.length > 1 ? Math.max(0, Math.min(1, idx / (ph.length - 1))) : 0;
+  return `<div class="journey"><div class="fill" data-w="${fill*100}" style="max-width:calc(100% - 48px)"></div>${ph.map((p, i) => `<div class="stop ${i < idx ? "done" : i === idx ? "now" : ""}" title="${esc(p.start)} → ${esc(p.end)}"><div class="node">${i < idx ? "✓" : i+1}</div><div class="lab">${esc(T["phase_"+p.key] || p.key)}</div><div class="dt">${esc(p.start.slice(5))} → ${esc(p.end.slice(5))}</div>${i === idx ? `<span class="here">${esc(T.you_are_here)}</span>` : ""}</div>`).join("")}</div>`;
+}
+function weekBlock(){
+  if (!plan) return "";
+  return `<div class="week">${WD.map(d => { const bl = plan.weekly[d] || [], tot = bl.reduce((a, b) => a + b.minutes, 0);
+    return `<button class="day ${d === todayKey ? "today" : ""}" data-day="${d}" aria-pressed="${d === todayKey}"><b>${esc(T[d])}</b><span>${tot ? tot + " " + esc(T.minutes_short) : "–"}</span><div class="bars">${bl.map(b => `<i style="flex:${b.minutes};background:${(COL[b.activity]||COL.structure)[0]}"></i>`).join("")}</div></button>` }).join("")}</div>
+    <p class="small muted" style="margin:10px 0 0">${esc(T.tap_day)}</p><div class="blocks" id="blocks"></div>`;
+}
+function showDay(d){
+  $$(".day").forEach(b => b.setAttribute("aria-pressed", b.dataset.day === d));
+  const bl = (plan.weekly[d] || []), max = Math.max(1, ...bl.map(b => b.minutes));
+  $("#blocks").innerHTML = bl.length ? bl.map((b, i) => `<div class="block" style="animation-delay:${i*60}ms">${icon(b.activity)}<div class="grow"><b>${esc(T["act_"+b.activity] || b.activity)}</b><div class="meter" style="max-width:none;margin-top:6px"><i style="width:${b.minutes/max*100}%;background:${grad(b.activity)}"></i></div></div><span class="min num">${b.minutes} ${esc(T.minutes_short)}</span></div>`).join("") : `<div class="block">${icon("spark","linear-gradient(135deg,#10b981,#34d399)")}<div class="grow">${esc(T.rest_day)}</div></div>`;
+}
+function mocks(){
+  if (!plan) return "";
+  const nm = plan.mock_dates.filter(d => d >= D.today).slice(0, 4);
+  return nm.length ? `<div class="row"><b>${esc(T.next_mocks)}</b><span style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end">${nm.map((d, i) => `<span class="pill" style="${i ? "" : "background:linear-gradient(135deg,#7c3aed,#ec4899);color:#fff"}">${esc(d)}</span>`).join("")}</span></div>` : "";
 }
 
-function planBlock(){
-  if(!plan) return `<p class="muted">${esc(T.none_yet)}</p>`;
-  const today=D.today; let s=`<div class="small" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">`;
-  plan.phases.forEach(ph=>{const on=ph.start<=today&&today<=ph.end;s+=`<span class="pill" style="${on?'border-color:var(--acc);color:var(--acc);font-weight:600':''}">${esc(T["phase_"+ph.key]||ph.key)} · ${ph.start.slice(5)}→${ph.end.slice(5)}</span>`});
-  s+=`</div><h2>${esc(T.week)}</h2><div class="week">`;
-  const wd=["mon","tue","wed","thu","fri","sat","sun"][(new Date(today+"T12:00").getDay()+6)%7];
-  for(const d of ["mon","tue","wed","thu","fri","sat","sun"]){const bl=plan.weekly[d]||[];
-    s+=`<div class="day ${d===wd?'today':''}"><b>${esc(T[d])}</b>${bl.map(b=>`${esc(T["act_"+b.activity]||b.activity)} <span class="muted">${b.minutes}</span>`).join("<br>")||'<span class="muted">–</span>'}</div>`}
-  s+=`</div>`;
-  const nm=plan.mock_dates.filter(d=>d>=today).slice(0,4);
-  if(nm.length) s+=`<p class="small"><b>${esc(T.next_mocks)}:</b> ${nm.join(" · ")}</p>`;
-  return s;
-}
-
-function list(rows, fmt){return rows.length?`<table>${rows.map(fmt).join("")}</table>`:`<p class="muted">${esc(T.none_yet)}</p>`}
-
-function learnBlock(){
-  const L=D.teaching; if(!L) return "";
-  let h=`<table>${["listening","structure","reading"].map(k=>`<tr><td>${esc(T[k])}</td><td class="n">${esc(T["lvl_"+L.levels[k]]||L.levels[k])}</td></tr>`).join("")}
-  <tr><td>${esc(T.native_share)}</td><td class="n">${L.native_share_pct}%</td></tr>
-  <tr><td>${esc(T.block_len)}</td><td class="n">${L.max_block_minutes} ${esc(T.minutes_short)}</td></tr>
-  <tr><td>${esc(T.tone)}</td><td class="n">${esc(T["tone_"+L.tone]||L.tone)}</td></tr></table>`;
-  if(L.simpler_mode) h+=`<p class="small"><span class="pill">${esc(T.simpler_on)}</span></p>`;
-  if(L.reviews_due&&L.reviews_due.length) h+=`<p class="small"><b>${esc(T.reviews_due)}:</b> ${L.reviews_due.map(r=>esc(r.topic)).join(", ")}</p>`;
-  return h;
-}
-
+/* ---------- side blocks ---------- */
 function paceBlock(){
-  const p=D.pace; if(!p) return "";
-  const col={on_track:"ok",ahead:"ok",reached:"ok",behind:"bad",insufficient_data:"mute"}[p.status]||"mute";
-  const a=p.adherence, ratio=a&&a.ratio!=null?Math.round(a.ratio*100):null, fl=p.feasibility&&p.feasibility.level;
-  let h=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><span class="pill" style="color:var(--${col});border-color:currentColor">${esc(T["st_"+p.status]||p.status)}</span>${fl&&T["feas_"+fl]?`<span class="pill">${esc(T["feas_"+fl])}</span>`:""}</div>`;
-  h+=`<table><tr><td>${esc(T.pace_required)}</td><td class="n">${p.required_per_week??"–"} <span class="muted small">${esc(T.pts_week)}</span></td></tr><tr><td>${esc(T.pace_actual)}</td><td class="n">${p.actual_per_week??"–"} <span class="muted small">${esc(T.pts_week)}</span></td></tr><tr><td>${esc(T.pace_adherence)}</td><td class="n">${ratio!=null?ratio+"%":"–"}${a?` <span class="muted small">${a.studied_minutes}/${a.planned_minutes} ${esc(T.minutes_short)}</span>`:""}</td></tr></table>`;
-  const recs=(p.recommendations||[]).slice(0,3).map(r=>{const v=Object.assign({},r,{section:T[r.section]||r.section,ratio:r.ratio!=null?Math.round(r.ratio*100):"",minutes:r.change&&r.change.minutes_per_day?r.change.minutes_per_day-(cfg.minutes_per_day||0):""});return `<li>${esc(tt("rec_"+r.code,v))}</li>`}).join("");
-  if(recs) h+=`<ul class="small" style="margin:10px 0 0;padding-left:18px">${recs}</ul>`;
+  const p = D.pace; if (!p) return empty();
+  const col = {on_track:"var(--ok)",ahead:"var(--ok)",reached:"var(--ok)",behind:"var(--bad)",insufficient_data:"var(--mute)"}[p.status] || "var(--mute)";
+  const a = p.adherence, ratio = a && a.ratio != null ? Math.round(a.ratio*100) : null, fl = p.feasibility && p.feasibility.level;
+  let h = `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><span class="pill" style="color:${col}"><i class="dot" style="background:${col}"></i>${esc(T["st_"+p.status] || p.status)}</span>${fl && T["feas_"+fl] ? `<span class="pill">${esc(T["feas_"+fl])}</span>` : ""}</div>`;
+  h += `<div class="row"><span>${esc(T.pace_required)}</span><b class="num">${p.required_per_week ?? "–"} <span class="muted small">${esc(T.pts_week)}</span></b></div><div class="row"><span>${esc(T.pace_actual)}</span><b class="num">${p.actual_per_week ?? "–"} <span class="muted small">${esc(T.pts_week)}</span></b></div>`;
+  h += `<div class="row"><span>${esc(T.pace_adherence)}</span><span style="display:flex;align-items:center;gap:10px;flex:1;justify-content:flex-end"><span class="meter"><i data-w="${ratio ?? 0}" style="background:linear-gradient(90deg,#10b981,#34d399)"></i></span><b class="num">${ratio != null ? ratio + "%" : "–"}</b></span></div>`;
+  const recs = (p.recommendations || []).slice(0, 3).map(r => { const v = Object.assign({}, r, {section: T[r.section] || r.section, ratio: r.ratio != null ? Math.round(r.ratio*100) : "", minutes: r.change && r.change.minutes_per_day ? r.change.minutes_per_day - (cfg.minutes_per_day || 0) : ""}); return `<div class="block" style="padding:10px 12px;margin-top:8px">${icon("spark","linear-gradient(135deg,#f59e0b,#ec4899)")}<span class="small">${esc(tt("rec_"+r.code, v))}</span></div>` }).join("");
+  return h + recs;
+}
+function learnBlock(){
+  if (!L) return empty();
+  let h = SECS.map(k => { const lv = L.levels[k] || 1; return `<div class="row"><span><i class="dot" style="background:${COL[k][0]}"></i> ${esc(T[k])}</span><span style="display:flex;gap:4px">${[1,2,3].map(n => `<i style="width:22px;height:8px;border-radius:4px;background:${n <= lv ? grad(k) : "var(--soft)"}"></i>`).join("")}</span></div>` }).join("");
+  h += `<div class="row"><span>${esc(T.native_share)}</span><b class="num">${L.native_share_pct}%</b></div><div class="row"><span>${esc(T.block_len)}</span><b class="num">${L.max_block_minutes} ${esc(T.minutes_short)}</b></div><div class="row"><span>${esc(T.tone)}</span><span class="pill">${esc(T["tone_"+L.tone] || L.tone)}</span></div>`;
+  if (L.simpler_mode) h += `<p><span class="pill" style="color:#7c3aed">${esc(T.simpler_on)}</span></p>`;
+  const tags = [...(L.reviews_due || []).map(r => [T.reviews_due, r.topic]), ...(L.mini_lessons || []).map(m => [T.mini_lessons, m.topic])];
+  if (tags.length) h += `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${tags.map(([l, t]) => `<span class="pill" title="${esc(l)}" style="background:linear-gradient(135deg,#ede9fe,#fce7f3);color:#6d28d9">${esc(t)}</span>`).join("")}</div>`;
   return h;
 }
-
+function vocabBlock(){
+  const v = st.vocab, pct = v.cards ? Math.round(v.learned / v.cards * 100) : 0, R = 38, C = 2*Math.PI*R;
+  return `<div style="display:flex;align-items:center;gap:18px"><svg width="96" height="96" viewBox="0 0 96 96" style="transform:rotate(-90deg);flex:none"><circle cx="48" cy="48" r="${R}" fill="none" stroke="var(--soft)" stroke-width="10"/><circle cx="48" cy="48" r="${R}" fill="none" stroke="#10b981" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pct/100)}"/></svg>
+   <div><div class="num" style="font-size:34px;line-height:1">${v.cards} <span class="muted small" style="font-weight:600">${esc(T.cards)}</span></div><div class="small muted">${v.due} ${esc(T.due)} · ${v.learned} ${esc(T.learned)}</div><div class="small muted">${esc(T.replays)}: ${st.audio_replays}</div></div></div>`;
+}
+function skillsList(){
+  if (!st.skills.length) return empty();
+  return st.skills.slice(0, 10).map(s => { const p = s.of ? s.correct / s.of * 100 : 0; return `<div class="row"><span><i class="dot" style="background:${(COL[s.section]||COL.structure)[0]}"></i> <b>${esc(s.skill)}</b> <span class="muted small">${esc(T[s.section] || s.section)}</span></span><span style="display:flex;align-items:center;gap:10px;flex:1;justify-content:flex-end"><span class="meter"><i data-w="${p}" style="background:${p < 40 ? "linear-gradient(90deg,#ef4444,#f97316)" : p < 70 ? "linear-gradient(90deg,#f59e0b,#fbbf24)" : "linear-gradient(90deg,#10b981,#34d399)"}"></i></span><b class="num small">${s.correct}/${s.of}</b></span></div>` }).join("");
+}
+function errorsList(){
+  if (!st.top_errors.length) return empty();
+  const mx = Math.max(...st.top_errors.map(e => e[1]));
+  return st.top_errors.map(([k, n]) => `<div class="row"><b>${esc(k)}</b><span style="display:flex;align-items:center;gap:10px;flex:1;justify-content:flex-end"><span class="meter"><i data-w="${n/mx*100}" style="background:linear-gradient(90deg,#ec4899,#f97316)"></i></span><b class="num">${n}</b></span></div>`).join("");
+}
+function speakingList(){
+  return st.speaking.length ? st.speaking.slice().reverse().map(s => `<div class="row"><span>${esc(s.date)} <span class="muted small">${esc(s.topic || "")}</span></span><b class="num">${s.scores && s.scores.overall != null ? esc(s.scores.overall) : ""}</b></div>`).join("") : empty(T.speaking_none);
+}
 function storyBlock(){
-  const S=st.story||{episodes:0,links:0,achievements:[],recent:[]};
-  if(!S.episodes) return `<p class="muted small">${esc(T.story_none)}</p>`;
-  let h=`<div class="small" style="margin-bottom:8px"><b>${S.episodes}</b> ${esc(T.episodes)} · <b>${S.links}</b> ${esc(T.shared)}</div>`;
-  if(S.achievements.length) h+=`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${S.achievements.map(a=>`<span class="pill" style="border-color:var(--goal);color:var(--goal)">★ ${esc(T["ach_"+a]||a)}</span>`).join("")}</div>`;
-  const safe=u=>/^https?:\/\//i.test(u||"")?u:null;
-  h+=`<table>${S.recent.slice().reverse().map(e=>`<tr><td>${esc(T.episode)} ${esc(e.episode)} <span class="muted small">${esc(e.date)}</span><div class="small">${esc(e.summary||"")}</div></td><td class="n">${safe(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(T.watch)} · ${esc(e.platform||"")}</a>`:"–"}</td></tr>`).join("")}</table>`;
+  const S = st.story || {episodes:0, links:0, achievements:[], recent:[]};
+  const all = ["first_video","five_videos","ten_videos","twenty_five_videos","fifty_videos"];
+  let h = `<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px"><div class="chip" style="background:var(--soft);border:0;color:var(--ink)"><b class="num">${S.episodes}</b><span>${esc(T.episodes)}</span></div><div class="chip" style="background:var(--soft);border:0;color:var(--ink)"><b class="num">${S.links}</b><span>${esc(T.shared)}</span></div></div>`;
+  h += `<h2 style="font-size:14px">${esc(T.achievements)}</h2><div class="badges">${all.map(a => `<span class="badge ${S.achievements.includes(a) ? "" : "off"}">${IC.star.replace('<svg','<svg width="15" height="15"')} ${esc(T["ach_"+a] || a)}</span>`).join("")}</div>`;
+  if (!S.episodes) return h + empty(T.story_none);
+  const safe = u => /^https?:\/\//i.test(u || "") ? u : null;
+  h += `<div style="margin-top:14px">${S.recent.slice().reverse().map(e => `<div class="ep"><span class="n">${esc(e.episode)}</span><div style="flex:1"><b>${esc(T.episode)} ${esc(e.episode)}</b> <span class="muted small">${esc(e.date)}</span><div class="small">${esc(e.summary || "")}</div></div>${safe(e.url) ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(T.watch)} · ${esc(e.platform || "")}</a>` : ""}</div>`).join("")}</div>`;
   return h;
 }
 
-let onTrack="";
-if(D.projection){const ok=D.projection.projected_total>=cfg.target_score;onTrack=`<span class="pill" style="color:var(--${ok?'ok':'warn'});border-color:currentColor">${esc(ok?T.on_track:T.off_track)}</span>`}
+/* ---------- layout ---------- */
+const tabs = [["overview", T.tab_overview], ["plan", T.tab_plan], ["skills", T.tab_skills], ["story", T.tab_story]];
+$("#app").innerHTML = `${hero()}
+<nav class="tabs" role="tablist">${tabs.map(([k, l], i) => `<button class="tab" role="tab" data-tab="${k}" aria-selected="${!i}">${esc(l)}</button>`).join("")}</nav>
+<div class="panel on" data-panel="overview"><div class="grid">
+  ${sectionCards()}
+  ${card("s7", T.history, "chart", "linear-gradient(135deg,#7c3aed,#ec4899)", historySvg())}
+  ${card("s5", T.pace, "target", "linear-gradient(135deg,#f59e0b,#f97316)", paceBlock())}
+  ${card("", T.study_time, "clock", "linear-gradient(135deg,#ec4899,#f472b6)", minutesSvg())}
+</div></div>
+<div class="panel" data-panel="plan"><div class="grid">
+  ${card("", T.journey, "map", "linear-gradient(135deg,#4338ca,#7c3aed)", journey())}
+  ${card("", T.week, "clock", "linear-gradient(135deg,#ec4899,#f97316)", weekBlock() + mocks())}
+</div></div>
+<div class="panel" data-panel="skills"><div class="grid">
+  ${card("s6", T.weak_skills, "alert", "linear-gradient(135deg,#ef4444,#f97316)", skillsList())}
+  ${card("s6", T.learning, "spark", "linear-gradient(135deg,#7c3aed,#a78bfa)", learnBlock())}
+  ${card("s4", T.top_errors, "target", "linear-gradient(135deg,#ec4899,#f97316)", errorsList())}
+  ${card("s4", T.vocab, "vocab_review", null, vocabBlock())}
+  ${card("s4", T.speaking, "speaking", null, speakingList())}
+</div></div>
+<div class="panel" data-panel="story"><div class="grid">
+  ${card("", T.story, "film", "linear-gradient(135deg,#4338ca,#db2777)", storyBlock())}
+</div></div>
+<footer>${T.dedication ? esc(T.dedication) + " " : ""}${esc(T.disclaimer)}</footer>`;
 
-$("#app").innerHTML=`
-<header><div><h1>${esc(T.title)}</h1><div class="sub">${esc(T.subtitle)}</div></div><div class="sub">${esc(T.generated)}: ${esc(D.generated.slice(0,16).replace("T"," "))} · v${esc(D.version)}</div></header>
-<div class="grid">
- <section class="card s3"><h2>${esc(T.estimated_score)}</h2>${cur.total!=null?`<div class="big">${cur.total} <span class="unit">/ ${cfg.target_score}</span></div><div class="small muted">${esc(T.cefr)} ${esc(cur.cefr_total||"–")}</div>`:`<p class="small muted">${esc(T.no_score)}</p>`}</section>
- <section class="card s3"><h2>${esc(T.days_left)}</h2>${daysLeft!=null?`<div class="big">${daysLeft}</div><div class="small muted">${esc(T.exam_date)}: ${esc(cfg.exam_date)}</div>`:`<p class="muted">${esc(T.no_exam_date)}</p>`}</section>
- <section class="card s3"><h2>${esc(T.streak)}</h2><div class="big">${st.streak} <span class="unit">${esc(T.days)}</span></div><div class="small muted">${esc(T.minutes_studied)}: ${st.minutes_studied} ${esc(tt("of_planned",st.minutes_planned))}</div></section>
- <section class="card s3"><h2>${esc(T.accuracy)}</h2><div class="big">${st.accuracy!=null?Math.round(st.accuracy*100)+"%":"–"}</div><div class="small muted">${st.answers} ${esc(T.answers)}</div></section>
- <section class="card"><h2>${esc(T.scale_title)}</h2>${scaleSvg()}</section>
- <section class="card s6"><h2>${esc(T.sections)}</h2>${sectionsTable()}</section>
- <section class="card s6"><h2>${esc(T.history)}</h2>${historySvg()}<p class="small">${D.projection?`<b>${esc(T.projection)}:</b> ${D.projection.projected_total} (${D.projection.points_per_week>0?"+":""}${D.projection.points_per_week} ${esc(T.per_week)}) ${onTrack}`:`<span class="muted">${esc(T.projection_none)}</span>`}</p></section>
- <section class="card s8"><h2>${esc(T.pace)}</h2>${paceBlock()}</section>
- <section class="card s4"><h2>${esc(T.learning)}</h2>${learnBlock()}</section>
- <section class="card"><h2>${esc(T.plan)}</h2>${planBlock()}</section>
- <section class="card s8"><h2>${esc(T.study_time)}</h2>${minutesSvg()}</section>
- <section class="card s4"><h2>${esc(T.vocab)}</h2><div class="big">${st.vocab.cards} <span class="unit">${esc(T.cards)}</span></div><div class="small muted">${st.vocab.due} ${esc(T.due)} · ${st.vocab.learned} ${esc(T.learned)}</div><p class="small muted">${esc(T.replays)}: ${st.audio_replays}</p></section>
- <section class="card s4"><h2>${esc(T.top_errors)}</h2>${list(st.top_errors,([k,n])=>`<tr><td>${esc(k)}</td><td class="n">${n}</td></tr>`)}</section>
- <section class="card s4"><h2>${esc(T.weak_skills)}</h2>${list(st.skills.slice(0,8),s=>`<tr><td>${esc(s.skill)} <span class="muted small">${esc(T[s.section]||s.section)}</span></td><td class="n">${s.correct}/${s.of}</td></tr>`)}</section>
- <section class="card s4"><h2>${esc(T.speaking)}</h2>${st.speaking.length?list(st.speaking.slice().reverse(),s=>`<tr><td>${esc(s.date)} <span class="muted small">${esc(s.topic||"")}</span></td><td class="n">${s.scores&&s.scores.overall!=null?esc(s.scores.overall):""}</td></tr>`):`<p class="muted">${esc(T.speaking_none)}</p>`}</section>
- <section class="card"><h2>${esc(T.story)}</h2>${storyBlock()}</section>
-</div>
-<footer>${T.dedication?esc(T.dedication)+" ":""}${esc(T.disclaimer)}</footer>`;
+/* ---------- interactions ---------- */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function animate(root){
+  root.querySelectorAll("[data-w]").forEach(el => requestAnimationFrame(() => setTimeout(() => el.style.width = el.dataset.w + "%", 60)));
+  root.querySelectorAll("[data-count]").forEach(el => {
+    const to = parseFloat(el.dataset.count); if (isNaN(to) || reduce || el.dataset.done) return; el.dataset.done = 1;
+    const t0 = performance.now(), dur = 1200; const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(to * e); if (k < 1) requestAnimationFrame(step) }; requestAnimationFrame(step);
+  });
+}
+const ring = $("#ringv"); setTimeout(() => ring.style.strokeDashoffset = ring.dataset.off, 80);
+animate(document);
+$$(".tab").forEach(b => b.onclick = () => {
+  $$(".tab").forEach(x => x.setAttribute("aria-selected", x === b));
+  $$(".panel").forEach(p => { const on = p.dataset.panel === b.dataset.tab; p.classList.toggle("on", on); if (on) { p.querySelectorAll("[data-w]").forEach(el => el.style.width = 0); animate(p) } });
+});
+$$("[data-sec]").forEach(el => { const t = () => { el.classList.toggle("open"); el.setAttribute("aria-expanded", el.classList.contains("open")) }; el.onclick = t; el.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t() } } });
+if (plan) { $$(".day").forEach(b => b.onclick = () => showDay(b.dataset.day)); showDay(todayKey) }
+$$(".chart").forEach(ch => { const tip = ch.querySelector(".tip");
+  ch.querySelectorAll(".hoverable").forEach(el => {
+    el.addEventListener("mouseenter", () => { tip.textContent = el.dataset.tip; tip.style.opacity = 1; el.style.opacity = .75 });
+    el.addEventListener("mousemove", e => { const r = ch.getBoundingClientRect(); tip.style.left = (e.clientX - r.left) + "px"; tip.style.top = (e.clientY - r.top) + "px" });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; el.style.opacity = 1 });
+    el.addEventListener("click", e => { const r = ch.getBoundingClientRect(); tip.textContent = el.dataset.tip; tip.style.left = (e.clientX - r.left) + "px"; tip.style.top = (e.clientY - r.top) + "px"; tip.style.opacity = 1 });
+  }); });
 })();
 </script>
 </body>
