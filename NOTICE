@@ -5,8 +5,14 @@ TOEFL and TOEFL ITP are registered trademarks of ETS. This product is not
 endorsed or approved by ETS. All questions, passages and listening scripts in
 data/bank are original works written for Toplexio; they are not ETS material.
 
-Optional dependency (installed by the student, not bundled):
+Third-party components (none of their code is copied into Toplexio):
 - Kokoro TTS (hexgrad/kokoro, Kokoro-82M) - Apache License 2.0.
+- kokoro-js (npm package, loaded from the jsDelivr CDN by the listening player
+  to speak personalized scripts in the browser) - Apache License 2.0.
+- Kokoro-82M-v1.0-ONNX model (onnx-community, downloaded by kokoro-js) -
+  Apache License 2.0.
+- Kokoro Python (pip install kokoro) is only used by maintainers to pregenerate
+  the bundled listening audio.
 
 The CEFR cut scores used for reference are published by ETS. Section and total
 scores produced by Toplexio are estimates based on a linear conversion.

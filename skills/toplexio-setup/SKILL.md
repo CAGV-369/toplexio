@@ -31,7 +31,7 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
 3. Learner profile (stored only in the student's folder, used to adapt the teaching; see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`). Ask briefly and naturally, one at a time, and save with `profile set --set key=value ...`:
    - `age` and `school_level` (primary, middle_school, high_school, university, graduate, working, other). Explain that the age stays only in their folder.
    - `exam_purpose` (e.g. "admission to high school program", "university", "job").
-   - `learning_styles` (comma list: examples, rules, visual, practice_first, conversation, step_by_step). Offer them as simple choices ("¿prefieres ver ejemplos primero o la regla primero?").
+   - `learning_styles` (comma list: examples, rules, visual, practice_first, conversation, step_by_step). Offer them as simple choices ("Do you prefer to see examples first or the rule first?", asked in the student's language).
    - `english_comfort` from 1 (very uncomfortable) to 5 (very comfortable), and `interests` (comma list) for examples.
    - If the student is under 18, ask whether a parent or guardian authorizes publishing videos; save `guardian_ok_publish=true` only if the student says a guardian explicitly agreed. Otherwise video scripts are for practice only.
    The TOEFL ITP is designed for teenagers and adults; for a child under about 12, say kindly that it may be too early and that the material will be adapted as much as possible.

@@ -33,7 +33,7 @@ Accept short or negative answers. Frustration and doubt are part of the story; d
 
 `story checkin --data '{"lesson": "structure", "mood": 3, "hardest": "...", "frustrated": "...", "accompanied": "...", "learned": "...", "takeaway": "...", "proud": "..."}'`
 
-After saving the check-in, turn what the student said into signals so the teaching adapts (see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`): e.g. "no le entendí a la inversión" → `adapt signal --kind not_understood --topic inversion --section structure`; "me frustré con el listening" → `--kind frustrated --section listening`; "hoy sí entendí los idioms" → `--kind understood --topic idioms --section listening`. Tell the student in one sentence what you will change next time.
+After saving the check-in, turn what the student said into signals so the teaching adapts (see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`): e.g. "I didn't get inversion" → `adapt signal --kind not_understood --topic inversion --section structure`; "listening frustrated me" → `--kind frustrated --section listening`; "today I finally got idioms" → `--kind understood --topic idioms --section listening`. Tell the student in one sentence what you will change next time.
 
 ## 2. Write the script
 
@@ -64,7 +64,7 @@ Save it: `story save --text-file <tmp file with the script> --summary "<one line
 
 ## 3. The link (optional)
 
-If `teaching.publish_allowed` is false (a minor without guardian consent), present the script as speaking practice ("grábalo para ti y escúchate") and do not suggest publishing or ask for a link.
+If `teaching.publish_allowed` is false (a minor without guardian consent), present the script as speaking practice ("record it for yourself and listen back") and do not suggest publishing or ask for a link.
 
 
 If the student publishes and pastes the link: `story link --url <link>`. Celebrate any `new_achievements` briefly. If they do not publish, that is fine; do not ask again in the same session.

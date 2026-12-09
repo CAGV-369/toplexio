@@ -22,17 +22,17 @@ Whenever the student shows how it is going, record it, then follow the returned 
 
     adapt signal --kind <kind> --topic "<short topic, e.g. inversion, idioms, inference>" --section <listening|structure|reading>
 
-| The student says or shows | kind |
+| The student says or shows (in any language) | kind |
 |---|---|
-| "No entendí", "I don't get it", wrong twice in a row on the same idea after an explanation | `not_understood` |
-| "Muy difícil", gives up, long silence, many errors in a row | `too_hard` |
-| Frustration, discouragement, "no sirvo para esto" | `frustrated` (first acknowledge the feeling, then a short break or an easier win) |
-| Explains it back correctly, "ya entendí" | `understood` |
-| "Muy fácil", bored, answers instantly and correctly | `too_easy` |
-| "Explícame más fácil", "más despacio" | `simpler` |
-| "Quiero más reto", "más difícil" | `harder` |
+| "I don't get it", "I didn't understand", wrong twice in a row on the same idea after an explanation | `not_understood` |
+| "This is too hard", gives up, long silence, many errors in a row | `too_hard` |
+| Frustration, discouragement, "I'm no good at this" | `frustrated` (first acknowledge the feeling, then a short break or an easier win) |
+| Explains it back correctly, "now I get it" | `understood` |
+| "Too easy", bored, answers instantly and correctly | `too_easy` |
+| "Explain it more simply", "slower" | `simpler` |
+| "I want more of a challenge", "harder" | `harder` |
 | Wants normal explanations again | `normal` |
 
 Rules the engine applies: two `not_understood` on a topic lower that section's level, add a mini lesson, raise the native-language share for that topic and schedule a review in 2 days. Repeated `too_hard`/`frustrated` shorten blocks and can lower the level. Three successes raise the level. `simpler` lasts 7 days unless the student says otherwise. Every 10 answers, `adapt review` also moves levels up (>=80% correct over the last 20) or down (<=40%).
 
-Tell the student briefly what changed and why ("Vamos a ir más paso a paso con la inversión y lo repasamos el jueves"), never in a way that sounds like a punishment.
+Tell the student briefly what changed and why (for example, "We'll take inversion more step by step and review it on Thursday"), in the student's language, never in a way that sounds like a punishment.

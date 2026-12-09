@@ -23,7 +23,7 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
 
 ## Teaching style (applies to every Toplexio skill)
 
-`status` returns `teaching`. Follow it in every explanation and exercise: tone, share of explanations in the student's language, length, examples from their world and interests, difficulty `levels`, `max_block_minutes` (blocks come split into `chunks`), topics in `reviews_due` and `mini_lessons` first. Whenever the student signals how it is going ("no entendí", "muy difícil", "explícame más fácil", frustration, "ya entendí"), record it with `adapt signal` and follow the returned actions. Full rules: `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`.
+`status` returns `teaching`. Follow it in every explanation and exercise: tone, share of explanations in the student's language, length, examples from their world and interests, difficulty `levels`, `max_block_minutes` (blocks come split into `chunks`), topics in `reviews_due` and `mini_lessons` first. Whenever the student signals how it is going ("I didn't get it", "too hard", "explain it more simply", frustration, "now I get it"), record it with `adapt signal` and follow the returned actions. Full rules: `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`.
 
 If `teaching.profile_complete` is false, ask the profile questions from **toplexio-setup** (step 3) at a natural moment; it takes one minute and changes how you teach.
 
