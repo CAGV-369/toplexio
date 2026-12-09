@@ -32,6 +32,8 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
 3. Keep it conversational: one follow-up question after each answer.
 4. Feedback at the end, not during: 2 strengths, 2 errors with the corrected sentence, 1 pronunciation or fluency tip.
 
+Adapt the prompts to `teaching.tone`, `interests` and level; for a nervous student start with a topic they like and praise effort before correcting. Record clear feelings with `adapt signal` (e.g. `frustrated`, `understood`) and `--topic speaking`.
+
 ## Rubric (0 to 4 each)
 
 `fluency`, `pronunciation`, `grammar`, `vocabulary`, `coherence`, and `overall` (average, one decimal).

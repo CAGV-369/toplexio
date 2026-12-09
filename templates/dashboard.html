@@ -104,6 +104,17 @@ function planBlock(){
 
 function list(rows, fmt){return rows.length?`<table>${rows.map(fmt).join("")}</table>`:`<p class="muted">${esc(T.none_yet)}</p>`}
 
+function learnBlock(){
+  const L=D.teaching; if(!L) return "";
+  let h=`<table>${["listening","structure","reading"].map(k=>`<tr><td>${esc(T[k])}</td><td class="n">${esc(T["lvl_"+L.levels[k]]||L.levels[k])}</td></tr>`).join("")}
+  <tr><td>${esc(T.native_share)}</td><td class="n">${L.native_share_pct}%</td></tr>
+  <tr><td>${esc(T.block_len)}</td><td class="n">${L.max_block_minutes} ${esc(T.minutes_short)}</td></tr>
+  <tr><td>${esc(T.tone)}</td><td class="n">${esc(T["tone_"+L.tone]||L.tone)}</td></tr></table>`;
+  if(L.simpler_mode) h+=`<p class="small"><span class="pill">${esc(T.simpler_on)}</span></p>`;
+  if(L.reviews_due&&L.reviews_due.length) h+=`<p class="small"><b>${esc(T.reviews_due)}:</b> ${L.reviews_due.map(r=>esc(r.topic)).join(", ")}</p>`;
+  return h;
+}
+
 function paceBlock(){
   const p=D.pace; if(!p) return "";
   const col={on_track:"ok",ahead:"ok",reached:"ok",behind:"bad",insufficient_data:"mute"}[p.status]||"mute";
@@ -138,7 +149,8 @@ $("#app").innerHTML=`
  <section class="card"><h2>${esc(T.scale_title)}</h2>${scaleSvg()}</section>
  <section class="card s6"><h2>${esc(T.sections)}</h2>${sectionsTable()}</section>
  <section class="card s6"><h2>${esc(T.history)}</h2>${historySvg()}<p class="small">${D.projection?`<b>${esc(T.projection)}:</b> ${D.projection.projected_total} (${D.projection.points_per_week>0?"+":""}${D.projection.points_per_week} ${esc(T.per_week)}) ${onTrack}`:`<span class="muted">${esc(T.projection_none)}</span>`}</p></section>
- <section class="card"><h2>${esc(T.pace)}</h2>${paceBlock()}</section>
+ <section class="card s8"><h2>${esc(T.pace)}</h2>${paceBlock()}</section>
+ <section class="card s4"><h2>${esc(T.learning)}</h2>${learnBlock()}</section>
  <section class="card"><h2>${esc(T.plan)}</h2>${planBlock()}</section>
  <section class="card s8"><h2>${esc(T.study_time)}</h2>${minutesSvg()}</section>
  <section class="card s4"><h2>${esc(T.vocab)}</h2><div class="big">${st.vocab.cards} <span class="unit">${esc(T.cards)}</span></div><div class="small muted">${st.vocab.due} ${esc(T.due)} · ${st.vocab.learned} ${esc(T.learned)}</div><p class="small muted">${esc(T.replays)}: ${st.audio_replays}</p></section>

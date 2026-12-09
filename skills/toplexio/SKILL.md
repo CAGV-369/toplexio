@@ -21,6 +21,12 @@ Every command prints JSON. Never edit `historial.jsonl` by hand: every event goe
 
 Talk to the student in `config.ui_language`. Explanations may use the student's native language (`config.native_language`), but the exam material itself is always in English.
 
+## Teaching style (applies to every Toplexio skill)
+
+`status` returns `teaching`. Follow it in every explanation and exercise: tone, share of explanations in the student's language, length, examples from their world and interests, difficulty `levels`, `max_block_minutes` (blocks come split into `chunks`), topics in `reviews_due` and `mini_lessons` first. Whenever the student signals how it is going ("no entendí", "muy difícil", "explícame más fácil", frustration, "ya entendí"), record it with `adapt signal` and follow the returned actions. Full rules: `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`.
+
+If `teaching.profile_complete` is false, ask the profile questions from **toplexio-setup** (step 3) at a natural moment; it takes one minute and changes how you teach.
+
 ## Session flow
 
 1. Run `status`. If it fails with `no_config`, switch to the **toplexio-setup** skill.
@@ -29,7 +35,7 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
    - If `needs_start_point` is true, propose the diagnostic first (toplexio-setup).
    - Once a week (or if `pace.status` is `behind`), run the **pace review** below before studying.
    - If today is a mock date (`next_mock` == today), propose the mock (toplexio-mock).
-4. Run today's blocks in order, each with its skill:
+4. If `teaching.reviews_due` or `teaching.mini_lessons` are not empty, start with those (3-5 minutes each). Then run today's blocks in order, each with its skill:
    - `speaking` → toplexio-speaking
    - `vocab_review` → toplexio-vocab
    - `listening` → toplexio-listening

@@ -33,6 +33,8 @@ Accept short or negative answers. Frustration and doubt are part of the story; d
 
 `story checkin --data '{"lesson": "structure", "mood": 3, "hardest": "...", "frustrated": "...", "accompanied": "...", "learned": "...", "takeaway": "...", "proud": "..."}'`
 
+After saving the check-in, turn what the student said into signals so the teaching adapts (see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`): e.g. "no le entendí a la inversión" → `adapt signal --kind not_understood --topic inversion --section structure`; "me frustré con el listening" → `--kind frustrated --section listening`; "hoy sí entendí los idioms" → `--kind understood --topic idioms --section listening`. Tell the student in one sentence what you will change next time.
+
 ## 2. Write the script
 
 Use `story context`: episode number, day X of Y, scores, today's numbers, the check-in, and the last 3 episodes (keep continuity: pick up the previous cliffhanger, do not repeat the same hook).
@@ -61,5 +63,8 @@ Rules:
 Save it: `story save --text-file <tmp file with the script> --summary "<one line of what happened>" --cliffhanger "<what is next>" --seconds 25 --lesson <section>`. It is stored in `videos/episodio-NNN.md`.
 
 ## 3. The link (optional)
+
+If `teaching.publish_allowed` is false (a minor without guardian consent), present the script as speaking practice ("grábalo para ti y escúchate") and do not suggest publishing or ask for a link.
+
 
 If the student publishes and pastes the link: `story link --url <link>`. Celebrate any `new_achievements` briefly. If they do not publish, that is fine; do not ask again in the same session.

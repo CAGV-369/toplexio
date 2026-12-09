@@ -18,7 +18,7 @@ import sys
 
 ENGINE_DIR = os.path.dirname(os.path.abspath(__file__))
 PLUGIN_ROOT = os.path.dirname(ENGINE_DIR)
-VERSION = "0.4.1"
+VERSION = "0.5.0"
 
 # --------------------------------------------------------------------------- scale
 # TOEFL ITP Level 1 section scales and the CEFR cut scores ETS publishes
@@ -721,6 +721,18 @@ def cmd_log(st, a):
     out({"ok": True, "event": ev})
 
 
+def chunk_blocks(blocks, max_block):
+    """Split long study blocks into chunks no longer than the student's max block, with short breaks between."""
+    out_blocks = []
+    for b in blocks:
+        b = dict(b)
+        m = int(b.get("minutes", 0))
+        n = max(1, -(-m // max_block))
+        b["chunks"] = [m // n + (1 if i < m % n else 0) for i in range(n)]
+        out_blocks.append(b)
+    return out_blocks
+
+
 def cmd_status(st, a):
     cfg = require_config(st)
     cur = current_level(st)
@@ -739,12 +751,13 @@ def cmd_status(st, a):
         "target": {"total": cfg.get("target_score"), "sections": section_targets(cfg.get("target_score", 550))},
         "days_left": (parse_date(cfg["exam_date"]) - t).days if cfg.get("exam_date") else None,
         "phase": phase_for(plan, t) if plan else None,
-        "today_plan": (plan or {}).get("weekly", {}).get(day_key, []),
+        "today_plan": chunk_blocks((plan or {}).get("weekly", {}).get(day_key, []), teaching_style(st, cfg)["max_block_minutes"]),
         "next_mock": next((d for d in (plan or {}).get("mock_dates", []) if d >= t.isoformat()), None),
         "vocab_due": len(due),
         "projection": projection(st, cfg),
         "sessions_logged": len(sessions),
         "needs_start_point": cur["total"] is None,
+        "teaching": teaching_style(st, cfg),
         "pace": {k: v for k, v in pace_report(st, cfg).items() if k in ("status", "required_per_week", "actual_per_week", "recommendations")},
         "plan_exists": plan is not None,
     })
@@ -957,6 +970,262 @@ def cmd_pace(st, a):
     out(dict({"ok": True}, **rep))
 
 
+
+# --------------------------------------------------------------------------- adaptive teaching
+# The profile lives only in the student's folder (perfil.json). Age is never written to historial.jsonl.
+SCHOOL_LEVELS = ["primary", "middle_school", "high_school", "university", "graduate", "working", "other"]
+STYLES = ["examples", "rules", "visual", "practice_first", "conversation", "step_by_step"]
+PROFILE_DEFAULT = {"age": None, "school_level": None, "exam_purpose": None, "learning_styles": [], "english_comfort": None,
+                   "interests": [], "guardian_ok_publish": None}
+ADAPT_DEFAULT = {"levels": {}, "topics": {}, "simpler_until": None, "block_delta": 0, "reviews": [], "mini_lessons": [], "recent": []}
+SIGNALS = {"not_understood", "too_hard", "frustrated", "understood", "too_easy", "simpler", "harder", "normal"}
+
+
+def load_profile(st):
+    prof = read_state(st.p("perfil.json"), dict(PROFILE_DEFAULT), lambda d: isinstance(d, dict))
+    return dict(PROFILE_DEFAULT, **prof)
+
+
+def coerce_profile(k, v):
+    if k not in PROFILE_DEFAULT:
+        raise ValueError("unknown field")
+    if v in (None, "", "none", "null"):
+        return [] if k in ("learning_styles", "interests") else None
+    if k == "age":
+        v = int(str(v).strip())
+        if not 8 <= v <= 99:
+            raise ValueError("between 8 and 99")
+        return v
+    if k == "english_comfort":
+        v = int(str(v).strip())
+        if not 1 <= v <= 5:
+            raise ValueError("1 (very uncomfortable) to 5 (very comfortable)")
+        return v
+    if k == "school_level":
+        v = str(v).strip().lower()
+        if v not in SCHOOL_LEVELS:
+            raise ValueError("one of " + ", ".join(SCHOOL_LEVELS))
+        return v
+    if k == "learning_styles":
+        vals = [x.strip().lower() for x in (v if isinstance(v, list) else str(v).split(",")) if str(x).strip()]
+        bad = [x for x in vals if x not in STYLES]
+        if bad:
+            raise ValueError("use any of " + ", ".join(STYLES))
+        return vals
+    if k == "interests":
+        return [str(x).strip()[:40] for x in (v if isinstance(v, list) else str(v).split(",")) if str(x).strip()][:10]
+    if k == "guardian_ok_publish":
+        return _bool(v)
+    return str(v).strip()[:200]
+
+
+def load_adapt(st):
+    ad = read_state(st.p("adaptacion.json"), json.loads(json.dumps(ADAPT_DEFAULT)), lambda d: isinstance(d, dict))
+    for k, v in ADAPT_DEFAULT.items():
+        if not isinstance(ad.get(k), type(v)) and not (k == "simpler_until" and isinstance(ad.get(k), str)):
+            ad[k] = json.loads(json.dumps(v))
+    clean = {}
+    for k, v in ad["levels"].items():
+        try:
+            if k in SECTIONS:
+                clean[k] = max(1, min(3, int(v)))
+        except (TypeError, ValueError):
+            pass
+    ad["levels"] = clean
+    ad["topics"] = {k: v for k, v in ad["topics"].items() if isinstance(v, dict)}
+    for v in ad["topics"].values():
+        for f in ("not_understood", "struggles", "successes", "native_extra"):
+            v[f] = v[f] if isinstance(v.get(f), int) else 0
+    ad["reviews"] = [r for r in ad["reviews"] if isinstance(r, dict)]
+    ad["mini_lessons"] = [r for r in ad["mini_lessons"] if isinstance(r, dict)]
+    ad["recent"] = [r for r in ad["recent"] if isinstance(r, dict) and "kind" in r]
+    try:
+        ad["block_delta"] = max(-10, min(15, int(ad.get("block_delta", 0))))
+    except (TypeError, ValueError):
+        ad["block_delta"] = 0
+    return ad
+
+
+def base_level(st, section):
+    """Starting difficulty 1-3 for a section, from the latest measured CEFR level."""
+    cur = current_level(st)
+    cefr = cur["cefr"].get(section)
+    return {"A2": 1, "B1": 1, "B2": 2, "C1": 3}.get(cefr, 2 if cur["total"] else 1)
+
+
+def teaching_style(st, cfg=None):
+    cfg = cfg or st.config
+    prof = load_profile(st)
+    ad = load_adapt(st)
+    age, comfort = prof.get("age"), prof.get("english_comfort")
+    minor = age is not None and age < 18
+    if age is not None and age < 15:
+        tone = "kid"
+    elif minor:
+        tone = "teen"
+    elif age is not None and age <= 25:
+        tone = "young_adult"
+    else:
+        tone = "adult" if age is not None else "neutral"
+    share = {1: 70, 2: 50, 3: 30, 4: 15, 5: 5}.get(comfort, 30)
+    length = {1: "short", 2: "short", 3: "medium", 4: "medium", 5: "long"}.get(comfort, "medium")
+    simpler = bool(ad.get("simpler_until") and ad["simpler_until"] >= today().isoformat())
+    if simpler:
+        share, length = min(90, share + 20), "short"
+    block = 15 if tone == "kid" else 20 if tone == "teen" else 25
+    block = max(10, min(40, block + int(ad.get("block_delta", 0))))
+    domain = {"primary": "school", "middle_school": "school", "high_school": "school", "university": "university",
+              "graduate": "academic", "working": "work"}.get(prof.get("school_level"), "general")
+    levels = {k: int(ad["levels"].get(k, base_level(st, k))) for k in SECTIONS}
+    t = today().isoformat()
+    topics = {k: v.get("native_extra", 0) for k, v in ad["topics"].items() if v.get("native_extra")}
+    return {
+        "tone": tone, "minor": minor,
+        "native_language": cfg.get("native_language") or cfg.get("ui_language"),
+        "native_share_pct": share, "native_share_by_topic": topics,
+        "explanation_length": length, "simpler_mode": simpler,
+        "examples_domain": domain, "interests": prof.get("interests", []),
+        "learning_styles": prof.get("learning_styles", []) or ["examples"],
+        "max_block_minutes": block, "levels": levels,
+        "reviews_due": [r for r in ad["reviews"] if r.get("due", "") <= t],
+        "mini_lessons": ad["mini_lessons"][-5:],
+        "publish_allowed": (not minor) or bool(prof.get("guardian_ok_publish")),
+        "profile_complete": all(prof.get(k) is not None for k in ("age", "school_level", "english_comfort")),
+    }
+
+
+def _topic(ad, topic):
+    return ad["topics"].setdefault(topic or "general", {"not_understood": 0, "struggles": 0, "successes": 0, "native_extra": 0})
+
+
+def apply_signal(st, ad, kind, topic, section):
+    """Rules that turn a student's feedback into teaching changes. Returns the actions taken."""
+    actions = []
+    t = _topic(ad, topic)
+    lvl = lambda: int(ad["levels"].get(section, base_level(st, section))) if section in SECTIONS else None
+    ad["recent"] = (ad.get("recent", []) + [{"kind": kind, "topic": topic, "section": section, "date": today().isoformat()}])[-20:]
+    if kind == "not_understood":
+        t["not_understood"] += 1
+        t["successes"] = 0
+        if t["not_understood"] >= 2:
+            t["not_understood"] = 0
+            if section in SECTIONS and lvl() > 1:
+                ad["levels"][section] = lvl() - 1
+                actions.append({"do": "lower_difficulty", "section": section, "level": ad["levels"][section]})
+            t["native_extra"] = min(40, t.get("native_extra", 0) + 15)
+            ad["mini_lessons"].append({"topic": topic, "section": section, "date": today().isoformat()})
+            due = (today() + dt.timedelta(days=2)).isoformat()
+            ad["reviews"] = [r for r in ad["reviews"] if r.get("topic") != topic] + [{"topic": topic, "section": section, "due": due}]
+            actions += [{"do": "mini_lesson", "topic": topic}, {"do": "more_native_language", "topic": topic},
+                        {"do": "schedule_review", "topic": topic, "due": due}]
+    elif kind in ("too_hard", "frustrated"):
+        t["struggles"] += 1
+        t["successes"] = 0
+        recent = [r for r in ad["recent"][-4:] if r["kind"] in ("too_hard", "frustrated", "not_understood")]
+        if len(recent) >= 2:
+            ad["block_delta"] = max(-10, int(ad.get("block_delta", 0)) - 5)
+            actions.append({"do": "shorter_blocks", "max_block_delta": ad["block_delta"]})
+            if section in SECTIONS and lvl() > 1 and t["struggles"] >= 2:
+                ad["levels"][section] = lvl() - 1
+                t["struggles"] = 0
+                actions.append({"do": "lower_difficulty", "section": section, "level": ad["levels"][section]})
+        if kind == "frustrated":
+            actions.append({"do": "encourage_and_break"})
+    elif kind in ("understood", "too_easy"):
+        t["successes"] += 1 if kind == "understood" else 2
+        t["not_understood"] = 0
+        t["native_extra"] = max(0, t.get("native_extra", 0) - 5)
+        if topic:
+            ad["reviews"] = [r for r in ad["reviews"] if not (r.get("topic") == topic and r.get("due", "") <= today().isoformat())]
+        if t["successes"] >= 3:
+            t["successes"] = 0
+            if section in SECTIONS and lvl() < 3:
+                ad["levels"][section] = lvl() + 1
+                actions.append({"do": "raise_difficulty", "section": section, "level": ad["levels"][section]})
+            if int(ad.get("block_delta", 0)) < 0:
+                ad["block_delta"] = int(ad["block_delta"]) + 5
+                actions.append({"do": "longer_blocks", "max_block_delta": ad["block_delta"]})
+    elif kind == "simpler":
+        ad["simpler_until"] = (today() + dt.timedelta(days=7)).isoformat()
+        actions.append({"do": "simpler_mode_on", "until": ad["simpler_until"]})
+    elif kind in ("harder", "normal"):
+        ad["simpler_until"] = None
+        actions.append({"do": "simpler_mode_off"})
+        if kind == "harder" and section in SECTIONS and lvl() < 3:
+            ad["levels"][section] = lvl() + 1
+            actions.append({"do": "raise_difficulty", "section": section, "level": ad["levels"][section]})
+    return actions
+
+
+def review_from_answers(st, ad):
+    """Raise or lower a section's level from the last 20 answers (>=80% up, <=40% down)."""
+    actions = []
+    answers = [e for e in st.events("answer") if e.get("section") in SECTIONS]
+    last_check = ad.get("answers_checked", 0)
+    if len(answers) - last_check < 10:
+        return actions
+    ad["answers_checked"] = len(answers)
+    for k in SECTIONS:
+        xs = [bool(e.get("correct")) for e in answers if e["section"] == k][-20:]
+        if len(xs) < 10:
+            continue
+        acc = sum(xs) / len(xs)
+        cur = int(ad["levels"].get(k, base_level(st, k)))
+        if acc >= 0.8 and cur < 3:
+            ad["levels"][k] = cur + 1
+            actions.append({"do": "raise_difficulty", "section": k, "level": cur + 1, "accuracy": round(acc, 2)})
+        elif acc <= 0.4 and cur > 1:
+            ad["levels"][k] = cur - 1
+            actions.append({"do": "lower_difficulty", "section": k, "level": cur - 1, "accuracy": round(acc, 2)})
+    return actions
+
+
+def cmd_profile(st, a):
+    require_config(st)
+    prof = load_profile(st)
+    if a.action == "set":
+        changed = []
+        for kv in a.set or []:
+            if "=" not in kv:
+                fail("bad_pair", pair=kv, hint="Use key=value")
+            k, v = kv.split("=", 1)
+            try:
+                prof[k.strip()] = coerce_profile(k.strip(), v)
+            except ValueError as e:
+                fail("bad_value", key=k, reason=str(e), valid=list(PROFILE_DEFAULT))
+            changed.append(k.strip())
+        write_json(st.p("perfil.json"), prof)
+        st.log("profile_updated", fields=changed)  # values stay in perfil.json only
+    out({"ok": True, "profile": prof, "teaching": teaching_style(st)})
+
+
+def cmd_adapt(st, a):
+    cfg = require_config(st)
+    ad = load_adapt(st)
+    actions = []
+    if a.action == "signal":
+        kinds = [k.strip() for k in (a.kind or "").split(",") if k.strip()]
+        bad = [k for k in kinds if k not in SIGNALS]
+        if not kinds or bad:
+            fail("bad_kind", valid=sorted(SIGNALS))
+        if a.section and a.section not in SECTIONS:
+            fail("bad_section", valid=SECTIONS)
+        topic = (a.topic or "general").strip().lower()[:60]
+        for k in kinds:
+            actions += apply_signal(st, ad, k, topic, a.section)
+            st.log("adapt_signal", kind=k, topic=topic, section=a.section, note=(a.note or None) and a.note[:200])
+    elif a.action == "review":
+        actions = review_from_answers(st, ad)
+    elif a.action == "reset":
+        ad = json.loads(json.dumps(ADAPT_DEFAULT))
+        actions = [{"do": "reset"}]
+    if actions or a.action in ("signal", "review", "reset"):
+        write_json(st.p("adaptacion.json"), ad)
+        if actions:
+            st.log("adapt_actions", actions=actions)
+    out({"ok": True, "actions": actions, "teaching": teaching_style(st, cfg)})
+
+
 def cmd_vocab(st, a):
     require_config(st)
     path = st.p("vocab.json")
@@ -1051,6 +1320,8 @@ def cmd_bank(st, a):
                 p["questions"] = [public_question(q) for q in p["questions"]]
             res.append(p)
     elif a.section == "listening":
+        if not a.level and st.config:
+            a.level = teaching_style(st)["levels"]["listening"]  # adaptive default difficulty
         pool = [s for s in scripts if not a.part or s.get("part") == a.part]
         fresh = [s for s in pool if not any(q["id"] in seen for q in s.get("questions", []))]
         rng.shuffle(fresh)
@@ -1451,6 +1722,8 @@ def cmd_story(st, a):
                     lesson=a.lesson, file=os.path.relpath(path, st.root))
         out({"ok": True, "episode": ep, "path": path, "event": ev})
     elif a.action == "link":
+        if not teaching_style(st, cfg)["publish_allowed"]:
+            fail("publish_not_allowed", hint="Student is under 18 and no guardian consent is recorded (profile set --set guardian_ok_publish=true).")
         url, platform = platform_of(a.url or "")
         if not url:
             fail("bad_url", hint="Paste the full public link, starting with https://")
@@ -1485,6 +1758,7 @@ def cmd_dashboard(st, a):
                       "total": total_from_sections(m["sections"])} for m in measures(st)],
         "projection": projection(st, cfg),
         "pace": pace_report(st, cfg),
+        "teaching": {k: v for k, v in teaching_style(st, cfg).items() if k not in ("minor", "native_share_by_topic", "interests")},
         "goal_changes": [{"date": e["ts"][:10], "from": e.get("from"), "to": e.get("to"), "reason": e.get("reason")} for e in st.events("goal_change")],
         "plan": load_plan(st),
         "stats": stats(st, cfg),
@@ -1700,6 +1974,15 @@ def main(argv=None):
     p.add_argument("--reason")
     p = sub.add_parser("pace", help="Required vs real progress, adherence and suggested adjustments")
     p.add_argument("--log", action="store_true", help="Record this check in the history")
+    p = sub.add_parser("profile", help="Student profile for adaptive teaching: show | set --set key=value")
+    p.add_argument("action", choices=["show", "set"])
+    p.add_argument("--set", nargs="*")
+    p = sub.add_parser("adapt", help="Adaptive teaching: signal --kind ... --topic ... --section ... | review | show | reset")
+    p.add_argument("action", choices=["signal", "review", "show", "reset"])
+    p.add_argument("--kind", help="not_understood, too_hard, frustrated, understood, too_easy, simpler, harder, normal (comma list ok)")
+    p.add_argument("--topic")
+    p.add_argument("--section")
+    p.add_argument("--note")
     p = sub.add_parser("story", help="Short video per lesson: context, checkin, save, link, list")
     p.add_argument("action", choices=["context", "checkin", "save", "link", "list"])
     p.add_argument("--data", help="checkin answers as JSON")
@@ -1728,7 +2011,7 @@ def main(argv=None):
 def _dispatch(st, a):
     {"init": cmd_init, "config": cmd_config, "measure": cmd_measure, "answer": cmd_answer, "log": cmd_log,
      "status": cmd_status, "plan": cmd_plan, "vocab": cmd_vocab, "bank": cmd_bank, "key": cmd_key,
-     "mock": cmd_mock, "dashboard": cmd_dashboard, "tts": cmd_tts, "player": cmd_player, "story": cmd_story, "goal": cmd_goal, "pace": cmd_pace}[a.cmd](st, a)
+     "mock": cmd_mock, "dashboard": cmd_dashboard, "tts": cmd_tts, "player": cmd_player, "story": cmd_story, "goal": cmd_goal, "pace": cmd_pace, "profile": cmd_profile, "adapt": cmd_adapt}[a.cmd](st, a)
 
 
 if __name__ == "__main__":

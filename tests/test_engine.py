@@ -173,6 +173,51 @@ class EngineTest(unittest.TestCase):
                             missing.append(s["id"])
         self.assertEqual(missing, [])
 
+    def test_profile_and_teaching_style(self):
+        r = run(self.d, "profile", "set", "--set", "age=16", "school_level=high_school", "english_comfort=2",
+                "learning_styles=examples,visual", "interests=fútbol,música")
+        t = r["teaching"]
+        self.assertEqual(t["tone"], "teen")
+        self.assertTrue(t["minor"])
+        self.assertFalse(t["publish_allowed"])
+        self.assertEqual(t["native_share_pct"], 50)
+        self.assertEqual(t["max_block_minutes"], 20)
+        self.assertFalse(run(self.d, "profile", "set", "--set", "age=3")["ok"])
+        self.assertFalse(run(self.d, "profile", "set", "--set", "school_level=kinder")["ok"])
+        hist = open(os.path.join(self.d, "historial.jsonl"), encoding="utf-8").read()
+        self.assertNotIn('"age"', hist.replace('"fields": ["age"', ""))
+        run(self.d, "story", "save", "--text", "x")
+        self.assertEqual(run(self.d, "story", "link", "--url", "https://tiktok.com/@a/video/1")["error"], "publish_not_allowed")
+        run(self.d, "profile", "set", "--set", "guardian_ok_publish=true")
+        self.assertTrue(run(self.d, "story", "link", "--url", "https://tiktok.com/@a/video/1")["ok"])
+
+    def test_adapt_rules(self):
+        run(self.d, "measure", "--kind", "diagnostic", "--listening", "56", "--structure", "56", "--reading", "56")
+        lvl0 = run(self.d, "adapt", "show")["teaching"]["levels"]["structure"]
+        self.assertEqual(lvl0, 2)
+        r1 = run(self.d, "adapt", "signal", "--kind", "not_understood", "--topic", "inversion", "--section", "structure")
+        self.assertEqual(r1["actions"], [])
+        r2 = run(self.d, "adapt", "signal", "--kind", "not_understood", "--topic", "inversion", "--section", "structure")
+        dos = [x["do"] for x in r2["actions"]]
+        self.assertIn("lower_difficulty", dos)
+        self.assertIn("mini_lesson", dos)
+        self.assertEqual(r2["teaching"]["levels"]["structure"], 1)
+        self.assertEqual(r2["teaching"]["native_share_by_topic"]["inversion"], 15)
+        s = run(self.d, "adapt", "signal", "--kind", "simpler")
+        self.assertTrue(s["teaching"]["simpler_mode"])
+        self.assertEqual(s["teaching"]["explanation_length"], "short")
+        for _ in range(3):
+            r = run(self.d, "adapt", "signal", "--kind", "understood", "--topic", "inversion", "--section", "structure")
+        self.assertEqual(r["teaching"]["levels"]["structure"], 2)
+        self.assertFalse(run(self.d, "adapt", "signal", "--kind", "bored")["ok"])
+        for i in range(12):
+            run(self.d, "answer", "--section", "reading", "--correct", "true", "--item", f"r{i}")
+        rv = run(self.d, "adapt", "review")
+        self.assertTrue(any(a["do"] == "raise_difficulty" and a["section"] == "reading" for a in rv["actions"]))
+        st = run(self.d, "status")
+        self.assertIn("teaching", st)
+        self.assertTrue(all("chunks" in b for b in st["today_plan"]))
+
 
 if __name__ == "__main__":
     unittest.main()

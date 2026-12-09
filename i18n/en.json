@@ -116,5 +116,20 @@
   "live_generating": "Creating audio",
   "live_ready": "Ready",
   "live_waiting": "Prepare the audio first",
-  "live_error": "Could not create the audio. Check your internet connection the first time and try again."
+  "live_error": "Could not create the audio. Check your internet connection the first time and try again.",
+  "learning": "How you learn",
+  "lvl": "Level",
+  "lvl_1": "Level 1 of 3",
+  "lvl_2": "Level 2 of 3",
+  "lvl_3": "Level 3 of 3",
+  "simpler_on": "Simpler explanations are on",
+  "reviews_due": "Topics to review",
+  "native_share": "Explanations in your language",
+  "block_len": "Block length",
+  "tone": "Style",
+  "tone_kid": "Playful",
+  "tone_teen": "Friendly",
+  "tone_young_adult": "Casual",
+  "tone_adult": "Professional",
+  "tone_neutral": "Neutral"
 }

@@ -42,6 +42,10 @@ Besides the shared bank, write new scripts for this student: topics they like, t
 
 The shared bank has about 245 scripts (enough for 6 full mock Listening sections plus practice), tagged by `level` (1 easier, 3 harder) and `topic`. Map the student's current Listening estimate to `--level`: below 44 → 1, 44-52 → 2, 53 or more → 3. Add `--topic <tag>` when they asked for a topic. Picking prefers unseen scripts, then the closest level and topic.
 
+## Adapting
+
+`bank pick --section listening` already uses the student's listening level from `teaching.levels`. For personalized scripts, write at that level and around their `interests`. If the student says the audio was too fast or they understood nothing, `adapt signal --kind too_hard --section listening --topic <part or trap>` and use `--speed 0.9` for the player if their level is 1.
+
 ## A listening block
 
 1. Pick scripts: `bank pick --section listening --part A --n 6 --level <1-3>` (or B / C). Part A: short dialogues, one question each. Part B: longer conversations. Part C: talks.

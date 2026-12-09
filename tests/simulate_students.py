@@ -48,6 +48,13 @@ def normal(d, env):
                  ("goal","set","--date","2027-09-15","--reason","más tiempo ñ"),("goal","history"),("pace",),("pace","--log"),
                  ("config","--set","study_days=mon,wed","minutes_per_day=30"),("goal","set","--target",310)]:
         run(d, *args, env=env)
+    for args in [("profile","show"),("profile","set","--set","age=15","school_level=high_school","english_comfort=1","learning_styles=visual","interests=anime,fútbol"),
+                 ("profile","set","--set","age=abc"),("profile","set","--set","learning_styles=dance"),("profile","set","--set","nope=1"),("profile","set","--set","age"),
+                 ("adapt","signal","--kind","not_understood","--topic","Inversión ñ","--section","structure"),("adapt","signal","--kind","not_understood","--topic","Inversión ñ","--section","structure"),
+                 ("adapt","signal","--kind","frustrated,too_hard","--section","listening"),("adapt","signal","--kind","simpler"),("adapt","signal","--kind","harder","--section","reading"),
+                 ("adapt","signal","--kind","understood","--section","speaking"),("adapt","signal"),("adapt","review"),("adapt","show"),("adapt","reset"),
+                 ("bank","pick","--section","listening","--n",3)]:
+        run(d, *args, env=env)
     run(d, "vocab", "add", "--word", "Ñandú", env=env); run(d, "vocab", "review", "--word", "ñandú", "--quality", 9, env=env)
 
 def bad_inputs(d, env):
@@ -71,6 +78,8 @@ def corrupt(d, env):
     with open(os.path.join(d,"banco","mine.json"),"w") as f: f.write("{not json")
     with open(os.path.join(d,"vocab.json"),"w") as f: f.write("[]")
     with open(os.path.join(d,"plan.json"),"w") as f: f.write("{}")
+    with open(os.path.join(d,"perfil.json"),"w") as f: f.write("[1,2")
+    with open(os.path.join(d,"adaptacion.json"),"w") as f: f.write('{"levels": "x", "topics": [], "reviews": {}}')
     normal(d, env); bad_inputs(d, env)
     run(d, "bank", "validate", env=env); run(d, "bank", "stats", env=env)
 

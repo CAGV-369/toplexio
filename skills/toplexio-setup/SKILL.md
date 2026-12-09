@@ -28,13 +28,20 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
    - `exam_date` (YYYY-MM-DD).
    - `study_days` (comma list of mon,tue,wed,thu,fri,sat,sun) and `minutes_per_day`.
    - `native_language`, `audio_accent` (american or british), `speaking` (true/false; the ITP has no speaking but it helps for studies abroad).
-3. Starting point, `start_mode`:
+3. Learner profile (stored only in the student's folder, used to adapt the teaching; see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`). Ask briefly and naturally, one at a time, and save with `profile set --set key=value ...`:
+   - `age` and `school_level` (primary, middle_school, high_school, university, graduate, working, other). Explain that the age stays only in their folder.
+   - `exam_purpose` (e.g. "admission to high school program", "university", "job").
+   - `learning_styles` (comma list: examples, rules, visual, practice_first, conversation, step_by_step). Offer them as simple choices ("¿prefieres ver ejemplos primero o la regla primero?").
+   - `english_comfort` from 1 (very uncomfortable) to 5 (very comfortable), and `interests` (comma list) for examples.
+   - If the student is under 18, ask whether a parent or guardian authorizes publishing videos; save `guardian_ok_publish=true` only if the student says a guardian explicitly agreed. Otherwise video scripts are for practice only.
+   The TOEFL ITP is designed for teenagers and adults; for a child under about 12, say kindly that it may be too early and that the material will be adapted as much as possible.
+4. Starting point, `start_mode`:
    - **Previous score** (official ITP, ETS practice test, school placement): ask for the three section scores and the date, then
      `measure --kind baseline --listening N --structure N --reading N --date YYYY-MM-DD --source "<where>"`.
      If they only know the total, ask whether they remember sections; if not, split it evenly with `section_targets` logic (total × 3/10 per section) and say it is approximate.
    - **Diagnostic**: run a short mock with the **toplexio-mock** skill (`mock build` then grade), which records the result as `--kind mock`; then re-log the same section scores as `measure --kind diagnostic` so the dashboard labels it correctly.
-4. `plan`. If `plan.status` is `exam_passed`, ask for the new exam date; if `exam_today` or `final_days`, switch to light review and rest advice. If `assumed_exam_date` is true, say the plan assumes 12 weeks until they set a date. Then explain the phases, the weekly blocks and the mock dates in plain words.
-5. `dashboard` and tell the student where `dashboard.html` is (they open it in any browser).
+5. `plan`. If `plan.status` is `exam_passed`, ask for the new exam date; if `exam_today` or `final_days`, switch to light review and rest advice. If `assumed_exam_date` is true, say the plan assumes 12 weeks until they set a date. Then explain the phases, the weekly blocks and the mock dates in plain words.
+6. `dashboard` and tell the student where `dashboard.html` is (they open it in any browser).
 
 ## Interface language
 

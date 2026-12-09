@@ -4,7 +4,7 @@
 
 *Made for Sofia, who inspired it. Each exam gets its own Toplexio edition; SOFIA is the first one.*
 
-Toplexio builds a personal plan from your target score, exam date and available time, then runs your daily sessions: Structure and Reading practice, Listening with real audio (Kokoro TTS, offline), Speaking with Claude's voice mode, spaced-repetition vocabulary and full timed mock tests. You can move your goal or exam date at any time and the plan adapts; a weekly pace review compares the pace you need with your real pace and suggests adjustments. After each lesson Claude can write you a 20-30 second video script that continues your story (sharing it is optional). Every activity is logged in your own folder, and a dashboard shows your estimated score, projection and weak spots.
+Toplexio builds a personal plan from your target score, exam date and available time, then runs your daily sessions: Structure and Reading practice, Listening with real audio (Kokoro TTS, offline), Speaking with Claude's voice mode, spaced-repetition vocabulary and full timed mock tests. You can move your goal or exam date at any time and the plan adapts; a weekly pace review compares the pace you need with your real pace and suggests adjustments. After each lesson Claude can write you a 20-30 second video script that continues your story (sharing it is optional). Teaching adapts to each student: a short profile (age, school level, goal, learning style, comfort with English) sets tone, language mix, examples and block length, and feedback after each lesson ("no entendí", "explícame más fácil") changes difficulty, adds mini lessons and schedules reviews. Every activity is logged in your own folder, and a dashboard shows your estimated score, projection and weak spots.
 
 > TOEFL ITP is a registered trademark of ETS. This product is not endorsed or approved by ETS. All content is original. Scores are estimates.
 
@@ -33,10 +33,11 @@ Works wherever Claude Cowork runs (macOS, Windows, Linux beta). On iPhone, iPad 
 | `templates/` | Offline dashboard and listening player |
 | `i18n/` | Interface text (en, es); other languages are generated on demand |
 | `docs/bank-format.md` | How to add your own questions |
+| `docs/teaching-style.md` | How the teaching adapts to each student (profile, feedback signals, rules) |
 
 ## Your data
 
-Your folder holds `config.json`, `historial.jsonl` (one line per event: answers, sessions, mocks, speaking, vocabulary, settings), `plan.json`, `vocab.json`, `simulacros/`, `audio/`, `banco/` (your own questions) and `dashboard.html`, plus `videos/` (your video scripts). Nothing is sent anywhere.
+Your folder holds `config.json`, `historial.jsonl` (one line per event: answers, sessions, mocks, speaking, vocabulary, settings), `plan.json`, `vocab.json`, `simulacros/`, `audio/`, `banco/` (your own questions) and `dashboard.html`, `perfil.json` and `adaptacion.json` (profile and teaching adjustments; age never leaves this folder), plus `videos/` (your video scripts). Nothing is sent anywhere.
 
 ## Development
 

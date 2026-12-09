@@ -33,6 +33,10 @@ Talk to the student in `config.ui_language`. Explanations may use the student's 
 - Reading: show the passage with numbered lines or paragraphs, then the questions one by one or all together, as the student prefers.
 - Exam rhythm: Structure is about 37 seconds per question; Reading about 66 seconds. In later phases, ask the student to time themselves.
 
+## Adapting while you teach
+
+Explain following `teaching` from `status` (see `${CLAUDE_PLUGIN_ROOT}/docs/teaching-style.md`). If the student says they did not understand, try once more with a different approach (simpler words, more of their language, a new example from their interests); if it still does not click, `adapt signal --kind not_understood --topic <topic> --section <section>` and follow the actions (usually a mini lesson now and a review in 2 days). "Explícame más fácil" → `adapt signal --kind simpler`. After every 10 logged answers run `adapt review`.
+
 ## After each answer
 
 1. `answer --item <id> --section <structure|reading> --qtype <type> --skill <skill from key> --given <A-D> --correct <true|false> --seconds <if known> --error-type <short label>`

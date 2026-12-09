@@ -116,5 +116,20 @@
   "live_generating": "Creando audio",
   "live_ready": "Listo",
   "live_waiting": "Primero prepara el audio",
-  "live_error": "No se pudo crear el audio. Revisa tu conexión a internet la primera vez e inténtalo de nuevo."
+  "live_error": "No se pudo crear el audio. Revisa tu conexión a internet la primera vez e inténtalo de nuevo.",
+  "learning": "Cómo aprendes",
+  "lvl": "Nivel",
+  "lvl_1": "Nivel 1 de 3",
+  "lvl_2": "Nivel 2 de 3",
+  "lvl_3": "Nivel 3 de 3",
+  "simpler_on": "Explicaciones más sencillas activadas",
+  "reviews_due": "Temas por repasar",
+  "native_share": "Explicaciones en tu idioma",
+  "block_len": "Duración de bloque",
+  "tone": "Estilo",
+  "tone_kid": "Lúdico",
+  "tone_teen": "Amigable",
+  "tone_young_adult": "Casual",
+  "tone_adult": "Profesional",
+  "tone_neutral": "Neutral"
 }
